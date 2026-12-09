@@ -46,7 +46,7 @@ class DetailScreenFeatureTest {
 
     // Artifact detail loads and displays full artifact stats and special effects
     @Test
-    fun artifactDetailDisplay() = runBlocking {
+    fun detailViewModel_artifactId_loadsArtifactDetailsAndEffects() = runBlocking {
         val savedStateHandle = SavedStateHandle(mapOf("entityId" to "The Eye of the Aethiopica"))
         val detailViewModel = DetailViewModel(savedStateHandle, repository)
 

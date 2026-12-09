@@ -41,21 +41,21 @@ class DatabasePopulationTest {
 
     // Verifies monsters and items tables are populated from asset JSON files
     @Test
-    fun testDatabasePopulation_tablesNotEmpty() {
+    fun databasePopulation_onOpen_tablesNotEmpty() {
         assertTrue("Monsters table should not be empty", monsters.isNotEmpty())
         assertTrue("Items table should not be empty", items.isNotEmpty())
     }
 
     // Verifies pre-seeded database contains sample unique monster Croesus
     @Test
-    fun testDatabasePopulation_containsSampleMonsterCroesus() {
+    fun databasePopulation_monsters_containsCroesus() {
         val croesus = monsters.find { it.name.equals("Croesus", ignoreCase = true) }
         assertNotNull("Croesus monster should exist in database", croesus)
     }
 
     // Verifies pre-seeded database contains gendered monster names for gnome ruler
     @Test
-    fun testDatabasePopulation_containsGenderedGnomeRuler() {
+    fun databasePopulation_gnomeRuler_containsGenderedNames() {
         val gnomeRuler = monsters.find { it.name.equals("gnome ruler", ignoreCase = true) }
         assertNotNull("gnome ruler monster should exist in database", gnomeRuler)
         assertEquals("gnome king", gnomeRuler?.maleName)
@@ -64,7 +64,7 @@ class DatabasePopulationTest {
 
     // Verifies pre-seeded database contains sample iconic item Amulet of Yendor
     @Test
-    fun testDatabasePopulation_containsSampleItemAmuletOfYendor() {
+    fun databasePopulation_items_containsAmuletOfYendor() {
         val amulet = items.find { it.name.contains("Amulet of Yendor", ignoreCase = true) }
         assertNotNull("Amulet of Yendor item should exist in database", amulet)
     }

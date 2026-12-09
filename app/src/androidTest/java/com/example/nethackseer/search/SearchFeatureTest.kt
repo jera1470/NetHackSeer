@@ -52,7 +52,7 @@ class SearchFeatureTest {
 
     // Query updates and sends correctly
     @Test
-    fun querySendsCorrectly() {
+    fun searchQuery_validInput_updatesState() {
         val homeViewModel = HomeViewModel(repository)
         homeViewModel.onSearchQueryChange("plate mail")
         assertEquals("plate mail", homeViewModel.searchQuery.value)
@@ -60,7 +60,7 @@ class SearchFeatureTest {
 
     // Text field state synchronizes correctly with view model
     @Test
-    fun textFieldStateSyncsCorrectly() {
+    fun textFieldState_edit_updatesTextValue() {
         val textFieldState = TextFieldState()
         textFieldState.edit {
             replace(0, length, "long sword")
@@ -70,7 +70,7 @@ class SearchFeatureTest {
 
     // Search query finds relevant results across categories
     @Test
-    fun queryFindsRelevantResults() = runBlocking {
+    fun searchResults_broadQuery_returnsRelevantEntities() = runBlocking {
         val homeViewModel = HomeViewModel(repository)
         homeViewModel.onSearchQueryChange("giant")
 
@@ -80,7 +80,7 @@ class SearchFeatureTest {
 
     // Filtering updates search results when query changes
     @Test
-    fun filteringUpdatesResults() = runBlocking {
+    fun searchResults_narrowingQuery_filtersResults() = runBlocking {
         val homeViewModel = HomeViewModel(repository)
 
         // Initial broad search
@@ -99,7 +99,7 @@ class SearchFeatureTest {
 
     // Search by glyph returns appropriate results
     @Test
-    fun searchByGlyph() = runBlocking {
+    fun searchResults_monsterGlyph_returnsMatchingMonsters() = runBlocking {
         val homeViewModel = HomeViewModel(repository)
         homeViewModel.onSearchQueryChange("d") // 'd' is S_DOG
 
@@ -110,7 +110,7 @@ class SearchFeatureTest {
 
     // Search by gendered name returns the root monster
     @Test
-    fun searchByGenderedName() = runBlocking {
+    fun searchResults_genderedName_returnsParentMonster() = runBlocking {
         val homeViewModel = HomeViewModel(repository)
         homeViewModel.onSearchQueryChange("succubus")
 
@@ -121,7 +121,7 @@ class SearchFeatureTest {
 
     // Search by item glyph returns items of that class
     @Test
-    fun searchByItemGlyph() = runBlocking {
+    fun searchResults_itemGlyph_returnsMatchingItems() = runBlocking {
         val homeViewModel = HomeViewModel(repository)
         homeViewModel.onSearchQueryChange(")") // ')' is WEAPON_CLASS
 
@@ -132,7 +132,7 @@ class SearchFeatureTest {
 
     // Search by monster class name returns that monster group
     @Test
-    fun searchByMonsterClassName() = runBlocking {
+    fun searchResults_monsterClassName_returnsGroupMonsters() = runBlocking {
         val homeViewModel = HomeViewModel(repository)
         homeViewModel.onSearchQueryChange("ant")
 
@@ -143,7 +143,7 @@ class SearchFeatureTest {
 
     // Empty query emits empty results
     @Test
-    fun emptyQueryEmitsEmptyList() = runBlocking {
+    fun searchResults_emptyQuery_emitsEmptyList() = runBlocking {
         val homeViewModel = HomeViewModel(repository)
         homeViewModel.onSearchQueryChange("")
 
@@ -153,7 +153,7 @@ class SearchFeatureTest {
 
     // Searching non-existent query yields empty results
     @Test
-    fun nonExistentQueryYieldsEmptyList() = runBlocking {
+    fun searchResults_nonExistentQuery_emitsEmptyList() = runBlocking {
         val homeViewModel = HomeViewModel(repository)
         homeViewModel.onSearchQueryChange("xyz123nonexistent")
 
@@ -163,7 +163,7 @@ class SearchFeatureTest {
 
     // Case insensitivity in search
     @Test
-    fun searchIsCaseInsensitive() = runBlocking {
+    fun searchResults_mixedCaseQuery_isCaseInsensitive() = runBlocking {
         val homeViewModelLower = HomeViewModel(repository)
         homeViewModelLower.onSearchQueryChange("orc")
         val lowerResults = homeViewModelLower.searchResults.first { it.isNotEmpty() }
@@ -178,7 +178,7 @@ class SearchFeatureTest {
 
     // Search finds artifacts by name and base item
     @Test
-    fun artifactSearch() = runBlocking {
+    fun searchResults_artifactNameOrBaseItem_returnsArtifact() = runBlocking {
         // Search by artifact name
         val excaliburResults = repository.searchMonstersItems("Excalibur").first { it.isNotEmpty() }
         val excalibur = excaliburResults.find { it.name == "Excalibur" }

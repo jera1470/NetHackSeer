@@ -47,7 +47,7 @@ class NavigationFlowTest {
 
     // Selecting a search result navigates to details
     @Test
-    fun selectingResultNavigatesToDetails() {
+    fun navigation_selectingResult_opensEntityDetail() {
         var navigatedEntityId: String? = null
         val onNavigateToDetail: (String) -> Unit = { id ->
             navigatedEntityId = id
@@ -61,7 +61,7 @@ class NavigationFlowTest {
 
     // Clicking category pill navigates to category type list
     @Test
-    fun clickingCategoryNavigatesToList() {
+    fun navigation_clickingCategory_opensTypeList() {
         var navigatedCategory: String? = null
         val onNavigateToCategory: (String) -> Unit = { category ->
             navigatedCategory = category
@@ -76,7 +76,7 @@ class NavigationFlowTest {
 
     // Clicking back pops the screen from backstack
     @Test
-    fun clickingBackPopsScreen() {
+    fun navigation_clickingBack_popsScreen() {
         var backPressed = false
         val onBack: () -> Unit = {
             backPressed = true
@@ -88,7 +88,7 @@ class NavigationFlowTest {
 
     // Clicking artifact category navigates and loads artifact list
     @Test
-    fun artifactCategoryNavigationAndList() = runBlocking {
+    fun navigation_artifactCategory_loadsArtifactList() = runBlocking {
         var navigatedCategory: String? = null
         val onNavigateToCategory: (String) -> Unit = { category ->
             navigatedCategory = category
