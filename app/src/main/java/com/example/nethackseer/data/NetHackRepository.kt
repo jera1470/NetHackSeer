@@ -23,6 +23,7 @@ class NetHackRepository(
     val allMonsters: Flow<List<MonsterEntity>> = monsterDao.getAll()
     val allItems: Flow<List<ItemEntity>> = itemDao.getAll()
     val allArtifacts: Flow<List<ArtifactEntity>> = artifactDao.getAll()
+    val allProperties: Flow<List<PropertyEntity>> = propertyDao.getAllProperties()
 
     /**
      * Get all names from monsters, items, properties, and artifacts, combined and sorted.

@@ -14,6 +14,7 @@ import com.example.nethackseer.ui.detail.EntityUiState
 import com.example.nethackseer.ui.detail.IntrinsicChance
 import com.example.nethackseer.ui.detail.ItemDetails
 import com.example.nethackseer.ui.detail.MonsterDetails
+import com.example.nethackseer.ui.detail.PropertyDetails
 import com.example.nethackseer.ui.theme.NetHackSeerTheme
 import org.junit.Assert.assertTrue
 import org.junit.Rule
@@ -155,6 +156,28 @@ class DetailScreenUiTest {
         composeTestRule.onNodeWithText("Energy regeneration").assertIsDisplayed()
         composeTestRule.onNodeWithText("Special Effects").performScrollTo().assertIsDisplayed()
         composeTestRule.onNodeWithText("Grants telepathy while carried.").performScrollTo().assertIsDisplayed()
+    }
+
+    // Verifies PropertySuccess renders property type, summary, and description (for now)
+    @Test
+    fun propertySuccess_rendersTypeSummaryAndDescription() {
+        // Arrange
+        val propertyDetails = PropertyDetails(
+            name = "Fire resistance",
+            description = "Prevents damage from fire and heat attacks.",
+            summary = "Immunity to fire damage",
+            type = "intrinsic"
+        )
+
+        // Act
+        setDetailContent(EntityUiState.PropertySuccess(propertyDetails))
+
+        // Assert
+        composeTestRule.onNodeWithText("Intrinsic").assertIsDisplayed()
+        composeTestRule.onNodeWithText("Summary").assertIsDisplayed()
+        composeTestRule.onNodeWithText("Immunity to fire damage").assertIsDisplayed()
+        composeTestRule.onNodeWithText("Description").assertIsDisplayed()
+        composeTestRule.onNodeWithText("Prevents damage from fire and heat attacks.").assertIsDisplayed()
     }
 
     // Verifies clicking top app bar Back button invokes onBack callback

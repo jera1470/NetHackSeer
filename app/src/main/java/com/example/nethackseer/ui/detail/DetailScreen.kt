@@ -109,7 +109,9 @@ fun DetailScreenContent(
                             }
                             is EntityUiState.Loading -> Text(text = "wait...", color = White)
                             is EntityUiState.Error -> Text(text = "error", color = White)
-                            is EntityUiState.PropertySuccess -> TODO()
+                            is EntityUiState.PropertySuccess -> {
+                                Text(text = uiState.propertyDetails.name, color = White)
+                            }
                         }
                     }
                 },
@@ -761,7 +763,74 @@ fun DetailScreenContent(
                 }
             }
 
-            is EntityUiState.PropertySuccess -> TODO()
+            is EntityUiState.PropertySuccess -> {
+                val details = uiState.propertyDetails
+                Column(
+                    modifier = Modifier
+                        .padding(paddingValues)
+                        .fillMaxSize()
+                        .padding(16.dp)
+                        .verticalScroll(rememberScrollState())
+                ) {
+                    Text(
+                        text = details.name.replaceFirstChar {
+                            if (it.isLowerCase()) it.titlecase() else it.toString()
+                        },
+                        style = Typography.headlineLarge,
+                        color = DarkRed
+                    )
+
+                    Spacer(modifier = Modifier.height(12.dp))
+
+                    val formattedType = details.type
+                        .replace("_", " ")
+                        .replaceFirstChar { if (it.isLowerCase()) it.titlecase() else it.toString() }
+                    StatBox("Type", formattedType)
+
+                    if (details.summary.isNotBlank()) {
+                        Spacer(modifier = Modifier.height(12.dp))
+                        Card(
+                            modifier = Modifier.fillMaxWidth(),
+                            colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant),
+                            border = BorderStroke(1.dp, MaterialTheme.colorScheme.outline)
+                        ) {
+                            Column(modifier = Modifier.padding(12.dp)) {
+                                Text(
+                                    text = "Summary",
+                                    style = Typography.labelLarge,
+                                    color = MaterialTheme.colorScheme.secondary,
+                                    modifier = Modifier.padding(bottom = 4.dp)
+                                )
+                                Text(
+                                    text = details.summary,
+                                    style = Typography.bodyLarge
+                                )
+                            }
+                        }
+                    }
+
+                    Spacer(modifier = Modifier.height(12.dp))
+
+                    Card(
+                        modifier = Modifier.fillMaxWidth(),
+                        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant),
+                        border = BorderStroke(1.dp, MaterialTheme.colorScheme.outline)
+                    ) {
+                        Column(modifier = Modifier.padding(12.dp)) {
+                            Text(
+                                text = "Description",
+                                style = Typography.labelLarge,
+                                color = MaterialTheme.colorScheme.secondary,
+                                modifier = Modifier.padding(bottom = 4.dp)
+                            )
+                            Text(
+                                text = details.description,
+                                style = Typography.bodyLarge
+                            )
+                        }
+                    }
+                }
+            }
         }
     }
 }
