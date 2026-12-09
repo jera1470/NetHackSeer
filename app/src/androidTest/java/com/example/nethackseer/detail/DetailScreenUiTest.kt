@@ -1,6 +1,7 @@
 package com.example.nethackseer.detail
 
 import androidx.compose.ui.test.assertIsDisplayed
+import androidx.compose.ui.test.isRoot
 import androidx.compose.ui.test.junit4.v2.createComposeRule
 import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithText
@@ -38,7 +39,9 @@ class DetailScreenUiTest {
                 DetailScreenContent(uiState = uiState, onBack = onBack)
             }
         }
-        composeTestRule.waitForIdle()
+        composeTestRule.waitUntil(timeoutMillis = 5_000) {
+            composeTestRule.onAllNodes(isRoot()).fetchSemanticsNodes().isNotEmpty()
+        }
     }
 
     // Verifies Loading state displays wait title in the top app bar

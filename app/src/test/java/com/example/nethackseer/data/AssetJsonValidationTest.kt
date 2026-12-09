@@ -22,7 +22,7 @@ class AssetJsonValidationTest {
 
     // Check if monsters500.json exists, is a valid array, and has valid monster fields
     @Test
-    fun testMonsters500Json_isValid() {
+    fun monsters500Json_schema_isValid() {
         val file = getAssetFile("nethack_data/nethack500/monsters500.json")
         assertTrue("monsters500.json should exist", file.exists())
 
@@ -45,7 +45,7 @@ class AssetJsonValidationTest {
 
     // Check if gendered monster names (e.g. gnome ruler) exist in monsters500.json
     @Test
-    fun testMonsters500Json_containsGenderedMonsterNames() {
+    fun monsters500Json_gnomeRuler_containsGenderedNames() {
         val file = getAssetFile("nethack_data/nethack500/monsters500.json")
         val jsonText = file.readText()
         val jsonArray = JsonParser.parseString(jsonText).asJsonArray
@@ -58,7 +58,7 @@ class AssetJsonValidationTest {
 
     // Check if objects500.json exists, is a valid array, and has valid item fields
     @Test
-    fun testObjects500Json_isValid() {
+    fun objects500Json_schema_isValid() {
         val file = getAssetFile("nethack_data/nethack500/objects500.json")
         assertTrue("objects500.json should exist", file.exists())
 
@@ -79,7 +79,7 @@ class AssetJsonValidationTest {
 
     // Check if properties.json exists, is a valid array, and has valid property fields
     @Test
-    fun testPropertiesJson_isValid() {
+    fun propertiesJson_schema_isValid() {
         val file = getAssetFile("nethack_data/properties.json")
         assertTrue("properties.json should exist", file.exists())
 
@@ -99,7 +99,7 @@ class AssetJsonValidationTest {
 
     // Check if artifact500.json exists, is a valid array of 33 artifacts, and has valid fields
     @Test
-    fun testArtifact500Json_isValid() {
+    fun artifact500Json_schema_isValid() {
         val file = getAssetFile("nethack_data/nethack500/artifact500.json")
         assertTrue("artifact500.json should exist", file.exists())
 
