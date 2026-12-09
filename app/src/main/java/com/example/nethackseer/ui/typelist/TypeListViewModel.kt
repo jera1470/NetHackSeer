@@ -60,6 +60,15 @@ class TypeListViewModel(
                 )
             }
         }
+        "property" -> repository.allProperties.map { properties ->
+            properties.sortedBy { it.name.lowercase() }.map { property ->
+                EntitySummary(
+                    name = property.name,
+                    symbol = property.type,
+                    color = "CLR_CYAN"
+                )
+            }
+        }
         else -> flowOf(null)
     }
 

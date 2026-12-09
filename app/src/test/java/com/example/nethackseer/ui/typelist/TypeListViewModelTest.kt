@@ -46,9 +46,14 @@ class TypeListViewModelTest {
             TestEntityFactory.createArtifact("The Orb of Fate", baseItem = "crystal ball")
         )
 
+        val properties = listOf(
+            TestEntityFactory.createProperty("FIRE_RES", "Fire resistance", type = "intrinsic"),
+            TestEntityFactory.createProperty("MS_BARK", "bark", type = "sound")
+        )
+
         monsterDao = FakeMonsterDao(monsters)
         itemDao = FakeItemDao(items)
-        propertyDao = FakePropertyDao(emptyList())
+        propertyDao = FakePropertyDao(properties)
         artifactDao = FakeArtifactDao(artifacts)
 
         repository = NetHackRepository(monsterDao, itemDao, propertyDao, artifactDao)
@@ -108,6 +113,27 @@ class TypeListViewModelTest {
         val orb = success.listObj.first { it.name == "The Orb of Fate" }
         assertEquals("TOOL_CLASS", orb.symbol)
         assertEquals("CLR_WHITE", orb.color)
+    }
+
+    // Emits Success state containing sorted property entities
+    @Test
+    fun loadType_property_emitsPropertyList() = runTest {
+        // Arrange
+        val savedStateHandle = SavedStateHandle(mapOf("typeId" to "property"))
+        val viewModel = TypeListViewModel(savedStateHandle, repository)
+
+        // Act
+        val state = viewModel.uiState.first { it !is TypeUiState.Loading }
+
+        // Assert
+        assertTrue("Expected Success state but got $state", state is TypeUiState.Success)
+        val success = state as TypeUiState.Success
+        assertEquals("property", success.type)
+        assertEquals(2, success.listObj.size)
+        assertEquals("bark", success.listObj[0].name)
+        assertEquals("sound", success.listObj[0].symbol)
+        assertEquals("Fire resistance", success.listObj[1].name)
+        assertEquals("intrinsic", success.listObj[1].symbol)
     }
 
     // Emits Error state when provided an invalid or unknown category type ID

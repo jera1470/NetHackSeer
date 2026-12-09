@@ -68,6 +68,7 @@ fun TypeList(
         is TypeUiState.Success -> when (state.type.lowercase()) {
             "monster" -> "Monsters"
             "item" -> "Items"
+            "property" -> "Properties"
             else -> state.type.replaceFirstChar { it.uppercase() } + "s"
         }
         else -> "Category"
