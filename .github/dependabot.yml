@@ -1,0 +1,21 @@
+version: 2
+updates:
+  # keeps gradle/libs.versions.toml and Gradle wrapper/plugins updated
+  - package-ecosystem: "gradle"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    groups:
+      android-dependencies:
+        patterns:
+          - "*"
+    commit-message:
+      prefix: "build(deps)"
+
+  # keeps .github/workflows/android_tests.yml actions updated
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    commit-message:
+      prefix: "ci(deps)"
