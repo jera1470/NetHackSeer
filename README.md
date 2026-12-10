@@ -19,3 +19,13 @@ Here are some ideas planned for the future:
   (like xNetHack, EvilHack, CrecelleHack, etc.) to see variant-specific info.
 - **Interactive Pages**: create more dynamic pages, to make it more fancy to the user's liking.
 - and hopefully more.
+
+## License & Attribution
+
+Copyright (c) 2026 Jeremy Caceres
+
+This project is licensed under the **NetHack General Public License (NGPL)** — see the [LICENSE](LICENSE) file for the full verbatim license text.
+
+You are free to fork, modify, and share this project under the terms of the NGPL, provided you preserve copyright notices, attribute the original author, clearly mark any modifications, and license derivative works under the NGPL.
+
+Game data and mechanics are derived from [NetHack](https://www.nethack.org/) (NetHack 5.0.0 / 3.6.7), Copyright (c) NetHack DevTeam, used in accordance with the NetHack General Public License.
