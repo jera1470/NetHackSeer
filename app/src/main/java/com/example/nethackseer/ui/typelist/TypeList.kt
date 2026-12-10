@@ -168,7 +168,7 @@ fun TypeList(
                                                 textAlign = TextAlign.Start
                                             )
                                             Text(
-                                                text = getSymbolDisplayName(summary.symbol),
+                                                text = getSymbolDisplayName(summary.symbol).replaceFirstChar { it.titlecase() },
                                                 style = Typography.bodySmall,
                                                 color = Red.copy(alpha = 0.7f)
                                             )

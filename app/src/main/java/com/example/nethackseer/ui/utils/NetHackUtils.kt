@@ -243,8 +243,9 @@ fun getSymbolDisplayName(symbol: String): String {
         "S_EEL" -> "sea monster"
         "S_LIZARD" -> "lizard"
 
-        "S_IRONBARS" -> "iron bars"
-        "S_POOL" -> "pool / moat"
+        "S_ALTAR", "S_FOUNTAIN", "S_SINK", "S_THRONE", "S_GRAVE", "S_TREE" -> "furniture"
+        "S_DOOR", "S_IRONBARS", "S_STAIRS", "S_LADDER", "S_POOL", "S_LAVA", "S_ICE", "S_DRAWBRIDGE" -> "terrain"
+        "S_TRAP" -> "trap"
 
         else -> {
             var cleaned = symbol
