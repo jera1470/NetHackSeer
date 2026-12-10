@@ -124,6 +124,33 @@ class NavigationUiTest {
         }
     }
 
+    // verifies navigating to an entity with a slash in its name (pool / moat) does not crash
+    @Test
+    fun dungeonFeaturesCategory_poolSlashMoat_navigatesSafelyToDetail() {
+        composeTestRule.onNodeWithText("Dungeon Features").performClick()
+        composeTestRule.waitUntil(timeoutMillis = 10_000) {
+            composeTestRule.onAllNodesWithText("Search Dungeon Features...").fetchSemanticsNodes().isNotEmpty()
+        }
+
+        composeTestRule.onNode(hasSetTextAction()).performTextInput("pool")
+        Espresso.closeSoftKeyboard()
+        composeTestRule.waitUntil(timeoutMillis = 5_000) {
+            composeTestRule
+                .onAllNodes(hasText("pool / moat") and hasClickAction() and !hasSetTextAction())
+                .fetchSemanticsNodes()
+                .isNotEmpty()
+        }
+        composeTestRule
+            .onNode(hasText("pool / moat") and hasClickAction() and !hasSetTextAction())
+            .performClick()
+
+        composeTestRule.waitUntil(timeoutMillis = 5_000) {
+            composeTestRule.onAllNodesWithText("Terrain").fetchSemanticsNodes().isNotEmpty()
+        }
+        composeTestRule.onNodeWithText("Pool / moat").assertIsDisplayed()
+        composeTestRule.onNodeWithText("Terrain").assertIsDisplayed()
+    }
+
     // Verifies Artifacts category -> DetailScreen navigation and system backstack popping
     @Test
     fun artifactsCategory_navigatesToDetailAndSystemBackPopsStack() {

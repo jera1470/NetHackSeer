@@ -1,5 +1,6 @@
 package com.example.nethackseer.ui.navigation
 
+import android.net.Uri
 import androidx.compose.foundation.text.input.rememberTextFieldState
 import androidx.compose.runtime.Composable
 import androidx.navigation.NavType
@@ -15,6 +16,9 @@ import com.example.nethackseer.ui.typelist.TypeList
 @Composable
 fun AppNavigation(homeViewModel: HomeViewModel) {
     val navController = rememberNavController()
+    val navigateToDetail: (String) -> Unit = { entityId ->
+        navController.navigate("detail/${Uri.encode(entityId)}")
+    }
     // NavHost is the container for all screens here, so tread carefully
     // startDestination is the first screen you see
     NavHost(navController = navController, startDestination = "home") {
@@ -29,12 +33,10 @@ fun AppNavigation(homeViewModel: HomeViewModel) {
                 homeViewModel = homeViewModel,
                 textFieldState = textFieldState,
 
-                onNavigateToDetail = { entityId ->
-                    navController.navigate("detail/$entityId")
-                },
+                onNavigateToDetail = navigateToDetail,
 
                 onNavigateToType = { typeId ->
-                    navController.navigate("type/$typeId")
+                    navController.navigate("type/${Uri.encode(typeId)}")
                 }
             )
         }
@@ -58,9 +60,7 @@ fun AppNavigation(homeViewModel: HomeViewModel) {
             TypeList(
                 onBack = { navController.popBackStack() }, // again, for going back
 
-                onNavigateToDetail = { entityId ->
-                    navController.navigate("detail/$entityId")
-                }
+                onNavigateToDetail = navigateToDetail
             )
         }
     }
