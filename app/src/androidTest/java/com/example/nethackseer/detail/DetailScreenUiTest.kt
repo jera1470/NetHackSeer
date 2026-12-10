@@ -10,6 +10,7 @@ import androidx.compose.ui.test.performScrollTo
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.example.nethackseer.ui.detail.ArtifactDetails
 import com.example.nethackseer.ui.detail.DetailScreenContent
+import com.example.nethackseer.ui.detail.DungeonFeatureDetails
 import com.example.nethackseer.ui.detail.EntityUiState
 import com.example.nethackseer.ui.detail.IntrinsicChance
 import com.example.nethackseer.ui.detail.ItemDetails
@@ -178,6 +179,27 @@ class DetailScreenUiTest {
         composeTestRule.onNodeWithText("Immunity to fire damage").assertIsDisplayed()
         composeTestRule.onNodeWithText("Description").assertIsDisplayed()
         composeTestRule.onNodeWithText("Prevents damage from fire and heat attacks.").assertIsDisplayed()
+    }
+
+    // verifies DungeonFeatureSuccess renders category and placeholder description
+    @Test
+    fun dungeonFeatureSuccess_boilerplate_rendersCategoryAndPlaceholder() {
+        val details = DungeonFeatureDetails(
+            name = "altar",
+            category = "furniture",
+            symbol = "S_ALTAR",
+            color = "CLR_WHITE",
+            summary = "",
+            description = "",
+            effects = emptyList()
+        )
+
+        setDetailContent(EntityUiState.DungeonFeatureSuccess(details))
+
+        composeTestRule.onNodeWithText("Altar").assertIsDisplayed()
+        composeTestRule.onNodeWithText("Category").assertIsDisplayed()
+        composeTestRule.onNodeWithText("Furniture").assertIsDisplayed()
+        composeTestRule.onNodeWithText("Details coming soon.").assertIsDisplayed()
     }
 
     // Verifies clicking top app bar Back button invokes onBack callback

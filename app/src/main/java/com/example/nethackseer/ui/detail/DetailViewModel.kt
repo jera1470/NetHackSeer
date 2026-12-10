@@ -8,6 +8,7 @@ import androidx.lifecycle.viewModelScope
 import androidx.lifecycle.viewmodel.CreationExtras
 import com.example.nethackseer.data.NetHackRepository
 import com.example.nethackseer.data.local.entity.ArtifactEntity
+import com.example.nethackseer.data.local.entity.DungeonFeatureEntity
 import com.example.nethackseer.data.local.entity.ItemEntity
 import com.example.nethackseer.data.local.entity.MonsterEntity
 import com.example.nethackseer.data.local.entity.PropertyEntity
@@ -103,12 +104,23 @@ data class PropertyDetails(
     val type: String
 )
 
+data class DungeonFeatureDetails(
+    val name: String,
+    val category: String,
+    val symbol: String,
+    val color: String,
+    val summary: String,
+    val description: String,
+    val effects: List<String> = emptyList()
+)
+
 sealed class EntityUiState {
     object Loading : EntityUiState()
     data class MonsterSuccess(val monsterDetails: MonsterDetails) : EntityUiState()
     data class ItemSuccess(val itemDetails: ItemDetails) : EntityUiState()
     data class ArtifactSuccess(val artifactDetails: ArtifactDetails) : EntityUiState()
     data class PropertySuccess(val propertyDetails: PropertyDetails) : EntityUiState()
+    data class DungeonFeatureSuccess(val dungeonFeatureDetails: DungeonFeatureDetails) : EntityUiState()
     data class Error(val message: String) : EntityUiState()
 }
 
@@ -183,6 +195,13 @@ class DetailViewModel(
                 return@launch
             }
 
+            // dungeon feature code
+            val dungeonFeature = repository.getDungeonFeatureByName(entityId).first()
+            if (dungeonFeature != null) {
+                _uiState.value = EntityUiState.DungeonFeatureSuccess(mapToDungeonFeatureDetails(dungeonFeature))
+                return@launch
+            }
+
             _uiState.value = EntityUiState.Error("Entity '$entityId' not found")
         }
     }
@@ -247,7 +266,7 @@ class DetailViewModel(
 
         val conferredIntrinsics = baseConferred.map { id ->
             val isBeeOrScorpion = monster.name.contains("killer bee", ignoreCase = true) || monster.name.contains("scorpion", ignoreCase = true)
-            val (num, den) = when {
+            val [num, den] = when {
                 id.contains("TELEPATHY", ignoreCase = true) -> 1L to 1L
                 id.contains("TELEPORT", ignoreCase = true) && !id.contains(
                     "CONTROL",
@@ -607,6 +626,24 @@ class DetailViewModel(
             specialEffects = specialEffects,
             symbol = baseItem?.symbol ?: "WEAPON_CLASS",
             color = baseItem?.color ?: "HI_METAL"
+        )
+    }
+
+    private fun mapToDungeonFeatureDetails(feature: DungeonFeatureEntity): DungeonFeatureDetails {
+        val effectsList = if (feature.effects.isNotBlank()) {
+            feature.effects.split("|").map { it.trim() }.filter { it.isNotEmpty() }
+        } else {
+            emptyList()
+        }
+
+        return DungeonFeatureDetails(
+            name = feature.name,
+            category = feature.category,
+            symbol = feature.symbol,
+            color = feature.color,
+            summary = feature.summary,
+            description = feature.description,
+            effects = effectsList
         )
     }
 

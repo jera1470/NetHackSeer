@@ -112,6 +112,18 @@ fun DetailScreenContent(
                             is EntityUiState.PropertySuccess -> {
                                 Text(text = uiState.propertyDetails.name, color = White)
                             }
+                            is EntityUiState.DungeonFeatureSuccess -> {
+                                val details = uiState.dungeonFeatureDetails
+                                Text(text = details.name, color = White)
+                                Text(text = " (", color = White)
+                                Text(
+                                    text = getDisplayChar(details.symbol),
+                                    color = getNetHackColor(details.color),
+                                    fontFamily = FontFamily.Monospace,
+                                    modifier = Modifier.background(Black)
+                                )
+                                Text(text = ")", color = White)
+                            }
                         }
                     }
                 },
@@ -827,6 +839,97 @@ fun DetailScreenContent(
                                 text = details.description,
                                 style = Typography.bodyLarge
                             )
+                        }
+                    }
+                }
+            }
+
+            is EntityUiState.DungeonFeatureSuccess -> {
+                val details = uiState.dungeonFeatureDetails
+                Column(
+                    modifier = Modifier
+                        .padding(paddingValues)
+                        .fillMaxSize()
+                        .padding(16.dp)
+                        .verticalScroll(rememberScrollState())
+                ) {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Text(
+                            text = details.name.replaceFirstChar {
+                                if (it.isLowerCase()) it.titlecase() else it.toString()
+                            },
+                            style = Typography.headlineLarge,
+                            color = DarkRed,
+                            modifier = Modifier.weight(1f)
+                        )
+                        Text(
+                            text = getDisplayChar(details.symbol),
+                            style = Typography.headlineLarge.copy(fontFamily = FontFamily.Monospace),
+                            color = getNetHackColor(details.color),
+                            modifier = Modifier.background(Black)
+                        )
+                    }
+
+                    Spacer(modifier = Modifier.height(12.dp))
+
+                    val formattedCategory = details.category.replaceFirstChar {
+                        if (it.isLowerCase()) it.titlecase() else it.toString()
+                    }
+                    StatBox("Category", formattedCategory)
+
+                    if (details.summary.isNotBlank()) {
+                        Spacer(modifier = Modifier.height(12.dp))
+                        Card(
+                            modifier = Modifier.fillMaxWidth(),
+                            colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant),
+                            border = BorderStroke(1.dp, MaterialTheme.colorScheme.outline)
+                        ) {
+                            Column(modifier = Modifier.padding(12.dp)) {
+                                Text(
+                                    text = "Summary",
+                                    style = Typography.labelLarge,
+                                    color = MaterialTheme.colorScheme.secondary,
+                                    modifier = Modifier.padding(bottom = 4.dp)
+                                )
+                                Text(
+                                    text = details.summary,
+                                    style = Typography.bodyLarge
+                                )
+                            }
+                        }
+                    }
+
+                    Spacer(modifier = Modifier.height(12.dp))
+
+                    Card(
+                        modifier = Modifier.fillMaxWidth(),
+                        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant),
+                        border = BorderStroke(1.dp, MaterialTheme.colorScheme.outline)
+                    ) {
+                        Column(modifier = Modifier.padding(12.dp)) {
+                            Text(
+                                text = "Description",
+                                style = Typography.labelLarge,
+                                color = MaterialTheme.colorScheme.secondary,
+                                modifier = Modifier.padding(bottom = 4.dp)
+                            )
+                            Text(
+                                text = details.description.ifBlank { "Details coming soon." },
+                                style = Typography.bodyLarge
+                            )
+                        }
+                    }
+
+                    if (details.effects.isNotEmpty()) {
+                        Spacer(modifier = Modifier.height(16.dp))
+                        Text(
+                            text = "Effects",
+                            style = Typography.titleMedium,
+                            color = MaterialTheme.colorScheme.secondary,
+                            modifier = Modifier.padding(bottom = 4.dp)
+                        )
+                        details.effects.forEach { effect ->
+                            PropertyBullet(text = effect)
                         }
                     }
                 }
