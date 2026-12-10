@@ -5,11 +5,13 @@ import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
 import com.example.nethackseer.data.local.AppDatabase
 import com.example.nethackseer.data.local.dao.ArtifactDao
+import com.example.nethackseer.data.local.dao.DungeonFeatureDao
 import com.example.nethackseer.data.local.dao.ItemDao
 import com.example.nethackseer.data.local.dao.MonsterDao
 import com.example.nethackseer.data.local.dao.PropertyDao
 import com.example.nethackseer.data.local.entity.ArtifactEntity
 import com.example.nethackseer.data.local.entity.Attack
+import com.example.nethackseer.data.local.entity.DungeonFeatureEntity
 import com.example.nethackseer.data.local.entity.ItemEntity
 import com.example.nethackseer.data.local.entity.MonsterEntity
 import com.example.nethackseer.data.local.entity.PropertyEntity
@@ -32,6 +34,7 @@ class RoomDaoTest {
     private lateinit var itemDao: ItemDao
     private lateinit var propertyDao: PropertyDao
     private lateinit var artifactDao: ArtifactDao
+    private lateinit var dungeonFeatureDao: DungeonFeatureDao
 
     private fun createAttack() = Attack(
         type = "AT_BITE",
@@ -119,6 +122,7 @@ class RoomDaoTest {
         itemDao = db.itemDao()
         propertyDao = db.propertyDao()
         artifactDao = db.artifactDao()
+        dungeonFeatureDao = db.dungeonFeatureDao()
     }
 
     @After
@@ -249,5 +253,26 @@ class RoomDaoTest {
 
         val allNames = propertyDao.getAllNames().first()
         assertEquals(3, allNames.size)
+    }
+
+    // verifies dungeonFeatureDao insert, wildcard search, and name lookup
+    @Test
+    fun dungeonFeatureDao_insertSearchAndGetByName() = runBlocking {
+        val features = listOf(
+            DungeonFeatureEntity("altar", "furniture", "S_ALTAR", "CLR_WHITE"),
+            DungeonFeatureEntity("arrow trap", "trap", "S_TRAP", "CLR_CYAN")
+        )
+        dungeonFeatureDao.insertAll(features)
+
+        val altar = dungeonFeatureDao.getDungeonFeatureByName("altar").first()
+        assertNotNull(altar)
+        assertEquals("furniture", altar?.category)
+
+        val searchTrap = dungeonFeatureDao.search("%trap%").first()
+        assertEquals(1, searchTrap.size)
+        assertEquals("arrow trap", searchTrap.first().name)
+
+        val allNames = dungeonFeatureDao.getAllNames().first()
+        assertEquals(listOf("altar", "arrow trap"), allNames)
     }
 }

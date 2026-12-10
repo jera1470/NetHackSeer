@@ -1,11 +1,13 @@
 package com.example.nethackseer.data
 
 import com.example.nethackseer.data.local.dao.ArtifactDao
+import com.example.nethackseer.data.local.dao.DungeonFeatureDao
 import com.example.nethackseer.data.local.dao.ItemDao
 import com.example.nethackseer.data.local.dao.MonsterDao
 import com.example.nethackseer.data.local.dao.PropertyDao
 import com.example.nethackseer.data.local.entity.ArtifactEntity
 import com.example.nethackseer.data.local.entity.Attack
+import com.example.nethackseer.data.local.entity.DungeonFeatureEntity
 import com.example.nethackseer.data.local.entity.ItemEntity
 import com.example.nethackseer.data.local.entity.MonsterEntity
 import com.example.nethackseer.data.local.entity.PropertyEntity
@@ -95,6 +97,27 @@ class FakeArtifactDao(initial: List<ArtifactEntity> = emptyList()) : ArtifactDao
     }
 
     override fun getArtifactByName(name: String): Flow<ArtifactEntity?> = _entities.map { list ->
+        list.find { it.name.equals(name, ignoreCase = true) }
+    }
+}
+
+class FakeDungeonFeatureDao(initial: List<DungeonFeatureEntity> = emptyList()) : DungeonFeatureDao {
+    private val _entities = MutableStateFlow(initial)
+
+    override suspend fun insertAll(entities: List<DungeonFeatureEntity>) {
+        _entities.value = entities
+    }
+
+    override fun getAll(): Flow<List<DungeonFeatureEntity>> = _entities
+
+    override fun getAllNames(): Flow<List<String>> = _entities.map { it.map { d -> d.name }.sorted() }
+
+    override fun search(query: String): Flow<List<DungeonFeatureEntity>> = _entities.map { list ->
+        val clean = query.replace("%", "").trim().lowercase()
+        list.filter { it.name.contains(clean, ignoreCase = true) }
+    }
+
+    override fun getDungeonFeatureByName(name: String): Flow<DungeonFeatureEntity?> = _entities.map { list ->
         list.find { it.name.equals(name, ignoreCase = true) }
     }
 }
@@ -264,5 +287,23 @@ object TestEntityFactory {
         description = description,
         summary = summary,
         type = type
+    )
+
+    fun createDungeonFeature(
+        name: String,
+        category: String = "furniture",
+        symbol: String = "S_ALTAR",
+        color: String = "CLR_WHITE",
+        summary: String = "",
+        description: String = "",
+        effects: String = ""
+    ) = DungeonFeatureEntity(
+        name = name,
+        category = category,
+        symbol = symbol,
+        color = color,
+        summary = summary,
+        description = description,
+        effects = effects
     )
 }

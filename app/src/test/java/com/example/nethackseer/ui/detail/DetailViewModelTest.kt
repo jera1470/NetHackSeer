@@ -2,6 +2,7 @@ package com.example.nethackseer.ui.detail
 
 import androidx.lifecycle.SavedStateHandle
 import com.example.nethackseer.data.FakeArtifactDao
+import com.example.nethackseer.data.FakeDungeonFeatureDao
 import com.example.nethackseer.data.FakeItemDao
 import com.example.nethackseer.data.FakeMonsterDao
 import com.example.nethackseer.data.FakePropertyDao
@@ -26,6 +27,7 @@ class DetailViewModelTest {
     private lateinit var itemDao: FakeItemDao
     private lateinit var propertyDao: FakePropertyDao
     private lateinit var artifactDao: FakeArtifactDao
+    private lateinit var dungeonFeatureDao: FakeDungeonFeatureDao
     private lateinit var repository: NetHackRepository
 
     @Before
@@ -105,12 +107,20 @@ class DetailViewModelTest {
             type = "damage"
         )
 
+        val testDungeonFeature = TestEntityFactory.createDungeonFeature(
+            name = "altar",
+            category = "furniture",
+            symbol = "S_ALTAR",
+            color = "CLR_WHITE"
+        )
+
         monsterDao = FakeMonsterDao(listOf(testMonster))
         itemDao = FakeItemDao(listOf(testItem))
         propertyDao = FakePropertyDao(listOf(testProperty, attackTypeProp, damageTypeProp))
         artifactDao = FakeArtifactDao(listOf(testArtifact))
+        dungeonFeatureDao = FakeDungeonFeatureDao(listOf(testDungeonFeature))
 
-        repository = NetHackRepository(monsterDao, itemDao, propertyDao, artifactDao)
+        repository = NetHackRepository(monsterDao, itemDao, propertyDao, artifactDao, dungeonFeatureDao)
     }
 
     // Emits MonsterSuccess with complete stats, resistances, attacks, and conferred intrinsics
@@ -202,6 +212,23 @@ class DetailViewModelTest {
         assertEquals("Prevents damage from fire and heat attacks.", details.description)
         assertEquals("Immunity to fire damage", details.summary)
         assertEquals("intrinsic", details.type)
+    }
+
+    // emits DungeonFeatureSuccess with category and glyph metadata
+    @Test
+    fun loadEntity_dungeonFeature_emitsDungeonFeatureSuccess() = runTest {
+        val savedStateHandle = SavedStateHandle(mapOf("entityId" to "altar"))
+        val viewModel = DetailViewModel(savedStateHandle, repository)
+
+        val state = viewModel.uiState.first { it !is EntityUiState.Loading }
+        assertTrue("Expected DungeonFeatureSuccess but got $state", state is EntityUiState.DungeonFeatureSuccess)
+
+        val details = (state as EntityUiState.DungeonFeatureSuccess).dungeonFeatureDetails
+        assertEquals("altar", details.name)
+        assertEquals("furniture", details.category)
+        assertEquals("S_ALTAR", details.symbol)
+        assertEquals("CLR_WHITE", details.color)
+        assertTrue(details.effects.isEmpty())
     }
 
     // Calculates conferred intrinsics and giant percentage chance for giant monsters

@@ -7,11 +7,13 @@ import androidx.room.RoomDatabase
 import androidx.room.TypeConverters
 import androidx.sqlite.db.SupportSQLiteDatabase
 import com.example.nethackseer.data.local.dao.ArtifactDao
+import com.example.nethackseer.data.local.dao.DungeonFeatureDao
 import com.example.nethackseer.data.local.dao.ItemDao
 import com.example.nethackseer.data.local.dao.MonsterDao
 import com.example.nethackseer.data.local.dao.PropertyDao
 import com.example.nethackseer.data.local.entity.ArtifactEntity
 import com.example.nethackseer.data.local.entity.Attack
+import com.example.nethackseer.data.local.entity.DungeonFeatureEntity
 import com.example.nethackseer.data.local.entity.ItemEntity
 import com.example.nethackseer.data.local.entity.MonsterEntity
 import com.example.nethackseer.data.local.entity.PropertyEntity
@@ -21,8 +23,14 @@ import org.json.JSONArray
 import java.io.IOException
 
 @Database(
-    entities = [MonsterEntity::class, ItemEntity::class, PropertyEntity::class, ArtifactEntity::class],
-    version = 10,
+    entities = [
+        MonsterEntity::class,
+        ItemEntity::class,
+        PropertyEntity::class,
+        ArtifactEntity::class,
+        DungeonFeatureEntity::class
+    ],
+    version = 11,
     exportSchema = true
 )
 @TypeConverters(Converters::class)
@@ -31,6 +39,7 @@ abstract class AppDatabase : RoomDatabase() {
     abstract fun itemDao(): ItemDao
     abstract fun propertyDao(): PropertyDao
     abstract fun artifactDao(): ArtifactDao
+    abstract fun dungeonFeatureDao(): DungeonFeatureDao
 
     companion object {
         @Volatile
@@ -66,6 +75,7 @@ abstract class AppDatabase : RoomDatabase() {
                     db.execSQL("DELETE FROM items")
                     db.execSQL("DELETE FROM properties")
                     db.execSQL("DELETE FROM artifacts")
+                    db.execSQL("DELETE FROM dungeon_features")
 
                     val monsterDao = database.monsterDao()
                     prePopulateMonsters(context, monsterDao)
@@ -75,6 +85,8 @@ abstract class AppDatabase : RoomDatabase() {
                     prePopulateProperties(context, propertyDao)
                     val artifactDao = database.artifactDao()
                     prePopulateArtifacts(context, artifactDao)
+                    val dungeonFeatureDao = database.dungeonFeatureDao()
+                    prePopulateDungeonFeatures(context, dungeonFeatureDao)
                 }
             }
         }
@@ -290,6 +302,44 @@ abstract class AppDatabase : RoomDatabase() {
                 artifactList.add(artifactEntity)
             }
             dao.insertAll(artifactList)
+        }
+
+        private suspend fun prePopulateDungeonFeatures(context: Context, dao: DungeonFeatureDao) {
+            val jsonString: String
+            try {
+                jsonString = context.assets.open("nethack_data/nethack500/dungeon500.json").bufferedReader()
+                    .use { it.readText() }
+            } catch (ioException: IOException) {
+                ioException.printStackTrace()
+                return
+            }
+
+            val jsonArray = JSONArray(jsonString)
+            val featureList = mutableListOf<DungeonFeatureEntity>()
+            for (i in 0 until jsonArray.length()) {
+                val jsonObject = jsonArray.getJSONObject(i)
+
+                val effectsArray = jsonObject.optJSONArray("effects")
+                val effectsList = mutableListOf<String>()
+                if (effectsArray != null) {
+                    for (j in 0 until effectsArray.length()) {
+                        effectsList.add(effectsArray.getString(j))
+                    }
+                }
+
+                featureList.add(
+                    DungeonFeatureEntity(
+                        name = jsonObject.getString("name"),
+                        category = jsonObject.getString("category"),
+                        symbol = jsonObject.getString("symbol"),
+                        color = jsonObject.getString("color"),
+                        summary = jsonObject.optString("summary", ""),
+                        description = jsonObject.optString("description", ""),
+                        effects = effectsList.joinToString("|")
+                    )
+                )
+            }
+            dao.insertAll(featureList)
         }
     }
 }

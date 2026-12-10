@@ -55,6 +55,9 @@ class NetHackUtilsTest {
         assertEquals("ant / insect", getSymbolDisplayName("S_ANT"))
         assertEquals("canine", getSymbolDisplayName("S_DOG"))
         assertEquals("dragon", getSymbolDisplayName("S_DRAGON"))
+        assertEquals("furniture", getSymbolDisplayName("S_ALTAR"))
+        assertEquals("terrain", getSymbolDisplayName("S_LAVA"))
+        assertEquals("trap", getSymbolDisplayName("S_TRAP"))
     }
 
     // getNetHackColor returns valid Compose Color instances

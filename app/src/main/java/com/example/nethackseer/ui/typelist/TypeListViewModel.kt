@@ -69,6 +69,15 @@ class TypeListViewModel(
                 )
             }
         }
+        "dungeon_feature" -> repository.allDungeonFeatures.map { features ->
+            features.map { feature ->
+                EntitySummary(
+                    name = feature.name,
+                    symbol = feature.symbol,
+                    color = feature.color
+                )
+            }
+        }
         else -> flowOf(null)
     }
 

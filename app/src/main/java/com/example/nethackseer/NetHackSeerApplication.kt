@@ -16,6 +16,7 @@ class NetHackSeerApplication : Application() {
         database.monsterDao(),
         database.itemDao(),
         database.propertyDao(),
-        database.artifactDao()
+        database.artifactDao(),
+        database.dungeonFeatureDao()
     )}
 }

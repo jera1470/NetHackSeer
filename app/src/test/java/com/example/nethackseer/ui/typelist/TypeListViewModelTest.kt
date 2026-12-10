@@ -2,6 +2,7 @@ package com.example.nethackseer.ui.typelist
 
 import androidx.lifecycle.SavedStateHandle
 import com.example.nethackseer.data.FakeArtifactDao
+import com.example.nethackseer.data.FakeDungeonFeatureDao
 import com.example.nethackseer.data.FakeItemDao
 import com.example.nethackseer.data.FakeMonsterDao
 import com.example.nethackseer.data.FakePropertyDao
@@ -25,6 +26,7 @@ class TypeListViewModelTest {
     private lateinit var itemDao: FakeItemDao
     private lateinit var propertyDao: FakePropertyDao
     private lateinit var artifactDao: FakeArtifactDao
+    private lateinit var dungeonFeatureDao: FakeDungeonFeatureDao
     private lateinit var repository: NetHackRepository
 
     @Before
@@ -51,12 +53,18 @@ class TypeListViewModelTest {
             TestEntityFactory.createProperty("MS_BARK", "bark", type = "sound")
         )
 
+        val dungeonFeatures = listOf(
+            TestEntityFactory.createDungeonFeature("altar", category = "furniture", symbol = "S_ALTAR"),
+            TestEntityFactory.createDungeonFeature("arrow trap", category = "trap", symbol = "S_TRAP", color = "CLR_CYAN")
+        )
+
         monsterDao = FakeMonsterDao(monsters)
         itemDao = FakeItemDao(items)
         propertyDao = FakePropertyDao(properties)
         artifactDao = FakeArtifactDao(artifacts)
+        dungeonFeatureDao = FakeDungeonFeatureDao(dungeonFeatures)
 
-        repository = NetHackRepository(monsterDao, itemDao, propertyDao, artifactDao)
+        repository = NetHackRepository(monsterDao, itemDao, propertyDao, artifactDao, dungeonFeatureDao)
     }
 
     // Emits Success state containing mapped monster entities
@@ -134,6 +142,22 @@ class TypeListViewModelTest {
         assertEquals("sound", success.listObj[0].symbol)
         assertEquals("Fire resistance", success.listObj[1].name)
         assertEquals("intrinsic", success.listObj[1].symbol)
+    }
+
+    // emits Success state containing mapped dungeon feature entities
+    @Test
+    fun loadType_dungeonFeature_emitsDungeonFeatureList() = runTest {
+        val savedStateHandle = SavedStateHandle(mapOf("typeId" to "dungeon_feature"))
+        val viewModel = TypeListViewModel(savedStateHandle, repository)
+
+        val state = viewModel.uiState.first { it !is TypeUiState.Loading }
+
+        assertTrue("Expected Success state but got $state", state is TypeUiState.Success)
+        val success = state as TypeUiState.Success
+        assertEquals("dungeon_feature", success.type)
+        assertEquals(2, success.listObj.size)
+        assertTrue(success.listObj.any { it.name == "altar" && it.symbol == "S_ALTAR" })
+        assertTrue(success.listObj.any { it.name == "arrow trap" && it.symbol == "S_TRAP" })
     }
 
     // Emits Error state when provided an invalid or unknown category type ID

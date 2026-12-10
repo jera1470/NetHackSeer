@@ -1,0 +1,335 @@
+[
+  {
+    "name": "altar",
+    "category": "furniture",
+    "symbol": "S_ALTAR",
+    "color": "CLR_WHITE",
+    "summary": "",
+    "description": "",
+    "effects": []
+  },
+  {
+    "name": "fountain",
+    "category": "furniture",
+    "symbol": "S_FOUNTAIN",
+    "color": "CLR_BRIGHT_BLUE",
+    "summary": "",
+    "description": "",
+    "effects": []
+  },
+  {
+    "name": "sink",
+    "category": "furniture",
+    "symbol": "S_SINK",
+    "color": "CLR_WHITE",
+    "summary": "",
+    "description": "",
+    "effects": []
+  },
+  {
+    "name": "throne",
+    "category": "furniture",
+    "symbol": "S_THRONE",
+    "color": "CLR_YELLOW",
+    "summary": "",
+    "description": "",
+    "effects": []
+  },
+  {
+    "name": "grave",
+    "category": "furniture",
+    "symbol": "S_GRAVE",
+    "color": "CLR_WHITE",
+    "summary": "",
+    "description": "",
+    "effects": []
+  },
+  {
+    "name": "tree",
+    "category": "furniture",
+    "symbol": "S_TREE",
+    "color": "CLR_GREEN",
+    "summary": "",
+    "description": "",
+    "effects": []
+  },
+  {
+    "name": "door",
+    "category": "terrain",
+    "symbol": "S_DOOR",
+    "color": "CLR_BROWN",
+    "summary": "",
+    "description": "",
+    "effects": []
+  },
+  {
+    "name": "iron bars",
+    "category": "terrain",
+    "symbol": "S_IRONBARS",
+    "color": "CLR_CYAN",
+    "summary": "",
+    "description": "",
+    "effects": []
+  },
+  {
+    "name": "stairs",
+    "category": "terrain",
+    "symbol": "S_STAIRS",
+    "color": "CLR_WHITE",
+    "summary": "",
+    "description": "",
+    "effects": []
+  },
+  {
+    "name": "ladder",
+    "category": "terrain",
+    "symbol": "S_LADDER",
+    "color": "CLR_BROWN",
+    "summary": "",
+    "description": "",
+    "effects": []
+  },
+  {
+    "name": "pool / moat",
+    "category": "terrain",
+    "symbol": "S_POOL",
+    "color": "CLR_BLUE",
+    "summary": "",
+    "description": "",
+    "effects": []
+  },
+  {
+    "name": "lava",
+    "category": "terrain",
+    "symbol": "S_LAVA",
+    "color": "CLR_RED",
+    "summary": "",
+    "description": "",
+    "effects": []
+  },
+  {
+    "name": "ice",
+    "category": "terrain",
+    "symbol": "S_ICE",
+    "color": "CLR_BRIGHT_BLUE",
+    "summary": "",
+    "description": "",
+    "effects": []
+  },
+  {
+    "name": "drawbridge",
+    "category": "terrain",
+    "symbol": "S_DRAWBRIDGE",
+    "color": "CLR_BROWN",
+    "summary": "",
+    "description": "",
+    "effects": []
+  },
+  {
+    "name": "arrow trap",
+    "category": "trap",
+    "symbol": "S_TRAP",
+    "color": "CLR_CYAN",
+    "summary": "",
+    "description": "",
+    "effects": []
+  },
+  {
+    "name": "dart trap",
+    "category": "trap",
+    "symbol": "S_TRAP",
+    "color": "CLR_CYAN",
+    "summary": "",
+    "description": "",
+    "effects": []
+  },
+  {
+    "name": "falling rock trap",
+    "category": "trap",
+    "symbol": "S_TRAP",
+    "color": "CLR_GRAY",
+    "summary": "",
+    "description": "",
+    "effects": []
+  },
+  {
+    "name": "squeaky board",
+    "category": "trap",
+    "symbol": "S_TRAP",
+    "color": "CLR_BROWN",
+    "summary": "",
+    "description": "",
+    "effects": []
+  },
+  {
+    "name": "bear trap",
+    "category": "trap",
+    "symbol": "S_TRAP",
+    "color": "CLR_CYAN",
+    "summary": "",
+    "description": "",
+    "effects": []
+  },
+  {
+    "name": "land mine",
+    "category": "trap",
+    "symbol": "S_TRAP",
+    "color": "CLR_RED",
+    "summary": "",
+    "description": "",
+    "effects": []
+  },
+  {
+    "name": "rolling boulder trap",
+    "category": "trap",
+    "symbol": "S_TRAP",
+    "color": "CLR_GRAY",
+    "summary": "",
+    "description": "",
+    "effects": []
+  },
+  {
+    "name": "sleeping gas trap",
+    "category": "trap",
+    "symbol": "S_TRAP",
+    "color": "CLR_BRIGHT_BLUE",
+    "summary": "",
+    "description": "",
+    "effects": []
+  },
+  {
+    "name": "rust trap",
+    "category": "trap",
+    "symbol": "S_TRAP",
+    "color": "CLR_BLUE",
+    "summary": "",
+    "description": "",
+    "effects": []
+  },
+  {
+    "name": "fire trap",
+    "category": "trap",
+    "symbol": "S_TRAP",
+    "color": "CLR_ORANGE",
+    "summary": "",
+    "description": "",
+    "effects": []
+  },
+  {
+    "name": "pit",
+    "category": "trap",
+    "symbol": "S_TRAP",
+    "color": "CLR_BROWN",
+    "summary": "",
+    "description": "",
+    "effects": []
+  },
+  {
+    "name": "spiked pit",
+    "category": "trap",
+    "symbol": "S_TRAP",
+    "color": "CLR_RED",
+    "summary": "",
+    "description": "",
+    "effects": []
+  },
+  {
+    "name": "hole",
+    "category": "trap",
+    "symbol": "S_TRAP",
+    "color": "CLR_BROWN",
+    "summary": "",
+    "description": "",
+    "effects": []
+  },
+  {
+    "name": "trap door",
+    "category": "trap",
+    "symbol": "S_TRAP",
+    "color": "CLR_BROWN",
+    "summary": "",
+    "description": "",
+    "effects": []
+  },
+  {
+    "name": "teleportation trap",
+    "category": "trap",
+    "symbol": "S_TRAP",
+    "color": "CLR_MAGENTA",
+    "summary": "",
+    "description": "",
+    "effects": []
+  },
+  {
+    "name": "level teleporter",
+    "category": "trap",
+    "symbol": "S_TRAP",
+    "color": "CLR_MAGENTA",
+    "summary": "",
+    "description": "",
+    "effects": []
+  },
+  {
+    "name": "magic portal",
+    "category": "trap",
+    "symbol": "S_TRAP",
+    "color": "CLR_BRIGHT_BLUE",
+    "summary": "",
+    "description": "",
+    "effects": []
+  },
+  {
+    "name": "web",
+    "category": "trap",
+    "symbol": "S_TRAP",
+    "color": "CLR_WHITE",
+    "summary": "",
+    "description": "",
+    "effects": []
+  },
+  {
+    "name": "statue trap",
+    "category": "trap",
+    "symbol": "S_TRAP",
+    "color": "CLR_WHITE",
+    "summary": "",
+    "description": "",
+    "effects": []
+  },
+  {
+    "name": "magic trap",
+    "category": "trap",
+    "symbol": "S_TRAP",
+    "color": "CLR_MAGENTA",
+    "summary": "",
+    "description": "",
+    "effects": []
+  },
+  {
+    "name": "anti-magic field",
+    "category": "trap",
+    "symbol": "S_TRAP",
+    "color": "CLR_MAGENTA",
+    "summary": "",
+    "description": "",
+    "effects": []
+  },
+  {
+    "name": "polymorph trap",
+    "category": "trap",
+    "symbol": "S_TRAP",
+    "color": "CLR_GREEN",
+    "summary": "",
+    "description": "",
+    "effects": []
+  },
+  {
+    "name": "vibrating square",
+    "category": "trap",
+    "symbol": "S_TRAP",
+    "color": "CLR_MAGENTA",
+    "summary": "",
+    "description": "",
+    "effects": []
+  }
+]

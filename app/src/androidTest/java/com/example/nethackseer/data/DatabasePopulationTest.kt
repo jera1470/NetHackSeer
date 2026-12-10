@@ -3,6 +3,7 @@ package com.example.nethackseer.data
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
 import com.example.nethackseer.data.local.AppDatabase
+import com.example.nethackseer.data.local.entity.DungeonFeatureEntity
 import com.example.nethackseer.data.local.entity.ItemEntity
 import com.example.nethackseer.data.local.entity.MonsterEntity
 import kotlinx.coroutines.CoroutineScope
@@ -25,6 +26,7 @@ class DatabasePopulationTest {
     private lateinit var database: AppDatabase
     private lateinit var monsters: List<MonsterEntity>
     private lateinit var items: List<ItemEntity>
+    private lateinit var dungeonFeatures: List<DungeonFeatureEntity>
 
     @Before
     fun setUp() = runBlocking {
@@ -36,6 +38,7 @@ class DatabasePopulationTest {
         withTimeout(10.seconds) {
             monsters = database.monsterDao().getAll().first { it.isNotEmpty() }
             items = database.itemDao().getAll().first { it.isNotEmpty() }
+            dungeonFeatures = database.dungeonFeatureDao().getAll().first { it.isNotEmpty() }
         }
     }
 
@@ -67,5 +70,13 @@ class DatabasePopulationTest {
     fun databasePopulation_items_containsAmuletOfYendor() {
         val amulet = items.find { it.name.contains("Amulet of Yendor", ignoreCase = true) }
         assertNotNull("Amulet of Yendor item should exist in database", amulet)
+    }
+
+    // verifies pre-seeded database contains dungeon features from dungeon500.json
+    @Test
+    fun databasePopulation_dungeonFeatures_containsAltarAndTraps() {
+        assertEquals(37, dungeonFeatures.size)
+        assertNotNull(dungeonFeatures.find { it.name == "altar" && it.category == "furniture" })
+        assertNotNull(dungeonFeatures.find { it.name == "arrow trap" && it.category == "trap" })
     }
 }
