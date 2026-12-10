@@ -179,7 +179,7 @@ fun HomeScreen(
                 )
                 ActionButton(
                     "Properties",
-                    onClick = { /*TODO*/ },
+                    onClick = { onNavigateToType("property") },
                     modifier = Modifier
                         .padding(8.dp)
                         .weight(1f)

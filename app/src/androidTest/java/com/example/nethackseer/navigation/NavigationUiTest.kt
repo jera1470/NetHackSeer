@@ -1,7 +1,9 @@
 package com.example.nethackseer.navigation
 
 import androidx.compose.ui.test.assertIsDisplayed
+import androidx.compose.ui.test.hasClickAction
 import androidx.compose.ui.test.hasSetTextAction
+import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.v2.createAndroidComposeRule
 import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onNodeWithContentDescription
@@ -52,6 +54,42 @@ class NavigationUiTest {
 
         composeTestRule.onNodeWithContentDescription("Back").performClick()
         composeTestRule.onNodeWithText("NetHackSeer").assertIsDisplayed()
+    }
+
+    // Verifies Properties category -> DetailScreen navigation and Back button return
+    // this is my example of AAA testing to get the idea of it
+    @Test
+    fun propertiesCategory_opensListAndNavigatesToDetail() {
+        // arrange
+        composeTestRule.onNodeWithText("Properties").performClick()
+        composeTestRule.waitUntil(timeoutMillis = 10_000) {
+            composeTestRule.onAllNodesWithText("Search Properties...").fetchSemanticsNodes().isNotEmpty()
+        }
+
+        // act
+        composeTestRule.onNode(hasSetTextAction()).performTextInput("bark")
+        Espresso.closeSoftKeyboard()
+        composeTestRule.waitUntil(timeoutMillis = 5_000) {
+            composeTestRule
+                .onAllNodes(hasText("bark") and hasClickAction() and !hasSetTextAction())
+                .fetchSemanticsNodes()
+                .isNotEmpty()
+        }
+        composeTestRule
+            .onNode(hasText("bark") and hasClickAction() and !hasSetTextAction())
+            .performClick()
+
+        // assert
+        composeTestRule.waitUntil(timeoutMillis = 5_000) {
+            composeTestRule.onAllNodesWithText("Description").fetchSemanticsNodes().isNotEmpty()
+        }
+        composeTestRule.onNodeWithText("Sound").assertIsDisplayed()
+        composeTestRule.onNodeWithText("The monster barks, and may howl on a full moon.").assertIsDisplayed()
+
+        composeTestRule.onNodeWithContentDescription("Back").performClick()
+        composeTestRule.waitUntil(timeoutMillis = 5_000) {
+            composeTestRule.onAllNodesWithText("Properties").fetchSemanticsNodes().isNotEmpty()
+        }
     }
 
     // Verifies Artifacts category -> DetailScreen navigation and system backstack popping
