@@ -120,4 +120,33 @@ class AssetJsonValidationTest {
             assertTrue("Artifact should have specialEffects array", obj.has("specialEffects") && obj["specialEffects"].isJsonArray)
         }
     }
+
+    // Check if dungeon500.json exists, is a valid array, and has valid feature fields
+    @Test
+    fun dungeon500Json_schema_isValid() {
+        // Arrange
+        val file = getAssetFile("nethack_data/nethack500/dungeon500.json")
+        assertTrue("dungeon500.json should exist", file.exists())
+
+        // Act
+        val jsonText = file.readText()
+        val jsonElement = JsonParser.parseString(jsonText)
+
+        // Assert
+        assertTrue("dungeon500.json root should be a JSON array", jsonElement.isJsonArray)
+        val jsonArray = jsonElement.asJsonArray
+        assertTrue("dungeon500.json should contain dungeon feature entries", jsonArray.size() >= 37)
+
+        val allowedCategories = setOf("furniture", "terrain", "trap")
+        for (element in jsonArray) {
+            val obj = element.asJsonObject
+            assertTrue("Entry should have name", obj.has("name") && !obj["name"].asString.isNullOrBlank())
+            assertTrue("Entry should have valid category", obj.has("category") && obj["category"].asString in allowedCategories)
+            assertTrue("Entry should have symbol", obj.has("symbol") && !obj["symbol"].asString.isNullOrBlank())
+            assertTrue("Entry should have color", obj.has("color") && !obj["color"].asString.isNullOrBlank())
+            assertTrue("Entry should have summary", obj.has("summary"))
+            assertTrue("Entry should have description", obj.has("description"))
+            assertTrue("Entry should have effects array", obj.has("effects") && obj["effects"].isJsonArray)
+        }
+    }
 }
