@@ -2,6 +2,7 @@ package com.example.nethackseer.ui.detail
 
 import androidx.lifecycle.SavedStateHandle
 import com.example.nethackseer.data.FakeArtifactDao
+import com.example.nethackseer.data.FakeDungeonFeatureDao
 import com.example.nethackseer.data.FakeItemDao
 import com.example.nethackseer.data.FakeMonsterDao
 import com.example.nethackseer.data.FakePropertyDao
@@ -26,6 +27,7 @@ class DetailViewModelTest {
     private lateinit var itemDao: FakeItemDao
     private lateinit var propertyDao: FakePropertyDao
     private lateinit var artifactDao: FakeArtifactDao
+    private lateinit var dungeonFeatureDao: FakeDungeonFeatureDao
     private lateinit var repository: NetHackRepository
 
     @Before
@@ -109,8 +111,9 @@ class DetailViewModelTest {
         itemDao = FakeItemDao(listOf(testItem))
         propertyDao = FakePropertyDao(listOf(testProperty, attackTypeProp, damageTypeProp))
         artifactDao = FakeArtifactDao(listOf(testArtifact))
+        dungeonFeatureDao = FakeDungeonFeatureDao(emptyList())
 
-        repository = NetHackRepository(monsterDao, itemDao, propertyDao, artifactDao)
+        repository = NetHackRepository(monsterDao, itemDao, propertyDao, artifactDao, dungeonFeatureDao)
     }
 
     // Emits MonsterSuccess with complete stats, resistances, attacks, and conferred intrinsics

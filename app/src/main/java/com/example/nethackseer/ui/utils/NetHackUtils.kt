@@ -79,6 +79,22 @@ fun getDisplayChar(symbol: String): String {
         "BALL_CLASS" -> "0"
         "CHAIN_CLASS" -> "_"
         "VENOM_CLASS" -> "."
+
+        "S_ALTAR" -> "_"
+        "S_FOUNTAIN" -> "{"
+        "S_SINK" -> "#"
+        "S_THRONE" -> "\\"
+        "S_GRAVE" -> "|"
+        "S_TREE" -> "#"
+        "S_DOOR" -> "+"
+        "S_IRONBARS" -> "#"
+        "S_STAIRS" -> ">"
+        "S_LADDER" -> ">"
+        "S_POOL" -> "}"
+        "S_LAVA" -> "}"
+        "S_ICE" -> "."
+        "S_DRAWBRIDGE" -> "#"
+        "S_TRAP" -> "^"
         
         else -> "?"
     }
@@ -226,6 +242,9 @@ fun getSymbolDisplayName(symbol: String): String {
         "S_DEMON" -> "demon"
         "S_EEL" -> "sea monster"
         "S_LIZARD" -> "lizard"
+
+        "S_IRONBARS" -> "iron bars"
+        "S_POOL" -> "pool / moat"
 
         else -> {
             var cleaned = symbol

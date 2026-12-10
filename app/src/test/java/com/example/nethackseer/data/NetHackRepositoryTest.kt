@@ -2,6 +2,7 @@ package com.example.nethackseer.data
 
 import com.example.nethackseer.data.local.entity.ArtifactEntity
 import com.example.nethackseer.data.local.entity.Attack
+import com.example.nethackseer.data.local.entity.DungeonFeatureEntity
 import com.example.nethackseer.data.local.entity.ItemEntity
 import com.example.nethackseer.data.local.entity.MonsterEntity
 import com.example.nethackseer.data.local.entity.PropertyEntity
@@ -19,6 +20,7 @@ class NetHackRepositoryTest {
     private lateinit var itemDao: FakeItemDao
     private lateinit var propertyDao: FakePropertyDao
     private lateinit var artifactDao: FakeArtifactDao
+    private lateinit var dungeonFeatureDao: FakeDungeonFeatureDao
     private lateinit var repository: NetHackRepository
 
     private fun createTestAttack() = Attack(
@@ -168,12 +170,18 @@ class NetHackRepositoryTest {
             )
         )
 
+        val testDungeonFeatures = listOf(
+            DungeonFeatureEntity("altar", "furniture", "S_ALTAR", "CLR_WHITE"),
+            DungeonFeatureEntity("arrow trap", "trap", "S_TRAP", "CLR_CYAN")
+        )
+
         monsterDao = FakeMonsterDao(testMonsters)
         itemDao = FakeItemDao(testItems)
         propertyDao = FakePropertyDao(testProperties)
         artifactDao = FakeArtifactDao(testArtifacts)
+        dungeonFeatureDao = FakeDungeonFeatureDao(testDungeonFeatures)
 
-        repository = NetHackRepository(monsterDao, itemDao, propertyDao, artifactDao)
+        repository = NetHackRepository(monsterDao, itemDao, propertyDao, artifactDao, dungeonFeatureDao)
     }
 
     // Empty or whitespace query returns empty list
@@ -295,12 +303,11 @@ class NetHackRepositoryTest {
         }
     }
 
-    // allNames combines names from all 4 DAOs in sorted order
+    // allNames combines names from all 5 DAOs in sorted order
     @Test
-    fun allNames_combinesAllFourDaosAlphabetically() = runBlocking {
+    fun allNames_combinesAllFiveDaosAlphabetically() = runBlocking {
         val allNames = repository.allNames.first()
-        // 2 monsters + 2 items + 2 artifacts + 1 property = 7 total names
-        assertEquals(7, allNames.size)
+        assertEquals(9, allNames.size)
         assertTrue(allNames.contains("Excalibur"))
         assertTrue(allNames.contains("The Orb of Fate"))
         assertTrue(allNames.contains("giant ant"))
@@ -308,10 +315,22 @@ class NetHackRepositoryTest {
         assertTrue(allNames.contains("long sword"))
         assertTrue(allNames.contains("crystal ball"))
         assertTrue(allNames.contains("Fire resistance"))
+        assertTrue(allNames.contains("altar"))
+        assertTrue(allNames.contains("arrow trap"))
 
         for (i in 0 until allNames.size - 1) {
             assertTrue("allNames must be sorted: '${allNames[i]}' <= '${allNames[i + 1]}'", allNames[i] <= allNames[i + 1])
         }
+    }
+
+    // search matches dungeon feature by name and glyph
+    @Test
+    fun search_byDungeonFeatureNameOrGlyph_returnsMatchingFeature() = runBlocking {
+        val byName = repository.searchMonstersItems("altar").first()
+        assertTrue(byName.any { it.name == "altar" && it.category == "dungeon_feature" })
+
+        val byGlyph = repository.searchMonstersItems("^").first()
+        assertTrue(byGlyph.any { it.name == "arrow trap" && it.category == "dungeon_feature" })
     }
 
     // Direct entity getters return expected entity

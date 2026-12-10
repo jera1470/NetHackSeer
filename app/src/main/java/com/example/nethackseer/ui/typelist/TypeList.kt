@@ -69,6 +69,7 @@ fun TypeList(
             "monster" -> "Monsters"
             "item" -> "Items"
             "property" -> "Properties"
+            "dungeon_feature" -> "Dungeon Features"
             else -> state.type.replaceFirstChar { it.uppercase() } + "s"
         }
         else -> "Category"

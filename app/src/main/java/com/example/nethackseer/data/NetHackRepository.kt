@@ -1,10 +1,12 @@
 package com.example.nethackseer.data
 
 import com.example.nethackseer.data.local.dao.ArtifactDao
+import com.example.nethackseer.data.local.dao.DungeonFeatureDao
 import com.example.nethackseer.data.local.dao.ItemDao
 import com.example.nethackseer.data.local.dao.MonsterDao
 import com.example.nethackseer.data.local.dao.PropertyDao
 import com.example.nethackseer.data.local.entity.ArtifactEntity
+import com.example.nethackseer.data.local.entity.DungeonFeatureEntity
 import com.example.nethackseer.data.local.entity.ItemEntity
 import com.example.nethackseer.data.local.entity.MonsterEntity
 import com.example.nethackseer.data.local.entity.PropertyEntity
@@ -18,23 +20,26 @@ class NetHackRepository(
     private val monsterDao: MonsterDao,
     private val itemDao: ItemDao,
     private val propertyDao: PropertyDao,
-    private val artifactDao: ArtifactDao
+    private val artifactDao: ArtifactDao,
+    private val dungeonFeatureDao: DungeonFeatureDao
 ) {
     val allMonsters: Flow<List<MonsterEntity>> = monsterDao.getAll()
     val allItems: Flow<List<ItemEntity>> = itemDao.getAll()
     val allArtifacts: Flow<List<ArtifactEntity>> = artifactDao.getAll()
     val allProperties: Flow<List<PropertyEntity>> = propertyDao.getAllProperties()
+    val allDungeonFeatures: Flow<List<DungeonFeatureEntity>> = dungeonFeatureDao.getAll()
 
     /**
-     * Get all names from monsters, items, properties, and artifacts, combined and sorted.
+     * Get all names from monsters, items, properties, artifacts, and dungeon features, combined and sorted.
      */
     val allNames: Flow<List<String>> = combine(
         monsterDao.getAllNames(),
         itemDao.getAllNames(),
         propertyDao.getAllNames(),
-        artifactDao.getAllNames()
-    ) { monsters, items, properties, artifacts ->
-        (monsters + items + properties + artifacts).sorted()
+        artifactDao.getAllNames(),
+        dungeonFeatureDao.getAllNames()
+    ) { monsters, items, properties, artifacts, dungeonFeatures ->
+        (monsters + items + properties + artifacts + dungeonFeatures).sorted()
     }
 
     /**
@@ -47,8 +52,9 @@ class NetHackRepository(
     fun searchMonstersItems(query: String): Flow<List<SearchResultItem>> = combine(
         allMonsters,
         allItems,
-        allArtifacts
-    ) { monsters, items, artifacts ->
+        allArtifacts,
+        allDungeonFeatures
+    ) { monsters, items, artifacts, dungeonFeatures ->
         val trimmedQuery = query.trim().lowercase()
         if (trimmedQuery.isEmpty()) {
             emptyList()
@@ -95,7 +101,21 @@ class NetHackRepository(
                 )
             }
 
-            (monsterResults + itemResults + artifactResults).sortedBy { it.name }
+            val dungeonFeatureResults = dungeonFeatures.filter { feature ->
+                feature.name.contains(trimmedQuery, ignoreCase = true) ||
+                        feature.category.contains(trimmedQuery, ignoreCase = true) ||
+                        getDisplayChar(feature.symbol).equals(trimmedQuery, ignoreCase = true) ||
+                        getSymbolDisplayName(feature.symbol).contains(trimmedQuery, ignoreCase = true)
+            }.map { feature ->
+                SearchResultItem(
+                    name = feature.name,
+                    category = "dungeon_feature",
+                    symbol = feature.symbol,
+                    color = feature.color
+                )
+            }
+
+            (monsterResults + itemResults + artifactResults + dungeonFeatureResults).sortedBy { it.name }
         }
     }
 
@@ -118,6 +138,12 @@ class NetHackRepository(
      * Get an artifact by name.
      */
     fun getArtifactByName(name: String): Flow<ArtifactEntity?> = artifactDao.getArtifactByName(name)
+
+    /**
+     * Get a dungeon feature by name.
+     */
+    fun getDungeonFeatureByName(name: String): Flow<DungeonFeatureEntity?> =
+        dungeonFeatureDao.getDungeonFeatureByName(name)
 
     /**
      * Resolves a list of property IDs (e.g., ["M1_ANIMAL", "M1_NOHANDS"]) into full PropertyEntity objects.
