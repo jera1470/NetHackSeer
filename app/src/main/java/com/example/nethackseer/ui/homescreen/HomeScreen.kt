@@ -163,7 +163,7 @@ fun HomeScreen(
                 )
                 ActionButton(
                     "Dungeon Features",
-                    onClick = { /*TODO*/ },
+                    onClick = { onNavigateToType("dungeon_feature") },
                     modifier = Modifier
                         .padding(8.dp)
                         .weight(1f)

@@ -92,6 +92,38 @@ class NavigationUiTest {
         }
     }
 
+    // verifies Dungeon Features category -> DetailScreen navigation and Back button return
+    @Test
+    fun dungeonFeaturesCategory_opensListAndNavigatesToDetail() {
+        composeTestRule.onNodeWithText("Dungeon Features").performClick()
+        composeTestRule.waitUntil(timeoutMillis = 10_000) {
+            composeTestRule.onAllNodesWithText("Search Dungeon Features...").fetchSemanticsNodes().isNotEmpty()
+        }
+
+        composeTestRule.onNode(hasSetTextAction()).performTextInput("altar")
+        Espresso.closeSoftKeyboard()
+        composeTestRule.waitUntil(timeoutMillis = 5_000) {
+            composeTestRule
+                .onAllNodes(hasText("altar") and hasClickAction() and !hasSetTextAction())
+                .fetchSemanticsNodes()
+                .isNotEmpty()
+        }
+        composeTestRule
+            .onNode(hasText("altar") and hasClickAction() and !hasSetTextAction())
+            .performClick()
+
+        composeTestRule.waitUntil(timeoutMillis = 5_000) {
+            composeTestRule.onAllNodesWithText("Furniture").fetchSemanticsNodes().isNotEmpty()
+        }
+        composeTestRule.onNodeWithText("Furniture").assertIsDisplayed()
+        composeTestRule.onNodeWithText("Details coming soon.").assertIsDisplayed()
+
+        composeTestRule.onNodeWithContentDescription("Back").performClick()
+        composeTestRule.waitUntil(timeoutMillis = 5_000) {
+            composeTestRule.onAllNodesWithText("Dungeon Features").fetchSemanticsNodes().isNotEmpty()
+        }
+    }
+
     // Verifies Artifacts category -> DetailScreen navigation and system backstack popping
     @Test
     fun artifactsCategory_navigatesToDetailAndSystemBackPopsStack() {
