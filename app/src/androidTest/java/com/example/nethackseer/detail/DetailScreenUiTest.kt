@@ -221,7 +221,7 @@ class DetailScreenUiTest {
 
         setDetailContent(EntityUiState.RoleSuccess(details))
 
-        composeTestRule.onNodeWithText("Archeologist").assertIsDisplayed()
+        composeTestRule.onNodeWithText("Archeologist (Arc)").assertIsDisplayed()
         composeTestRule.onNodeWithText("Lawful, Neutral").assertIsDisplayed()
         composeTestRule.onNodeWithText("Human, Dwarf, Gnome").assertIsDisplayed()
         composeTestRule.onNodeWithText("Details coming soon.").assertIsDisplayed()
