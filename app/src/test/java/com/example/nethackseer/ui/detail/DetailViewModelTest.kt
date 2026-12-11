@@ -6,6 +6,7 @@ import com.example.nethackseer.data.FakeDungeonFeatureDao
 import com.example.nethackseer.data.FakeItemDao
 import com.example.nethackseer.data.FakeMonsterDao
 import com.example.nethackseer.data.FakePropertyDao
+import com.example.nethackseer.data.FakeRoleDao
 import com.example.nethackseer.data.NetHackRepository
 import com.example.nethackseer.data.TestEntityFactory
 import com.example.nethackseer.data.local.entity.Attack
@@ -28,6 +29,7 @@ class DetailViewModelTest {
     private lateinit var propertyDao: FakePropertyDao
     private lateinit var artifactDao: FakeArtifactDao
     private lateinit var dungeonFeatureDao: FakeDungeonFeatureDao
+    private lateinit var roleDao: FakeRoleDao
     private lateinit var repository: NetHackRepository
 
     @Before
@@ -114,13 +116,22 @@ class DetailViewModelTest {
             color = "CLR_WHITE"
         )
 
+        val testRole = TestEntityFactory.createRole(
+            name = "Archeologist",
+            code = "Arc",
+            alignments = "Lawful|Neutral",
+            races = "Human|Dwarf|Gnome",
+            questArtifact = "The Orb of Detection"
+        )
+
         monsterDao = FakeMonsterDao(listOf(testMonster))
         itemDao = FakeItemDao(listOf(testItem))
         propertyDao = FakePropertyDao(listOf(testProperty, attackTypeProp, damageTypeProp))
         artifactDao = FakeArtifactDao(listOf(testArtifact))
         dungeonFeatureDao = FakeDungeonFeatureDao(listOf(testDungeonFeature))
+        roleDao = FakeRoleDao(listOf(testRole))
 
-        repository = NetHackRepository(monsterDao, itemDao, propertyDao, artifactDao, dungeonFeatureDao)
+        repository = NetHackRepository(monsterDao, itemDao, propertyDao, artifactDao, dungeonFeatureDao, roleDao)
     }
 
     // Emits MonsterSuccess with complete stats, resistances, attacks, and conferred intrinsics
@@ -229,6 +240,24 @@ class DetailViewModelTest {
         assertEquals("S_ALTAR", details.symbol)
         assertEquals("CLR_WHITE", details.color)
         assertTrue(details.effects.isEmpty())
+    }
+
+    // emits RoleSuccess with alignments, races, and quest artifact
+    @Test
+    fun loadEntity_role_emitsRoleSuccess() = runTest {
+        val savedStateHandle = SavedStateHandle(mapOf("entityId" to "Archeologist"))
+        val viewModel = DetailViewModel(savedStateHandle, repository)
+
+        val state = viewModel.uiState.first { it !is EntityUiState.Loading }
+        assertTrue("Expected RoleSuccess but got $state", state is EntityUiState.RoleSuccess)
+
+        val details = (state as EntityUiState.RoleSuccess).roleDetails
+        assertEquals("Archeologist", details.name)
+        assertEquals("Arc", details.code)
+        assertEquals(listOf("Lawful", "Neutral"), details.alignments)
+        assertEquals(listOf("Human", "Dwarf", "Gnome"), details.races)
+        assertEquals("The Orb of Detection", details.questArtifact)
+        assertTrue(details.notes.isEmpty())
     }
 
     // Calculates conferred intrinsics and giant percentage chance for giant monsters

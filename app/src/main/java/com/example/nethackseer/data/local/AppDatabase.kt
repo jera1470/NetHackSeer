@@ -11,12 +11,14 @@ import com.example.nethackseer.data.local.dao.DungeonFeatureDao
 import com.example.nethackseer.data.local.dao.ItemDao
 import com.example.nethackseer.data.local.dao.MonsterDao
 import com.example.nethackseer.data.local.dao.PropertyDao
+import com.example.nethackseer.data.local.dao.RoleDao
 import com.example.nethackseer.data.local.entity.ArtifactEntity
 import com.example.nethackseer.data.local.entity.Attack
 import com.example.nethackseer.data.local.entity.DungeonFeatureEntity
 import com.example.nethackseer.data.local.entity.ItemEntity
 import com.example.nethackseer.data.local.entity.MonsterEntity
 import com.example.nethackseer.data.local.entity.PropertyEntity
+import com.example.nethackseer.data.local.entity.RoleEntity
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.launch
 import org.json.JSONArray
@@ -28,9 +30,10 @@ import java.io.IOException
         ItemEntity::class,
         PropertyEntity::class,
         ArtifactEntity::class,
-        DungeonFeatureEntity::class
+        DungeonFeatureEntity::class,
+        RoleEntity::class
     ],
-    version = 11,
+    version = 12,
     exportSchema = true
 )
 @TypeConverters(Converters::class)
@@ -40,6 +43,7 @@ abstract class AppDatabase : RoomDatabase() {
     abstract fun propertyDao(): PropertyDao
     abstract fun artifactDao(): ArtifactDao
     abstract fun dungeonFeatureDao(): DungeonFeatureDao
+    abstract fun roleDao(): RoleDao
 
     companion object {
         @Volatile
@@ -76,6 +80,7 @@ abstract class AppDatabase : RoomDatabase() {
                     db.execSQL("DELETE FROM properties")
                     db.execSQL("DELETE FROM artifacts")
                     db.execSQL("DELETE FROM dungeon_features")
+                    db.execSQL("DELETE FROM roles")
 
                     val monsterDao = database.monsterDao()
                     prePopulateMonsters(context, monsterDao)
@@ -87,6 +92,8 @@ abstract class AppDatabase : RoomDatabase() {
                     prePopulateArtifacts(context, artifactDao)
                     val dungeonFeatureDao = database.dungeonFeatureDao()
                     prePopulateDungeonFeatures(context, dungeonFeatureDao)
+                    val roleDao = database.roleDao()
+                    prePopulateRoles(context, roleDao)
                 }
             }
         }
@@ -340,6 +347,44 @@ abstract class AppDatabase : RoomDatabase() {
                 )
             }
             dao.insertAll(featureList)
+        }
+
+        private suspend fun prePopulateRoles(context: Context, dao: RoleDao) {
+            val jsonString: String
+            try {
+                jsonString = context.assets.open("nethack_data/nethack500/roles500.json").bufferedReader()
+                    .use { it.readText() }
+            } catch (ioException: IOException) {
+                ioException.printStackTrace()
+                return
+            }
+
+            val jsonArray = JSONArray(jsonString)
+            val roleList = mutableListOf<RoleEntity>()
+            for (i in 0 until jsonArray.length()) {
+                val jsonObject = jsonArray.getJSONObject(i)
+
+                fun joinArray(key: String): String {
+                    val arr = jsonObject.optJSONArray(key) ?: return ""
+                    return List(arr.length()) { idx -> arr.getString(idx) }.joinToString("|")
+                }
+
+                roleList.add(
+                    RoleEntity(
+                        name = jsonObject.getString("name"),
+                        code = jsonObject.getString("code"),
+                        symbol = jsonObject.getString("symbol"),
+                        color = jsonObject.getString("color"),
+                        alignments = joinArray("alignments"),
+                        races = joinArray("races"),
+                        questArtifact = jsonObject.getString("questArtifact"),
+                        summary = jsonObject.optString("summary", ""),
+                        description = jsonObject.optString("description", ""),
+                        notes = joinArray("notes")
+                    )
+                )
+            }
+            dao.insertAll(roleList)
         }
     }
 }

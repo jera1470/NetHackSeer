@@ -149,4 +149,32 @@ class AssetJsonValidationTest {
             assertTrue("Entry should have effects array", obj.has("effects") && obj["effects"].isJsonArray)
         }
     }
+
+    // checks if roles500.json exists, has all 13 roles, and has valid boilerplate fields
+    @Test
+    fun roles500Json_schema_isValid() {
+        val file = getAssetFile("nethack_data/nethack500/roles500.json")
+        assertTrue("roles500.json should exist", file.exists())
+
+        val jsonText = file.readText()
+        val jsonElement = JsonParser.parseString(jsonText)
+        assertTrue("roles500.json root should be a JSON array", jsonElement.isJsonArray)
+
+        val jsonArray = jsonElement.asJsonArray
+        assertEquals("roles500.json must contain all 13 roles", 13, jsonArray.size())
+
+        for (element in jsonArray) {
+            val obj = element.asJsonObject
+            assertTrue("Role should have name", obj.has("name") && !obj["name"].asString.isNullOrBlank())
+            assertTrue("Role should have code", obj.has("code") && !obj["code"].asString.isNullOrBlank())
+            assertTrue("Role should have symbol", obj.has("symbol") && !obj["symbol"].asString.isNullOrBlank())
+            assertTrue("Role should have color", obj.has("color") && !obj["color"].asString.isNullOrBlank())
+            assertTrue("Role should have alignments array", obj.has("alignments") && obj["alignments"].isJsonArray)
+            assertTrue("Role should have races array", obj.has("races") && obj["races"].isJsonArray)
+            assertTrue("Role should have questArtifact", obj.has("questArtifact") && !obj["questArtifact"].asString.isNullOrBlank())
+            assertTrue("Role should have summary", obj.has("summary"))
+            assertTrue("Role should have description", obj.has("description"))
+            assertTrue("Role should have notes array", obj.has("notes") && obj["notes"].isJsonArray)
+        }
+    }
 }

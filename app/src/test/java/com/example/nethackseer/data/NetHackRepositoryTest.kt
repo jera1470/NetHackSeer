@@ -6,6 +6,7 @@ import com.example.nethackseer.data.local.entity.DungeonFeatureEntity
 import com.example.nethackseer.data.local.entity.ItemEntity
 import com.example.nethackseer.data.local.entity.MonsterEntity
 import com.example.nethackseer.data.local.entity.PropertyEntity
+import com.example.nethackseer.data.local.entity.RoleEntity
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.runBlocking
 import org.junit.Assert.assertEquals
@@ -21,6 +22,7 @@ class NetHackRepositoryTest {
     private lateinit var propertyDao: FakePropertyDao
     private lateinit var artifactDao: FakeArtifactDao
     private lateinit var dungeonFeatureDao: FakeDungeonFeatureDao
+    private lateinit var roleDao: FakeRoleDao
     private lateinit var repository: NetHackRepository
 
     private fun createTestAttack() = Attack(
@@ -175,13 +177,18 @@ class NetHackRepositoryTest {
             DungeonFeatureEntity("arrow trap", "trap", "S_TRAP", "CLR_CYAN")
         )
 
+        val testRoles = listOf(
+            RoleEntity("Archeologist", "Arc", "S_HUMAN", "CLR_WHITE", "Lawful|Neutral", "Human|Dwarf|Gnome", "The Orb of Detection")
+        )
+
         monsterDao = FakeMonsterDao(testMonsters)
         itemDao = FakeItemDao(testItems)
         propertyDao = FakePropertyDao(testProperties)
         artifactDao = FakeArtifactDao(testArtifacts)
         dungeonFeatureDao = FakeDungeonFeatureDao(testDungeonFeatures)
+        roleDao = FakeRoleDao(testRoles)
 
-        repository = NetHackRepository(monsterDao, itemDao, propertyDao, artifactDao, dungeonFeatureDao)
+        repository = NetHackRepository(monsterDao, itemDao, propertyDao, artifactDao, dungeonFeatureDao, roleDao)
     }
 
     // Empty or whitespace query returns empty list
@@ -303,11 +310,11 @@ class NetHackRepositoryTest {
         }
     }
 
-    // allNames combines names from all 5 DAOs in sorted order
+    // allNames combines names from all 6 DAOs in sorted order
     @Test
-    fun allNames_combinesAllFiveDaosAlphabetically() = runBlocking {
+    fun allNames_combinesAllSixDaosAlphabetically() = runBlocking {
         val allNames = repository.allNames.first()
-        assertEquals(9, allNames.size)
+        assertEquals(10, allNames.size)
         assertTrue(allNames.contains("Excalibur"))
         assertTrue(allNames.contains("The Orb of Fate"))
         assertTrue(allNames.contains("giant ant"))
@@ -317,10 +324,21 @@ class NetHackRepositoryTest {
         assertTrue(allNames.contains("Fire resistance"))
         assertTrue(allNames.contains("altar"))
         assertTrue(allNames.contains("arrow trap"))
+        assertTrue(allNames.contains("Archeologist"))
 
         for (i in 0 until allNames.size - 1) {
             assertTrue("allNames must be sorted: '${allNames[i]}' <= '${allNames[i + 1]}'", allNames[i] <= allNames[i + 1])
         }
+    }
+
+    // search matches role by name and 3-letter code
+    @Test
+    fun search_byRoleNameOrCode_returnsMatchingRole() = runBlocking {
+        val byName = repository.searchMonstersItems("Archeologist").first()
+        assertTrue(byName.any { it.name == "Archeologist" && it.category == "role" })
+
+        val byCode = repository.searchMonstersItems("Arc").first()
+        assertTrue(byCode.any { it.name == "Archeologist" && it.category == "role" })
     }
 
     // search matches dungeon feature by name and glyph

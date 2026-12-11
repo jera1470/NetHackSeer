@@ -12,6 +12,7 @@ import com.example.nethackseer.data.local.entity.DungeonFeatureEntity
 import com.example.nethackseer.data.local.entity.ItemEntity
 import com.example.nethackseer.data.local.entity.MonsterEntity
 import com.example.nethackseer.data.local.entity.PropertyEntity
+import com.example.nethackseer.data.local.entity.RoleEntity
 import com.example.nethackseer.data.local.extensions.*
 import com.example.nethackseer.ui.utils.formatArtifactProperty
 import com.example.nethackseer.ui.utils.formatItemProperty
@@ -114,6 +115,19 @@ data class DungeonFeatureDetails(
     val effects: List<String> = emptyList()
 )
 
+data class RoleDetails(
+    val name: String,
+    val code: String,
+    val symbol: String,
+    val color: String,
+    val alignments: List<String>,
+    val races: List<String>,
+    val questArtifact: String,
+    val summary: String,
+    val description: String,
+    val notes: List<String> = emptyList()
+)
+
 sealed class EntityUiState {
     object Loading : EntityUiState()
     data class MonsterSuccess(val monsterDetails: MonsterDetails) : EntityUiState()
@@ -121,6 +135,7 @@ sealed class EntityUiState {
     data class ArtifactSuccess(val artifactDetails: ArtifactDetails) : EntityUiState()
     data class PropertySuccess(val propertyDetails: PropertyDetails) : EntityUiState()
     data class DungeonFeatureSuccess(val dungeonFeatureDetails: DungeonFeatureDetails) : EntityUiState()
+    data class RoleSuccess(val roleDetails: RoleDetails) : EntityUiState()
     data class Error(val message: String) : EntityUiState()
 }
 
@@ -199,6 +214,13 @@ class DetailViewModel(
             val dungeonFeature = repository.getDungeonFeatureByName(entityId).first()
             if (dungeonFeature != null) {
                 _uiState.value = EntityUiState.DungeonFeatureSuccess(mapToDungeonFeatureDetails(dungeonFeature))
+                return@launch
+            }
+
+            // role code
+            val role = repository.getRoleByName(entityId).first()
+            if (role != null) {
+                _uiState.value = EntityUiState.RoleSuccess(mapToRoleDetails(role))
                 return@launch
             }
 
@@ -644,6 +666,24 @@ class DetailViewModel(
             summary = feature.summary,
             description = feature.description,
             effects = effectsList
+        )
+    }
+
+    private fun mapToRoleDetails(role: RoleEntity): RoleDetails {
+        fun splitPipe(raw: String): List<String> =
+            if (raw.isNotBlank()) raw.split("|").map { it.trim() }.filter { it.isNotEmpty() } else emptyList()
+
+        return RoleDetails(
+            name = role.name,
+            code = role.code,
+            symbol = role.symbol,
+            color = role.color,
+            alignments = splitPipe(role.alignments),
+            races = splitPipe(role.races),
+            questArtifact = role.questArtifact,
+            summary = role.summary,
+            description = role.description,
+            notes = splitPipe(role.notes)
         )
     }
 

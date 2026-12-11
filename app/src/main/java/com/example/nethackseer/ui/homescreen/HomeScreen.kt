@@ -172,7 +172,7 @@ fun HomeScreen(
             Row(Modifier.fillMaxWidth()) {
                 ActionButton(
                     "Roles",
-                    onClick = { /*TODO*/ },
+                    onClick = { onNavigateToType("role") },
                     modifier = Modifier
                         .padding(8.dp)
                         .weight(1f)

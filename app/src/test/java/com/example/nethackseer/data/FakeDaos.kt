@@ -5,12 +5,14 @@ import com.example.nethackseer.data.local.dao.DungeonFeatureDao
 import com.example.nethackseer.data.local.dao.ItemDao
 import com.example.nethackseer.data.local.dao.MonsterDao
 import com.example.nethackseer.data.local.dao.PropertyDao
+import com.example.nethackseer.data.local.dao.RoleDao
 import com.example.nethackseer.data.local.entity.ArtifactEntity
 import com.example.nethackseer.data.local.entity.Attack
 import com.example.nethackseer.data.local.entity.DungeonFeatureEntity
 import com.example.nethackseer.data.local.entity.ItemEntity
 import com.example.nethackseer.data.local.entity.MonsterEntity
 import com.example.nethackseer.data.local.entity.PropertyEntity
+import com.example.nethackseer.data.local.entity.RoleEntity
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.map
@@ -118,6 +120,27 @@ class FakeDungeonFeatureDao(initial: List<DungeonFeatureEntity> = emptyList()) :
     }
 
     override fun getDungeonFeatureByName(name: String): Flow<DungeonFeatureEntity?> = _entities.map { list ->
+        list.find { it.name.equals(name, ignoreCase = true) }
+    }
+}
+
+class FakeRoleDao(initial: List<RoleEntity> = emptyList()) : RoleDao {
+    private val _entities = MutableStateFlow(initial)
+
+    override suspend fun insertAll(entities: List<RoleEntity>) {
+        _entities.value = entities
+    }
+
+    override fun getAll(): Flow<List<RoleEntity>> = _entities
+
+    override fun getAllNames(): Flow<List<String>> = _entities.map { it.map { r -> r.name }.sorted() }
+
+    override fun search(query: String): Flow<List<RoleEntity>> = _entities.map { list ->
+        val clean = query.replace("%", "").trim().lowercase()
+        list.filter { it.name.contains(clean, ignoreCase = true) || it.code.contains(clean, ignoreCase = true) }
+    }
+
+    override fun getRoleByName(name: String): Flow<RoleEntity?> = _entities.map { list ->
         list.find { it.name.equals(name, ignoreCase = true) }
     }
 }
@@ -305,5 +328,29 @@ object TestEntityFactory {
         summary = summary,
         description = description,
         effects = effects
+    )
+
+    fun createRole(
+        name: String,
+        code: String = "Arc",
+        symbol: String = "S_HUMAN",
+        color: String = "CLR_WHITE",
+        alignments: String = "Lawful|Neutral",
+        races: String = "Human|Dwarf|Gnome",
+        questArtifact: String = "The Orb of Detection",
+        summary: String = "",
+        description: String = "",
+        notes: String = ""
+    ) = RoleEntity(
+        name = name,
+        code = code,
+        symbol = symbol,
+        color = color,
+        alignments = alignments,
+        races = races,
+        questArtifact = questArtifact,
+        summary = summary,
+        description = description,
+        notes = notes
     )
 }

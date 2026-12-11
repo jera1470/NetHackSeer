@@ -5,11 +5,13 @@ import com.example.nethackseer.data.local.dao.DungeonFeatureDao
 import com.example.nethackseer.data.local.dao.ItemDao
 import com.example.nethackseer.data.local.dao.MonsterDao
 import com.example.nethackseer.data.local.dao.PropertyDao
+import com.example.nethackseer.data.local.dao.RoleDao
 import com.example.nethackseer.data.local.entity.ArtifactEntity
 import com.example.nethackseer.data.local.entity.DungeonFeatureEntity
 import com.example.nethackseer.data.local.entity.ItemEntity
 import com.example.nethackseer.data.local.entity.MonsterEntity
 import com.example.nethackseer.data.local.entity.PropertyEntity
+import com.example.nethackseer.data.local.entity.RoleEntity
 import com.example.nethackseer.ui.components.SearchResultItem
 import com.example.nethackseer.ui.utils.getDisplayChar
 import com.example.nethackseer.ui.utils.getSymbolDisplayName
@@ -21,25 +23,30 @@ class NetHackRepository(
     private val itemDao: ItemDao,
     private val propertyDao: PropertyDao,
     private val artifactDao: ArtifactDao,
-    private val dungeonFeatureDao: DungeonFeatureDao
+    private val dungeonFeatureDao: DungeonFeatureDao,
+    private val roleDao: RoleDao
 ) {
     val allMonsters: Flow<List<MonsterEntity>> = monsterDao.getAll()
     val allItems: Flow<List<ItemEntity>> = itemDao.getAll()
     val allArtifacts: Flow<List<ArtifactEntity>> = artifactDao.getAll()
     val allProperties: Flow<List<PropertyEntity>> = propertyDao.getAllProperties()
     val allDungeonFeatures: Flow<List<DungeonFeatureEntity>> = dungeonFeatureDao.getAll()
+    val allRoles: Flow<List<RoleEntity>> = roleDao.getAll()
 
     /**
-     * Get all names from monsters, items, properties, artifacts, and dungeon features, combined and sorted.
+     * Get all names from monsters, items, properties, artifacts, dungeon features, and roles, combined and sorted.
      */
     val allNames: Flow<List<String>> = combine(
-        monsterDao.getAllNames(),
-        itemDao.getAllNames(),
-        propertyDao.getAllNames(),
-        artifactDao.getAllNames(),
-        dungeonFeatureDao.getAllNames()
-    ) { monsters, items, properties, artifacts, dungeonFeatures ->
-        (monsters + items + properties + artifacts + dungeonFeatures).sorted()
+        listOf(
+            monsterDao.getAllNames(),
+            itemDao.getAllNames(),
+            propertyDao.getAllNames(),
+            artifactDao.getAllNames(),
+            dungeonFeatureDao.getAllNames(),
+            roleDao.getAllNames()
+        )
+    ) { lists ->
+        lists.flatMap { it }.sorted()
     }
 
     /**
@@ -53,8 +60,9 @@ class NetHackRepository(
         allMonsters,
         allItems,
         allArtifacts,
-        allDungeonFeatures
-    ) { monsters, items, artifacts, dungeonFeatures ->
+        allDungeonFeatures,
+        allRoles
+    ) { monsters, items, artifacts, dungeonFeatures, roles ->
         val trimmedQuery = query.trim().lowercase()
         if (trimmedQuery.isEmpty()) {
             emptyList()
@@ -115,7 +123,19 @@ class NetHackRepository(
                 )
             }
 
-            (monsterResults + itemResults + artifactResults + dungeonFeatureResults).sortedBy { it.name }
+            val roleResults = roles.filter { role ->
+                role.name.contains(trimmedQuery, ignoreCase = true) ||
+                        role.code.equals(trimmedQuery, ignoreCase = true)
+            }.map { role ->
+                SearchResultItem(
+                    name = role.name,
+                    category = "role",
+                    symbol = role.symbol,
+                    color = role.color
+                )
+            }
+
+            (monsterResults + itemResults + artifactResults + dungeonFeatureResults + roleResults).sortedBy { it.name }
         }
     }
 
@@ -144,6 +164,11 @@ class NetHackRepository(
      */
     fun getDungeonFeatureByName(name: String): Flow<DungeonFeatureEntity?> =
         dungeonFeatureDao.getDungeonFeatureByName(name)
+
+    /**
+     * Get a role by name.
+     */
+    fun getRoleByName(name: String): Flow<RoleEntity?> = roleDao.getRoleByName(name)
 
     /**
      * Resolves a list of property IDs (e.g., ["M1_ANIMAL", "M1_NOHANDS"]) into full PropertyEntity objects.

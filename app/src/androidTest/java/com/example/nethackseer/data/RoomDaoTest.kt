@@ -9,12 +9,14 @@ import com.example.nethackseer.data.local.dao.DungeonFeatureDao
 import com.example.nethackseer.data.local.dao.ItemDao
 import com.example.nethackseer.data.local.dao.MonsterDao
 import com.example.nethackseer.data.local.dao.PropertyDao
+import com.example.nethackseer.data.local.dao.RoleDao
 import com.example.nethackseer.data.local.entity.ArtifactEntity
 import com.example.nethackseer.data.local.entity.Attack
 import com.example.nethackseer.data.local.entity.DungeonFeatureEntity
 import com.example.nethackseer.data.local.entity.ItemEntity
 import com.example.nethackseer.data.local.entity.MonsterEntity
 import com.example.nethackseer.data.local.entity.PropertyEntity
+import com.example.nethackseer.data.local.entity.RoleEntity
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.runBlocking
 import org.junit.After
@@ -35,6 +37,7 @@ class RoomDaoTest {
     private lateinit var propertyDao: PropertyDao
     private lateinit var artifactDao: ArtifactDao
     private lateinit var dungeonFeatureDao: DungeonFeatureDao
+    private lateinit var roleDao: RoleDao
 
     private fun createAttack() = Attack(
         type = "AT_BITE",
@@ -123,6 +126,7 @@ class RoomDaoTest {
         propertyDao = db.propertyDao()
         artifactDao = db.artifactDao()
         dungeonFeatureDao = db.dungeonFeatureDao()
+        roleDao = db.roleDao()
     }
 
     @After
@@ -274,5 +278,26 @@ class RoomDaoTest {
 
         val allNames = dungeonFeatureDao.getAllNames().first()
         assertEquals(listOf("altar", "arrow trap"), allNames)
+    }
+
+    // verifies roleDao insert, wildcard search, and name lookup
+    @Test
+    fun roleDao_insertSearchAndGetByName() = runBlocking {
+        val roles = listOf(
+            RoleEntity("Archeologist", "Arc", "S_HUMAN", "CLR_WHITE", "Lawful|Neutral", "Human|Dwarf|Gnome", "The Orb of Detection"),
+            RoleEntity("Wizard", "Wiz", "S_HUMAN", "CLR_WHITE", "Neutral|Chaotic", "Human|Elf|Gnome|Orc", "The Eye of the Aethiopica")
+        )
+        roleDao.insertAll(roles)
+
+        val arc = roleDao.getRoleByName("Archeologist").first()
+        assertNotNull(arc)
+        assertEquals("Arc", arc?.code)
+
+        val searchWiz = roleDao.search("%Wiz%").first()
+        assertEquals(1, searchWiz.size)
+        assertEquals("Wizard", searchWiz.first().name)
+
+        val allNames = roleDao.getAllNames().first()
+        assertEquals(listOf("Archeologist", "Wizard"), allNames)
     }
 }
