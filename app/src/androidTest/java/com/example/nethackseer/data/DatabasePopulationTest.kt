@@ -6,6 +6,7 @@ import com.example.nethackseer.data.local.AppDatabase
 import com.example.nethackseer.data.local.entity.DungeonFeatureEntity
 import com.example.nethackseer.data.local.entity.ItemEntity
 import com.example.nethackseer.data.local.entity.MonsterEntity
+import com.example.nethackseer.data.local.entity.RoleEntity
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.first
@@ -27,6 +28,7 @@ class DatabasePopulationTest {
     private lateinit var monsters: List<MonsterEntity>
     private lateinit var items: List<ItemEntity>
     private lateinit var dungeonFeatures: List<DungeonFeatureEntity>
+    private lateinit var roles: List<RoleEntity>
 
     @Before
     fun setUp() = runBlocking {
@@ -39,6 +41,7 @@ class DatabasePopulationTest {
             monsters = database.monsterDao().getAll().first { it.isNotEmpty() }
             items = database.itemDao().getAll().first { it.isNotEmpty() }
             dungeonFeatures = database.dungeonFeatureDao().getAll().first { it.isNotEmpty() }
+            roles = database.roleDao().getAll().first { it.isNotEmpty() }
         }
     }
 
@@ -78,5 +81,13 @@ class DatabasePopulationTest {
         assertEquals(37, dungeonFeatures.size)
         assertNotNull(dungeonFeatures.find { it.name == "altar" && it.category == "furniture" })
         assertNotNull(dungeonFeatures.find { it.name == "arrow trap" && it.category == "trap" })
+    }
+
+    // verifies pre-seeded database contains all 13 roles from roles500.json
+    @Test
+    fun databasePopulation_roles_containsAllThirteenRoles() {
+        assertEquals(13, roles.size)
+        assertNotNull(roles.find { it.name == "Archeologist" && it.code == "Arc" })
+        assertNotNull(roles.find { it.name == "Wizard" && it.code == "Wiz" })
     }
 }
