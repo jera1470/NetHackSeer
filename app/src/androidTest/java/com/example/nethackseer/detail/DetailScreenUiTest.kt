@@ -16,6 +16,7 @@ import com.example.nethackseer.ui.detail.IntrinsicChance
 import com.example.nethackseer.ui.detail.ItemDetails
 import com.example.nethackseer.ui.detail.MonsterDetails
 import com.example.nethackseer.ui.detail.PropertyDetails
+import com.example.nethackseer.ui.detail.RoleDetails
 import com.example.nethackseer.ui.theme.NetHackSeerTheme
 import org.junit.Assert.assertTrue
 import org.junit.Rule
@@ -199,6 +200,30 @@ class DetailScreenUiTest {
         composeTestRule.onNodeWithText("Altar").assertIsDisplayed()
         composeTestRule.onNodeWithText("Category").assertIsDisplayed()
         composeTestRule.onNodeWithText("Furniture").assertIsDisplayed()
+        composeTestRule.onNodeWithText("Details coming soon.").assertIsDisplayed()
+    }
+
+    // verifies RoleSuccess renders alignments, races, and placeholder description
+    @Test
+    fun roleSuccess_boilerplate_rendersAlignmentsRacesAndPlaceholder() {
+        val details = RoleDetails(
+            name = "Archeologist",
+            code = "Arc",
+            symbol = "S_HUMAN",
+            color = "CLR_WHITE",
+            alignments = listOf("Lawful", "Neutral"),
+            races = listOf("Human", "Dwarf", "Gnome"),
+            questArtifact = "The Orb of Detection",
+            summary = "",
+            description = "",
+            notes = emptyList()
+        )
+
+        setDetailContent(EntityUiState.RoleSuccess(details))
+
+        composeTestRule.onNodeWithText("Archeologist").assertIsDisplayed()
+        composeTestRule.onNodeWithText("Lawful, Neutral").assertIsDisplayed()
+        composeTestRule.onNodeWithText("Human, Dwarf, Gnome").assertIsDisplayed()
         composeTestRule.onNodeWithText("Details coming soon.").assertIsDisplayed()
     }
 

@@ -59,7 +59,6 @@ fun DetailScreen(
  * @param uiState the current state of the UI
  * @param onBack A lambda to be executed when the back button is clicked.
  */
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun DetailScreenContent(
     uiState: EntityUiState,
@@ -123,6 +122,10 @@ fun DetailScreenContent(
                                     modifier = Modifier.background(Black)
                                 )
                                 Text(text = ")", color = White)
+                            }
+                            is EntityUiState.RoleSuccess -> {
+                                val details = uiState.roleDetails
+                                Text(text = details.name + " (role)", color = White)
                             }
                         }
                     }
@@ -930,6 +933,88 @@ fun DetailScreenContent(
                         )
                         details.effects.forEach { effect ->
                             PropertyBullet(text = effect)
+                        }
+                    }
+                }
+            }
+
+            is EntityUiState.RoleSuccess -> {
+                val details = uiState.roleDetails
+                Column(
+                    modifier = Modifier
+                        .padding(paddingValues)
+                        .fillMaxSize()
+                        .padding(16.dp)
+                        .verticalScroll(rememberScrollState())
+                ) {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Text(
+                            text = "${details.name} (${details.code})",
+                            style = Typography.headlineLarge,
+                            color = DarkRed,
+                            modifier = Modifier.weight(1f)
+                        )
+                    }
+
+                    Spacer(modifier = Modifier.height(16.dp))
+
+                    StatBox("Alignments", details.alignments.joinToString(", "))
+                    Spacer(modifier = Modifier.height(8.dp))
+                    StatBox("Races", details.races.joinToString(", "))
+
+                    if (details.summary.isNotBlank()) {
+                        Spacer(modifier = Modifier.height(12.dp))
+                        Card(
+                            modifier = Modifier.fillMaxWidth(),
+                            colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant),
+                            border = BorderStroke(1.dp, MaterialTheme.colorScheme.outline)
+                        ) {
+                            Column(modifier = Modifier.padding(12.dp)) {
+                                Text(
+                                    text = "Summary",
+                                    style = Typography.labelLarge,
+                                    color = MaterialTheme.colorScheme.secondary,
+                                    modifier = Modifier.padding(bottom = 4.dp)
+                                )
+                                Text(
+                                    text = details.summary,
+                                    style = Typography.bodyLarge
+                                )
+                            }
+                        }
+                    }
+
+                    Spacer(modifier = Modifier.height(12.dp))
+
+                    Card(
+                        modifier = Modifier.fillMaxWidth(),
+                        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant),
+                        border = BorderStroke(1.dp, MaterialTheme.colorScheme.outline)
+                    ) {
+                        Column(modifier = Modifier.padding(12.dp)) {
+                            Text(
+                                text = "Description",
+                                style = Typography.labelLarge,
+                                color = MaterialTheme.colorScheme.secondary,
+                                modifier = Modifier.padding(bottom = 4.dp)
+                            )
+                            Text(
+                                text = details.description.ifBlank { "Details coming soon." },
+                                style = Typography.bodyLarge
+                            )
+                        }
+                    }
+
+                    if (details.notes.isNotEmpty()) {
+                        Spacer(modifier = Modifier.height(16.dp))
+                        Text(
+                            text = "Notes",
+                            style = Typography.titleMedium,
+                            color = MaterialTheme.colorScheme.secondary,
+                            modifier = Modifier.padding(bottom = 4.dp)
+                        )
+                        details.notes.forEach { note ->
+                            PropertyBullet(text = note)
                         }
                     }
                 }
