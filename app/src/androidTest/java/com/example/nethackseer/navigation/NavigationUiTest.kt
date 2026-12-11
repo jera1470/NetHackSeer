@@ -152,6 +152,38 @@ class NavigationUiTest {
         composeTestRule.onNodeWithText("Terrain").assertIsDisplayed()
     }
 
+    // verifies Roles category -> DetailScreen navigation and Back button return
+    @Test
+    fun rolesCategory_opensListAndNavigatesToDetail() {
+        composeTestRule.onNodeWithText("Roles").performClick()
+        composeTestRule.waitUntil(timeoutMillis = 10_000) {
+            composeTestRule.onAllNodesWithText("Search Roles...").fetchSemanticsNodes().isNotEmpty()
+        }
+
+        composeTestRule.onAllNodes(hasSetTextAction()).onLast().performTextInput("Archeologist")
+        Espresso.closeSoftKeyboard()
+        composeTestRule.waitUntil(timeoutMillis = 5_000) {
+            composeTestRule
+                .onAllNodes(hasText("Archeologist") and hasClickAction() and !hasSetTextAction())
+                .fetchSemanticsNodes()
+                .isNotEmpty()
+        }
+        composeTestRule
+            .onNode(hasText("Archeologist") and hasClickAction() and !hasSetTextAction())
+            .performClick()
+
+        composeTestRule.waitUntil(timeoutMillis = 5_000) {
+            composeTestRule.onAllNodesWithText("Lawful, Neutral").fetchSemanticsNodes().isNotEmpty()
+        }
+        composeTestRule.onNodeWithText("Lawful, Neutral").assertIsDisplayed()
+        composeTestRule.onNodeWithText("Details coming soon.").assertIsDisplayed()
+
+        composeTestRule.onNodeWithContentDescription("Back").performClick()
+        composeTestRule.waitUntil(timeoutMillis = 5_000) {
+            composeTestRule.onAllNodesWithText("Roles").fetchSemanticsNodes().isNotEmpty()
+        }
+    }
+
     // Verifies Artifacts category -> DetailScreen navigation and system backstack popping
     @Test
     fun artifactsCategory_navigatesToDetailAndSystemBackPopsStack() {
