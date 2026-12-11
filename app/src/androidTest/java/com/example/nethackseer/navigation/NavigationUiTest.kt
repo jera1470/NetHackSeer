@@ -6,6 +6,7 @@ import androidx.compose.ui.test.hasSetTextAction
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.v2.createAndroidComposeRule
 import androidx.compose.ui.test.onAllNodesWithText
+import androidx.compose.ui.test.onLast
 import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
@@ -67,7 +68,7 @@ class NavigationUiTest {
         }
 
         // act
-        composeTestRule.onNode(hasSetTextAction()).performTextInput("bark")
+        composeTestRule.onAllNodes(hasSetTextAction()).onLast().performTextInput("bark")
         Espresso.closeSoftKeyboard()
         composeTestRule.waitUntil(timeoutMillis = 5_000) {
             composeTestRule
@@ -100,7 +101,7 @@ class NavigationUiTest {
             composeTestRule.onAllNodesWithText("Search Dungeon Features...").fetchSemanticsNodes().isNotEmpty()
         }
 
-        composeTestRule.onNode(hasSetTextAction()).performTextInput("altar")
+        composeTestRule.onAllNodes(hasSetTextAction()).onLast().performTextInput("altar")
         Espresso.closeSoftKeyboard()
         composeTestRule.waitUntil(timeoutMillis = 5_000) {
             composeTestRule
@@ -132,7 +133,7 @@ class NavigationUiTest {
             composeTestRule.onAllNodesWithText("Search Dungeon Features...").fetchSemanticsNodes().isNotEmpty()
         }
 
-        composeTestRule.onNode(hasSetTextAction()).performTextInput("pool")
+        composeTestRule.onAllNodes(hasSetTextAction()).onLast().performTextInput("pool")
         Espresso.closeSoftKeyboard()
         composeTestRule.waitUntil(timeoutMillis = 5_000) {
             composeTestRule
@@ -191,7 +192,7 @@ class NavigationUiTest {
             composeTestRule.onAllNodesWithText("Search Artifacts...").fetchSemanticsNodes().isNotEmpty()
         }
 
-        composeTestRule.onNode(hasSetTextAction()).performTextInput(invalidFilter)
+        composeTestRule.onAllNodes(hasSetTextAction()).onLast().performTextInput(invalidFilter)
 
         composeTestRule.waitUntil(timeoutMillis = 5_000) {
             composeTestRule

@@ -1,10 +1,13 @@
 package com.example.nethackseer.search
 
 import androidx.compose.ui.test.assertIsDisplayed
+import androidx.compose.ui.test.hasClickAction
 import androidx.compose.ui.test.hasSetTextAction
+import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.v2.createAndroidComposeRule
+import androidx.compose.ui.test.onAllNodesWithContentDescription
 import androidx.compose.ui.test.onAllNodesWithText
-import androidx.compose.ui.test.onNodeWithContentDescription
+import androidx.compose.ui.test.onLast
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performTextInput
@@ -38,14 +41,19 @@ class SearchUiTest {
     @Test
     fun searchBar_typingQueryDisplaysResultAndNavigatesToDetail() {
         composeTestRule.onNodeWithText("Search items and monsters...").performClick()
-        composeTestRule.onNode(hasSetTextAction()).performTextInput("Excalibur")
+        composeTestRule.onAllNodes(hasSetTextAction()).onLast().performTextInput("Excalibur")
 
         composeTestRule.waitUntil(timeoutMillis = 10_000) {
-            composeTestRule.onAllNodesWithText("Excalibur").fetchSemanticsNodes().size > 1
+            composeTestRule
+                .onAllNodes(hasText("Excalibur") and hasClickAction() and !hasSetTextAction())
+                .fetchSemanticsNodes()
+                .isNotEmpty()
         }
 
-        // First matching node is the search input text; click the result row node
-        composeTestRule.onAllNodesWithText("Excalibur")[1].performClick()
+        // Click the matching SearchResultRow button
+        composeTestRule
+            .onNode(hasText("Excalibur") and hasClickAction() and !hasSetTextAction())
+            .performClick()
 
         composeTestRule.waitUntil(timeoutMillis = 5_000) {
             composeTestRule.onAllNodesWithText("Wielded Properties").fetchSemanticsNodes().isNotEmpty()
@@ -58,7 +66,7 @@ class SearchUiTest {
     fun searchBar_invalidQueryDisplaysNoResultsMessage() {
         val invalidQuery = "xyznonexistent999"
         composeTestRule.onNodeWithText("Search items and monsters...").performClick()
-        composeTestRule.onNode(hasSetTextAction()).performTextInput(invalidQuery)
+        composeTestRule.onAllNodes(hasSetTextAction()).onLast().performTextInput(invalidQuery)
 
         composeTestRule.waitUntil(timeoutMillis = 10_000) {
             composeTestRule
@@ -74,11 +82,13 @@ class SearchUiTest {
     @Test
     fun searchBar_clearButtonResetsQuery() {
         composeTestRule.onNodeWithText("Search items and monsters...").performClick()
-        composeTestRule.onNode(hasSetTextAction()).performTextInput("dragon")
+        composeTestRule.onAllNodes(hasSetTextAction()).onLast().performTextInput("dragon")
 
-        composeTestRule.onNodeWithContentDescription("Clear search").assertIsDisplayed()
-        composeTestRule.onNodeWithContentDescription("Clear search").performClick()
+        composeTestRule.onAllNodesWithContentDescription("Clear search").onLast().assertIsDisplayed()
+        composeTestRule.onAllNodesWithContentDescription("Clear search").onLast().performClick()
 
-        composeTestRule.onNodeWithContentDescription("Clear search").assertDoesNotExist()
+        composeTestRule.waitUntil(timeoutMillis = 5_000) {
+            composeTestRule.onAllNodesWithContentDescription("Clear search").fetchSemanticsNodes().isEmpty()
+        }
     }
 }
