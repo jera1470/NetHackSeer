@@ -78,6 +78,15 @@ class TypeListViewModel(
                 )
             }
         }
+        "role" -> repository.allRoles.map { roles ->
+            roles.map { role ->
+                EntitySummary(
+                    name = role.name,
+                    symbol = role.symbol,
+                    color = role.color
+                )
+            }
+        }
         else -> flowOf(null)
     }
 

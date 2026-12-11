@@ -6,6 +6,7 @@ import com.example.nethackseer.data.FakeDungeonFeatureDao
 import com.example.nethackseer.data.FakeItemDao
 import com.example.nethackseer.data.FakeMonsterDao
 import com.example.nethackseer.data.FakePropertyDao
+import com.example.nethackseer.data.FakeRoleDao
 import com.example.nethackseer.data.NetHackRepository
 import com.example.nethackseer.data.TestEntityFactory
 import com.example.nethackseer.data.local.entity.Attack
@@ -28,6 +29,7 @@ class DetailViewModelTest {
     private lateinit var propertyDao: FakePropertyDao
     private lateinit var artifactDao: FakeArtifactDao
     private lateinit var dungeonFeatureDao: FakeDungeonFeatureDao
+    private lateinit var roleDao: FakeRoleDao
     private lateinit var repository: NetHackRepository
 
     @Before
@@ -119,8 +121,9 @@ class DetailViewModelTest {
         propertyDao = FakePropertyDao(listOf(testProperty, attackTypeProp, damageTypeProp))
         artifactDao = FakeArtifactDao(listOf(testArtifact))
         dungeonFeatureDao = FakeDungeonFeatureDao(listOf(testDungeonFeature))
+        roleDao = FakeRoleDao(emptyList())
 
-        repository = NetHackRepository(monsterDao, itemDao, propertyDao, artifactDao, dungeonFeatureDao)
+        repository = NetHackRepository(monsterDao, itemDao, propertyDao, artifactDao, dungeonFeatureDao, roleDao)
     }
 
     // Emits MonsterSuccess with complete stats, resistances, attacks, and conferred intrinsics

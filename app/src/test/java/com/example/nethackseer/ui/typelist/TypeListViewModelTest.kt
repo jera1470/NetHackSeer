@@ -6,6 +6,7 @@ import com.example.nethackseer.data.FakeDungeonFeatureDao
 import com.example.nethackseer.data.FakeItemDao
 import com.example.nethackseer.data.FakeMonsterDao
 import com.example.nethackseer.data.FakePropertyDao
+import com.example.nethackseer.data.FakeRoleDao
 import com.example.nethackseer.data.NetHackRepository
 import com.example.nethackseer.data.TestEntityFactory
 import com.example.nethackseer.testutils.MainDispatcherRule
@@ -27,6 +28,7 @@ class TypeListViewModelTest {
     private lateinit var propertyDao: FakePropertyDao
     private lateinit var artifactDao: FakeArtifactDao
     private lateinit var dungeonFeatureDao: FakeDungeonFeatureDao
+    private lateinit var roleDao: FakeRoleDao
     private lateinit var repository: NetHackRepository
 
     @Before
@@ -58,13 +60,19 @@ class TypeListViewModelTest {
             TestEntityFactory.createDungeonFeature("arrow trap", category = "trap", symbol = "S_TRAP", color = "CLR_CYAN")
         )
 
+        val roles = listOf(
+            TestEntityFactory.createRole("Archeologist", code = "Arc"),
+            TestEntityFactory.createRole("Wizard", code = "Wiz")
+        )
+
         monsterDao = FakeMonsterDao(monsters)
         itemDao = FakeItemDao(items)
         propertyDao = FakePropertyDao(properties)
         artifactDao = FakeArtifactDao(artifacts)
         dungeonFeatureDao = FakeDungeonFeatureDao(dungeonFeatures)
+        roleDao = FakeRoleDao(roles)
 
-        repository = NetHackRepository(monsterDao, itemDao, propertyDao, artifactDao, dungeonFeatureDao)
+        repository = NetHackRepository(monsterDao, itemDao, propertyDao, artifactDao, dungeonFeatureDao, roleDao)
     }
 
     // Emits Success state containing mapped monster entities
@@ -158,6 +166,22 @@ class TypeListViewModelTest {
         assertEquals(2, success.listObj.size)
         assertTrue(success.listObj.any { it.name == "altar" && it.symbol == "S_ALTAR" })
         assertTrue(success.listObj.any { it.name == "arrow trap" && it.symbol == "S_TRAP" })
+    }
+
+    // emits Success state containing mapped role entities
+    @Test
+    fun loadType_role_emitsRoleList() = runTest {
+        val savedStateHandle = SavedStateHandle(mapOf("typeId" to "role"))
+        val viewModel = TypeListViewModel(savedStateHandle, repository)
+
+        val state = viewModel.uiState.first { it !is TypeUiState.Loading }
+
+        assertTrue("Expected Success state but got $state", state is TypeUiState.Success)
+        val success = state as TypeUiState.Success
+        assertEquals("role", success.type)
+        assertEquals(2, success.listObj.size)
+        assertTrue(success.listObj.any { it.name == "Archeologist" && it.symbol == "S_HUMAN" })
+        assertTrue(success.listObj.any { it.name == "Wizard" && it.symbol == "S_HUMAN" })
     }
 
     // Emits Error state when provided an invalid or unknown category type ID
