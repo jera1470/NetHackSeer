@@ -2,6 +2,10 @@
   {
     "name": "arrow",
     "description": null,
+    "summary": "Standard iron-tipped arrow used as ammunition for bows.",
+    "effects": [
+      "Fired from a bow using Bow skill."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": true,
@@ -32,6 +36,12 @@
   {
     "name": "elven arrow",
     "description": "runed arrow",
+    "summary": "Lightweight wooden arrow crafted by elves, appearing as a runed arrow when unidentified.",
+    "effects": [
+      "Fired from a bow using Bow skill.",
+      "Grants +1 multishot for Elves when fired from an elven bow.",
+      "Deals +1 bonus damage for Elves when fired from an elven bow."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": true,
@@ -62,6 +72,11 @@
   {
     "name": "orcish arrow",
     "description": "crude arrow",
+    "summary": "Crude iron arrow favored by orcs.",
+    "effects": [
+      "Fired from a bow using Bow skill.",
+      "Grants +1 multishot for Orcs when fired from an orcish bow."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": true,
@@ -92,6 +107,11 @@
   {
     "name": "silver arrow",
     "description": null,
+    "summary": "Arrow forged with silver, effective against silver-hating monsters.",
+    "effects": [
+      "Fired from a bow using Bow skill.",
+      "Deals bonus silver damage (1d20) against silver-hating monsters such as lycanthropes and demons."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": true,
@@ -122,6 +142,12 @@
   {
     "name": "ya",
     "description": "bamboo arrow",
+    "summary": "Bamboo-style arrow traditionally paired with a yumi by Samurai.",
+    "effects": [
+      "Fired from a bow using Bow skill.",
+      "Grants +1 multishot when fired from a yumi.",
+      "Deals +1 bonus damage for Samurai when fired from a yumi."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": true,
@@ -152,6 +178,11 @@
   {
     "name": "crossbow bolt",
     "description": null,
+    "summary": "Heavy iron bolt designed to be fired from a crossbow.",
+    "effects": [
+      "Fired from a crossbow using Crossbow skill.",
+      "Deals +1 bonus damage against both small and large monsters (effective 1d4+1 / 1d6+1)."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": true,
@@ -182,6 +213,11 @@
   {
     "name": "dart",
     "description": null,
+    "summary": "Small, light thrown projectile.",
+    "effects": [
+      "Thrown using Dart skill (benefits from multishot).",
+      "Commonly generated as trap ammunition (dart trap)."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": true,
@@ -212,6 +248,10 @@
   {
     "name": "shuriken",
     "description": "throwing star",
+    "summary": "Concealed throwing star favored by Samurai and Monks.",
+    "effects": [
+      "Thrown using Shuriken skill (benefits from multishot)."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": true,
@@ -242,6 +282,13 @@
   {
     "name": "boomerang",
     "description": null,
+    "summary": "Curved wooden throwing weapon that returns to its thrower.",
+    "effects": [
+      "Thrown using Boomerang skill.",
+      "Curves in flight and returns to the thrower unless thrown underwater.",
+      "Hurtles the thrower 1 space in the opposite direction if thrown while levitating or on the Plane of Air.",
+      "Has a 1-in-4 chance (luck-modified) to break into splinters when used in melee."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": true,
@@ -270,6 +317,10 @@
   {
     "name": "spear",
     "description": null,
+    "summary": "Standard iron-tipped pole weapon usable in melee or thrown.",
+    "effects": [
+      "Usable in melee or thrown using Spear skill."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": true,
@@ -300,6 +351,10 @@
   {
     "name": "elven spear",
     "description": "runed spear",
+    "summary": "Slender wooden spear crafted by elves, appearing as a runed spear when unidentified.",
+    "effects": [
+      "Usable in melee or thrown using Spear skill."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": true,
@@ -330,6 +385,10 @@
   {
     "name": "orcish spear",
     "description": "crude spear",
+    "summary": "Rough iron spear favored by orcs.",
+    "effects": [
+      "Usable in melee or thrown using Spear skill."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": true,
@@ -360,6 +419,10 @@
   {
     "name": "dwarvish spear",
     "description": "stout spear",
+    "summary": "Heavy iron spear forged by dwarves, appearing as a stout spear when unidentified.",
+    "effects": [
+      "Usable in melee or thrown using Spear skill."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": true,
@@ -390,6 +453,11 @@
   {
     "name": "silver spear",
     "description": null,
+    "summary": "Spear forged with silver, effective against silver-hating monsters.",
+    "effects": [
+      "Usable in melee or thrown using Spear skill.",
+      "Deals bonus silver damage (1d20) against silver-hating monsters such as lycanthropes and demons."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": true,
@@ -420,6 +488,10 @@
   {
     "name": "javelin",
     "description": "throwing spear",
+    "summary": "Light iron throwing spear.",
+    "effects": [
+      "Usable in melee or thrown using Spear skill."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": true,
@@ -450,6 +522,13 @@
   {
     "name": "trident",
     "description": null,
+    "summary": "Three-pronged iron pole weapon especially effective against aquatic foes.",
+    "effects": [
+      "Usable in melee using Trident skill.",
+      "Deals +1 small and +2d4 large bonus damage in dmgval().",
+      "Deals +4 bonus damage against swimming monsters in water, or +2 against eels and snakes.",
+      "Eating an uncursed trident exercises Wisdom."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -480,6 +559,11 @@
   {
     "name": "dagger",
     "description": null,
+    "summary": "Short iron blade useful in melee, thrown combat, and utility.",
+    "effects": [
+      "Usable in melee or thrown using Dagger skill (benefits from multishot when thrown).",
+      "Can be used to open tins."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": true,
@@ -510,6 +594,11 @@
   {
     "name": "elven dagger",
     "description": "runed dagger",
+    "summary": "Graceful wooden-hilted dagger crafted by elves, appearing as a runed dagger when unidentified.",
+    "effects": [
+      "Usable in melee or thrown using Dagger skill (benefits from multishot when thrown).",
+      "Can be used to open tins."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": true,

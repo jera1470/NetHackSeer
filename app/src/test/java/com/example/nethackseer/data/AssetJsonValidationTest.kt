@@ -78,7 +78,10 @@ class AssetJsonValidationTest {
                 assertTrue("Item summary should not be blank", !obj["summary"].asString.isNullOrBlank())
             }
             if (obj.has("effects") && !obj["effects"].isJsonNull) {
-                assertTrue("Item effects should not be blank", !obj["effects"].asString.isNullOrBlank())
+                assertTrue("Item effects should be a JSON array", obj["effects"].isJsonArray)
+                for (effect in obj["effects"].asJsonArray) {
+                    assertTrue("Item effect entry should not be blank", !effect.asString.isNullOrBlank())
+                }
             }
         }
     }

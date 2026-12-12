@@ -2,7 +2,7 @@
   "formatVersion": 1,
   "database": {
     "version": 13,
-    "identityHash": "d2ae98b253df4b688ce7eba139fe0e6e",
+    "identityHash": "22a4cd6b2ef454641cd9b304bccf35af",
     "entities": [
       {
         "tableName": "monsters",
@@ -190,7 +190,7 @@
       },
       {
         "tableName": "items",
-        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`name` TEXT NOT NULL, `description` TEXT, `summary` TEXT, `effects` TEXT, `merge` INTEGER NOT NULL, `magicItem` INTEGER NOT NULL, `charge` INTEGER NOT NULL, `unique` INTEGER NOT NULL, `notWish` INTEGER NOT NULL, `tough` INTEGER NOT NULL, `damageType` TEXT NOT NULL, `zapDirection` TEXT NOT NULL, `subCategory` TEXT NOT NULL, `material` TEXT NOT NULL, `property` TEXT NOT NULL, `symbol` TEXT NOT NULL, `probability` INTEGER NOT NULL, `delay` INTEGER NOT NULL, `weight` INTEGER NOT NULL, `value` INTEGER NOT NULL, `smallDamage` INTEGER NOT NULL, `largeDamage` INTEGER NOT NULL, `ac` INTEGER NOT NULL, `hitBonus` INTEGER NOT NULL, `magicCancellation` INTEGER NOT NULL, `spellLevel` INTEGER NOT NULL, `nutrition` INTEGER NOT NULL, `color` TEXT NOT NULL, PRIMARY KEY(`name`))",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`name` TEXT NOT NULL, `description` TEXT, `summary` TEXT, `effects` TEXT NOT NULL, `merge` INTEGER NOT NULL, `magicItem` INTEGER NOT NULL, `charge` INTEGER NOT NULL, `unique` INTEGER NOT NULL, `notWish` INTEGER NOT NULL, `tough` INTEGER NOT NULL, `damageType` TEXT NOT NULL, `zapDirection` TEXT NOT NULL, `subCategory` TEXT NOT NULL, `material` TEXT NOT NULL, `property` TEXT NOT NULL, `symbol` TEXT NOT NULL, `probability` INTEGER NOT NULL, `delay` INTEGER NOT NULL, `weight` INTEGER NOT NULL, `value` INTEGER NOT NULL, `smallDamage` INTEGER NOT NULL, `largeDamage` INTEGER NOT NULL, `ac` INTEGER NOT NULL, `hitBonus` INTEGER NOT NULL, `magicCancellation` INTEGER NOT NULL, `spellLevel` INTEGER NOT NULL, `nutrition` INTEGER NOT NULL, `color` TEXT NOT NULL, PRIMARY KEY(`name`))",
         "fields": [
           {
             "fieldPath": "name",
@@ -211,7 +211,8 @@
           {
             "fieldPath": "effects",
             "columnName": "effects",
-            "affinity": "TEXT"
+            "affinity": "TEXT",
+            "notNull": true
           },
           {
             "fieldPath": "merge",
@@ -614,7 +615,7 @@
     ],
     "setupQueries": [
       "CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)",
-      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, 'd2ae98b253df4b688ce7eba139fe0e6e')"
+      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, '22a4cd6b2ef454641cd9b304bccf35af')"
     ]
   }
 }
