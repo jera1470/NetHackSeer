@@ -74,6 +74,12 @@ class AssetJsonValidationTest {
             assertTrue("Item entry should have name", obj.has("name") && !obj["name"].asString.isNullOrBlank())
             assertTrue("Item entry should have symbol", obj.has("symbol"))
             assertTrue("Item entry should have description", obj.has("description"))
+            if (obj.has("summary") && !obj["summary"].isJsonNull) {
+                assertTrue("Item summary should not be blank", !obj["summary"].asString.isNullOrBlank())
+            }
+            if (obj.has("effects") && !obj["effects"].isJsonNull) {
+                assertTrue("Item effects should not be blank", !obj["effects"].asString.isNullOrBlank())
+            }
         }
     }
 
