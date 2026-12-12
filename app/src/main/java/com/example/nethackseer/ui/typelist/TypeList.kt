@@ -49,7 +49,6 @@ import com.example.nethackseer.ui.utils.getNetHackColor
  * @param onNavigateToDetail A lambda to be executed when an entity is clicked.
  * @param typeListViewModel A view model for the category screen.
  */
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun TypeList(
     onBack: () -> Unit,

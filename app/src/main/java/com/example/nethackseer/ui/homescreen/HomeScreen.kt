@@ -67,7 +67,6 @@ private fun ActionButton(
  * @param onNavigateToDetail A lambda to be executed when the detail button is clicked
  * @param homeViewModel A view model for the home screen
  */
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun HomeScreen(
     textFieldState: TextFieldState,
