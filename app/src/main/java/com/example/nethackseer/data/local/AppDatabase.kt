@@ -33,7 +33,7 @@ import java.io.IOException
         DungeonFeatureEntity::class,
         RoleEntity::class
     ],
-    version = 12,
+    version = 13,
     exportSchema = true
 )
 @TypeConverters(Converters::class)
@@ -195,6 +195,8 @@ abstract class AppDatabase : RoomDatabase() {
                 val itemEntity = ItemEntity(
                     name = jsonObject.getString("name"),
                     description = if (jsonObject.isNull("description")) null else jsonObject.optString("description"),
+                    summary = if (!jsonObject.has("summary") || jsonObject.isNull("summary")) null else jsonObject.getString("summary"),
+                    effects = if (!jsonObject.has("effects") || jsonObject.isNull("effects")) null else jsonObject.getString("effects"),
                     merge = jsonObject.getBoolean("merge"),
                     magicItem = jsonObject.getBoolean("magicItem"),
                     charge = jsonObject.getBoolean("charge"),

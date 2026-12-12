@@ -11,6 +11,8 @@ data class ItemEntity(
     @PrimaryKey
     val name: String,
     val description: String? = null, // unidentified name of the object
+    val summary: String? = null, // verbose description of the item
+    val effects: String? = null, // item effects, uses, and hardcoded behaviors
 
     val merge: Boolean, // can be stacked together if entirely the same
     val magicItem: Boolean, // important for polypiling
