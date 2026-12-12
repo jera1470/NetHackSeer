@@ -40,7 +40,8 @@
     "effects": [
       "Fired from a bow using Bow skill.",
       "Grants +1 multishot for Elves when fired from an elven bow.",
-      "Deals +1 bonus damage for Elves when fired from an elven bow."
+      "Deals +1 bonus damage for Elves when fired from an elven bow.",
+      "Grants +1 to-hit for Elves when fired from an elven bow."
     ],
     "merge": true,
     "magicItem": false,
@@ -146,7 +147,8 @@
     "effects": [
       "Fired from a bow using Bow skill.",
       "Grants +1 multishot when fired from a yumi.",
-      "Deals +1 bonus damage for Samurai when fired from a yumi."
+      "Deals +1 bonus damage for Samurai when fired from a yumi.",
+      "Grants +1 to-hit for Samurai when fired from a yumi."
     ],
     "merge": true,
     "magicItem": false,
@@ -181,7 +183,8 @@
     "summary": "Heavy iron bolt designed to be fired from a crossbow.",
     "effects": [
       "Fired from a crossbow using Crossbow skill.",
-      "Deals +1 bonus damage against both small and large monsters (effective 1d4+1 / 1d6+1)."
+      "Deals +1 bonus damage against both small and large monsters (effective 1d4+1 / 1d6+1).",
+      "Grants +1 multishot for Gnomes when fired from a crossbow."
     ],
     "merge": true,
     "magicItem": false,
@@ -562,7 +565,7 @@
     "summary": "Short iron blade useful in melee, thrown combat, and utility.",
     "effects": [
       "Usable in melee or thrown using Dagger skill (benefits from multishot when thrown).",
-      "Can be used to open tins."
+      "Can be used to open tins (3 turns)."
     ],
     "merge": true,
     "magicItem": false,
@@ -597,7 +600,7 @@
     "summary": "Graceful wooden-hilted dagger crafted by elves, appearing as a runed dagger when unidentified.",
     "effects": [
       "Usable in melee or thrown using Dagger skill (benefits from multishot when thrown).",
-      "Can be used to open tins."
+      "Can be used to open tins (3 turns)."
     ],
     "merge": true,
     "magicItem": false,
@@ -629,6 +632,11 @@
   {
     "name": "orcish dagger",
     "description": "crude dagger",
+    "summary": "Crude iron dagger favored by orcs.",
+    "effects": [
+      "Usable in melee or thrown using Dagger skill (benefits from multishot when thrown).",
+      "Can be used to open tins (3 turns)."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": true,
@@ -659,6 +667,12 @@
   {
     "name": "silver dagger",
     "description": null,
+    "summary": "Dagger forged with silver, effective against silver-hating monsters.",
+    "effects": [
+      "Usable in melee or thrown using Dagger skill (benefits from multishot when thrown).",
+      "Deals bonus silver damage (1d20) against silver-hating monsters such as lycanthropes and demons.",
+      "Can be used to open tins (3 turns)."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": true,
@@ -689,6 +703,12 @@
   {
     "name": "athame",
     "description": null,
+    "summary": "Ritual iron dagger favored by spellcasters for engraving.",
+    "effects": [
+      "Usable in melee or thrown using Dagger skill (benefits from multishot when thrown).",
+      "Can carve engravings into the floor without dulling the blade, unless cursed.",
+      "Can be used to open tins (3 turns)."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": true,
@@ -719,6 +739,10 @@
   {
     "name": "scalpel",
     "description": null,
+    "summary": "Precision surgical blade carried by Healers.",
+    "effects": [
+      "Usable in melee or thrown using Knife skill."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": true,
@@ -749,6 +773,11 @@
   {
     "name": "knife",
     "description": null,
+    "summary": "Simple iron utility blade.",
+    "effects": [
+      "Usable in melee or thrown using Knife skill.",
+      "Can be used to open tins (3 turns)."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": true,
@@ -780,6 +809,11 @@
   {
     "name": "stiletto",
     "description": null,
+    "summary": "Slender iron thrusting knife.",
+    "effects": [
+      "Usable in melee or thrown using Knife skill.",
+      "Can be used to open tins (3 turns)."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": true,
@@ -811,6 +845,11 @@
   {
     "name": "worm tooth",
     "description": null,
+    "summary": "Sharp tooth harvested from a purple worm.",
+    "effects": [
+      "Usable in melee or thrown using Knife skill.",
+      "Enchanting a wielded worm tooth with a scroll of enchant weapon transforms it (or a fused stack) into an uncursed crysknife."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": true,
@@ -839,6 +878,13 @@
   {
     "name": "crysknife",
     "description": null,
+    "summary": "Deadly milky-white bone blade forged from a purple worm tooth.",
+    "effects": [
+      "Usable in melee or thrown using Knife skill.",
+      "Reverts to a worm tooth when no longer held, unless fixed/erodeproof (which still has a 10% chance to revert).",
+      "Disenchanting a wielded crysknife reverts it to a worm tooth.",
+      "Can be used to open tins (3 turns)."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": true,
@@ -869,6 +915,12 @@
   {
     "name": "axe",
     "description": null,
+    "summary": "Single-handed iron chopping axe.",
+    "effects": [
+      "Usable in melee using Axe skill.",
+      "Can be applied to chop down trees.",
+      "Can be used to open tins (6 turns)."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -899,6 +951,13 @@
   {
     "name": "battle-axe",
     "description": "double-headed axe",
+    "summary": "Heavy two-handed iron axe.",
+    "effects": [
+      "Two-handed weapon (cannot be wielded while wearing a shield); uses Axe skill.",
+      "Deals +1d4 small and +2d4 large bonus damage in dmgval().",
+      "Can be applied to chop down trees.",
+      "At Skilled or higher skill, has a 2.5% chance (reduced by rust) to shatter an enemy's weapon on a critical hit (dieroll 2)."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -929,6 +988,10 @@
   {
     "name": "short sword",
     "description": null,
+    "summary": "Standard iron short sword.",
+    "effects": [
+      "Usable in melee using Short Sword skill."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -959,6 +1022,10 @@
   {
     "name": "elven short sword",
     "description": "runed short sword",
+    "summary": "Graceful wooden-hilted short sword crafted by elves, appearing as a runed short sword when unidentified.",
+    "effects": [
+      "Usable in melee using Short Sword skill."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -989,6 +1056,10 @@
   {
     "name": "orcish short sword",
     "description": "crude short sword",
+    "summary": "Crude iron short sword favored by orcs.",
+    "effects": [
+      "Usable in melee using Short Sword skill."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -1019,6 +1090,10 @@
   {
     "name": "dwarvish short sword",
     "description": "broad short sword",
+    "summary": "Stout iron short sword forged by dwarves, appearing as a broad short sword when unidentified.",
+    "effects": [
+      "Usable in melee using Short Sword skill."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -1049,6 +1124,10 @@
   {
     "name": "scimitar",
     "description": "curved sword",
+    "summary": "Curved iron slashing sword.",
+    "effects": [
+      "Usable in melee using Saber skill."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -1079,6 +1158,11 @@
   {
     "name": "silver saber",
     "description": null,
+    "summary": "Curved saber forged with silver, effective against silver-hating monsters.",
+    "effects": [
+      "Usable in melee using Saber skill.",
+      "Deals bonus silver damage (1d20) against silver-hating monsters such as lycanthropes and demons."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -1109,6 +1193,11 @@
   {
     "name": "broadsword",
     "description": null,
+    "summary": "Heavy iron slashing sword.",
+    "effects": [
+      "Usable in melee using Broadsword skill.",
+      "Deals +1d4 small and +1 large bonus damage in dmgval()."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -1139,6 +1228,11 @@
   {
     "name": "elven broadsword",
     "description": "runed broadsword",
+    "summary": "Graceful broadsword crafted by elves, appearing as a runed broadsword when unidentified.",
+    "effects": [
+      "Usable in melee using Broadsword skill.",
+      "Deals +1d4 small and +1 large bonus damage in dmgval()."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -1169,6 +1263,11 @@
   {
     "name": "long sword",
     "description": null,
+    "summary": "Versatile iron blade favored by knights and adventurers.",
+    "effects": [
+      "Usable in melee using Long Sword skill.",
+      "Dipping a long sword in a fountain at XL 5+ as Lawful can transform it into Excalibur (1/6 chance for Knights, 1/30 for other lawfuls)."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -1199,6 +1298,12 @@
   {
     "name": "two-handed sword",
     "description": null,
+    "summary": "Massive iron blade requiring both hands to wield.",
+    "effects": [
+      "Two-handed weapon (cannot be wielded while wearing a shield); uses Two-Handed Sword skill.",
+      "Deals +2d6 large bonus damage in dmgval().",
+      "At Skilled or higher skill, has a 2.5% chance (reduced by rust) to shatter an enemy's weapon on a critical hit (dieroll 2)."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -1229,6 +1334,11 @@
   {
     "name": "katana",
     "description": "samurai sword",
+    "summary": "Curved, razor-sharp iron sword favored by Samurai.",
+    "effects": [
+      "Usable in melee using Long Sword skill.",
+      "For Samurai at Skilled or higher skill without a shield, has a 2.5% chance (reduced by rust) to shatter an enemy's weapon on a critical hit (dieroll 2)."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -1259,6 +1369,12 @@
   {
     "name": "tsurugi",
     "description": "long samurai sword",
+    "summary": "Double-edged eastern greatsword of legendary sharpness.",
+    "effects": [
+      "Two-handed weapon (cannot be wielded while wearing a shield); uses Two-Handed Sword skill.",
+      "Deals +2d6 large bonus damage in dmgval().",
+      "At Skilled or higher skill, has a 2.5% chance (reduced by rust) to shatter an enemy's weapon on a critical hit (dieroll 2)."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -1289,6 +1405,11 @@
   {
     "name": "runesword",
     "description": "runed broadsword",
+    "summary": "Cursed-looking broadsword inscribed with dark runes.",
+    "effects": [
+      "Usable in melee using Broadsword skill.",
+      "Deals +1d4 small and +1 large bonus damage in dmgval()."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -1319,6 +1440,14 @@
   {
     "name": "partisan",
     "description": "vulgar polearm",
+    "summary": "Broad-bladed iron spear-type polearm.",
+    "effects": [
+      "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
+      "Can be applied while wielded to attack monsters at a distance of 2 squares.",
+      "Suffers a to-hit penalty in adjacent melee when not mounted.",
+      "At Skilled or higher skill, has a 2.5% chance (reduced by rust) to shatter an enemy's weapon on a critical hit (dieroll 2).",
+      "Deals +1 large bonus damage in dmgval()."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -1349,6 +1478,14 @@
   {
     "name": "ranseur",
     "description": "hilted polearm",
+    "summary": "Three-pronged iron polearm with side hooks.",
+    "effects": [
+      "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
+      "Can be applied while wielded to attack monsters at a distance of 2 squares.",
+      "Suffers a to-hit penalty in adjacent melee when not mounted.",
+      "At Skilled or higher skill, has a 2.5% chance (reduced by rust) to shatter an enemy's weapon on a critical hit (dieroll 2).",
+      "Deals +1d4 small and +1d4 large bonus damage in dmgval()."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -1379,6 +1516,14 @@
   {
     "name": "spetum",
     "description": "forked polearm",
+    "summary": "Winged iron thrusting polearm.",
+    "effects": [
+      "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
+      "Can be applied while wielded to attack monsters at a distance of 2 squares.",
+      "Suffers a to-hit penalty in adjacent melee when not mounted.",
+      "At Skilled or higher skill, has a 2.5% chance (reduced by rust) to shatter an enemy's weapon on a critical hit (dieroll 2).",
+      "Deals +1 small and +1d6 large bonus damage in dmgval()."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -1409,6 +1554,13 @@
   {
     "name": "glaive",
     "description": "single-edged polearm",
+    "summary": "Single-edged slashing blade mounted on a long pole.",
+    "effects": [
+      "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
+      "Can be applied while wielded to attack monsters at a distance of 2 squares.",
+      "Suffers a to-hit penalty in adjacent melee when not mounted.",
+      "At Skilled or higher skill, has a 2.5% chance (reduced by rust) to shatter an enemy's weapon on a critical hit (dieroll 2)."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -1439,6 +1591,14 @@
   {
     "name": "halberd",
     "description": "angled poleaxe",
+    "summary": "Axe-bladed polearm topped with a spear point.",
+    "effects": [
+      "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
+      "Can be applied while wielded to attack monsters at a distance of 2 squares.",
+      "Suffers a to-hit penalty in adjacent melee when not mounted.",
+      "At Skilled or higher skill, has a 2.5% chance (reduced by rust) to shatter an enemy's weapon on a critical hit (dieroll 2).",
+      "Deals +1d6 large bonus damage in dmgval()."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -1470,6 +1630,14 @@
   {
     "name": "bardiche",
     "description": "long poleaxe",
+    "summary": "Long, cleaver-bladed polearm.",
+    "effects": [
+      "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
+      "Can be applied while wielded to attack monsters at a distance of 2 squares.",
+      "Suffers a to-hit penalty in adjacent melee when not mounted.",
+      "At Skilled or higher skill, has a 2.5% chance (reduced by rust) to shatter an enemy's weapon on a critical hit (dieroll 2).",
+      "Deals +1d4 small and +2d4 large bonus damage in dmgval()."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -1500,6 +1668,14 @@
   {
     "name": "voulge",
     "description": "pole cleaver",
+    "summary": "Heavy cleaver-like iron polearm.",
+    "effects": [
+      "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
+      "Can be applied while wielded to attack monsters at a distance of 2 squares.",
+      "Suffers a to-hit penalty in adjacent melee when not mounted.",
+      "At Skilled or higher skill, has a 2.5% chance (reduced by rust) to shatter an enemy's weapon on a critical hit (dieroll 2).",
+      "Deals +1d4 small and +1d4 large bonus damage in dmgval()."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -1530,6 +1706,13 @@
   {
     "name": "fauchard",
     "description": "pole sickle",
+    "summary": "Curved, scythe-like slashing polearm.",
+    "effects": [
+      "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
+      "Can be applied while wielded to attack monsters at a distance of 2 squares.",
+      "Suffers a to-hit penalty in adjacent melee when not mounted.",
+      "At Skilled or higher skill, has a 2.5% chance (reduced by rust) to shatter an enemy's weapon on a critical hit (dieroll 2)."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -1561,6 +1744,14 @@
   {
     "name": "guisarme",
     "description": "pruning hook",
+    "summary": "Hooked pruning-bill polearm.",
+    "effects": [
+      "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
+      "Can be applied while wielded to attack monsters at a distance of 2 squares.",
+      "Suffers a to-hit penalty in adjacent melee when not mounted.",
+      "At Skilled or higher skill, has a 2.5% chance (reduced by rust) to shatter an enemy's weapon on a critical hit (dieroll 2).",
+      "Deals +1d4 small bonus damage in dmgval()."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -1591,6 +1782,14 @@
   {
     "name": "bill-guisarme",
     "description": "hooked polearm",
+    "summary": "Combined spear-and-hook iron polearm.",
+    "effects": [
+      "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
+      "Can be applied while wielded to attack monsters at a distance of 2 squares.",
+      "Suffers a to-hit penalty in adjacent melee when not mounted.",
+      "At Skilled or higher skill, has a 2.5% chance (reduced by rust) to shatter an enemy's weapon on a critical hit (dieroll 2).",
+      "Deals +1d4 small bonus damage in dmgval()."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -1622,6 +1821,14 @@
   {
     "name": "lucern hammer",
     "description": "pronged polearm",
+    "summary": "Long-shafted hammer-and-spike polearm.",
+    "effects": [
+      "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
+      "Can be applied while wielded to attack monsters at a distance of 2 squares.",
+      "Suffers a to-hit penalty in adjacent melee when not mounted.",
+      "At Skilled or higher skill, has a 2.5% chance (reduced by rust) to shatter an enemy's weapon on a critical hit (dieroll 2).",
+      "Deals +1d4 small bonus damage in dmgval()."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -1653,6 +1860,13 @@
   {
     "name": "bec de corbin",
     "description": "beaked polearm",
+    "summary": "Crow-beak war hammer mounted on a long pole.",
+    "effects": [
+      "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
+      "Can be applied while wielded to attack monsters at a distance of 2 squares.",
+      "Suffers a to-hit penalty in adjacent melee when not mounted.",
+      "At Skilled or higher skill, has a 2.5% chance (reduced by rust) to shatter an enemy's weapon on a critical hit (dieroll 2)."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -1684,6 +1898,13 @@
   {
     "name": "dwarvish mattock",
     "description": "broad pick",
+    "summary": "Heavy two-handed iron digging tool and weapon forged by dwarves, appearing as a broad pick when unidentified.",
+    "effects": [
+      "Two-handed weapon (cannot be wielded while wearing a shield); uses Pick-Axe skill.",
+      "Deals +2d6 large bonus damage in dmgval().",
+      "Can be applied to dig through walls, floors, and boulders.",
+      "At Skilled or higher skill, has a 2.5% chance (reduced by rust) to shatter an enemy's weapon on a critical hit (dieroll 2)."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -1714,6 +1935,12 @@
   {
     "name": "lance",
     "description": null,
+    "summary": "Long iron spear designed for mounted combat.",
+    "effects": [
+      "Usable in melee using Lance skill.",
+      "Can be applied while wielded to attack monsters at a distance of 2 squares.",
+      "Suffers a to-hit penalty in adjacent melee when not mounted."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -1744,6 +1971,11 @@
   {
     "name": "mace",
     "description": null,
+    "summary": "Heavy flanged iron bludgeon.",
+    "effects": [
+      "Usable in melee using Mace skill.",
+      "Deals +1 small bonus damage in dmgval()."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -1774,6 +2006,12 @@
   {
     "name": "silver mace",
     "description": null,
+    "summary": "Flanged mace forged with silver, effective against silver-hating monsters.",
+    "effects": [
+      "Usable in melee using Mace skill.",
+      "Deals +1 small bonus damage in dmgval().",
+      "Deals bonus silver damage (1d20) against silver-hating monsters such as lycanthropes and demons."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -1804,6 +2042,11 @@
   {
     "name": "morning star",
     "description": null,
+    "summary": "Spiked iron ball mounted on a shaft.",
+    "effects": [
+      "Usable in melee using Morning Star skill.",
+      "Deals +1d4 small and +1 large bonus damage in dmgval()."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -1834,6 +2077,11 @@
   {
     "name": "war hammer",
     "description": null,
+    "summary": "Heavy iron combat hammer.",
+    "effects": [
+      "Usable in melee or thrown using Hammer skill.",
+      "Deals +1 small bonus damage in dmgval()."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -1864,6 +2112,10 @@
   {
     "name": "club",
     "description": null,
+    "summary": "Simple wooden bludgeon.",
+    "effects": [
+      "Usable in melee using Club skill."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -1894,6 +2146,11 @@
   {
     "name": "rubber hose",
     "description": null,
+    "summary": "Flexible plastic hose usable as a whip.",
+    "effects": [
+      "Usable in melee using Whip skill.",
+      "Treated as flimsy when enchantment is below +1."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -1924,6 +2181,12 @@
   {
     "name": "quarterstaff",
     "description": "staff",
+    "summary": "Long wooden staff favored by spellcasters and Monks.",
+    "effects": [
+      "Two-handed weapon (cannot be wielded while wearing a shield); uses Quarterstaff skill.",
+      "Allows spellcasting while wielded even without a free hand, and grants a small spellcasting success bonus (-3 to failure penalty).",
+      "At Skilled or higher skill, has a 2.5% chance (reduced by rust) to shatter an enemy's weapon on a critical hit (dieroll 2)."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -1954,6 +2217,11 @@
   {
     "name": "aklys",
     "description": "thonged club",
+    "summary": "Iron throwing club attached to a leather thong.",
+    "effects": [
+      "Usable in melee or thrown using Club skill.",
+      "Tethered: automatically returns to your hand when thrown while wielded."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -1984,6 +2252,11 @@
   {
     "name": "flail",
     "description": null,
+    "summary": "Hinged iron striking weapon.",
+    "effects": [
+      "Usable in melee using Flail skill.",
+      "Deals +1 small and +1d4 large bonus damage in dmgval()."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -2014,6 +2287,11 @@
   {
     "name": "bullwhip",
     "description": null,
+    "summary": "Long braided leather whip.",
+    "effects": [
+      "Usable in melee using Whip skill.",
+      "Can be applied to disarm enemies, pull distant items, or free yourself when tied up."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -2042,6 +2320,10 @@
   {
     "name": "bow",
     "description": null,
+    "summary": "Standard wooden bow for firing arrows.",
+    "effects": [
+      "Fires arrows (arrow, elven arrow, orcish arrow, silver arrow, ya) using Bow skill."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -2070,6 +2352,11 @@
   {
     "name": "elven bow",
     "description": "runed bow",
+    "summary": "Graceful wooden bow crafted by elves, appearing as a runed bow when unidentified.",
+    "effects": [
+      "Fires arrows using Bow skill.",
+      "Grants +1 multishot, +1 to-hit, and +1 bonus damage for Elves firing elven arrows."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -2098,6 +2385,11 @@
   {
     "name": "orcish bow",
     "description": "crude bow",
+    "summary": "Crude wooden bow favored by orcs.",
+    "effects": [
+      "Fires arrows using Bow skill.",
+      "Grants +1 multishot for Orcs firing orcish arrows."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -2126,6 +2418,12 @@
   {
     "name": "yumi",
     "description": "long bow",
+    "summary": "Asymmetrical Japanese longbow favored by Samurai.",
+    "effects": [
+      "Fires arrows using Bow skill.",
+      "Grants +1 multishot when firing ya.",
+      "Grants +1 to-hit and +1 bonus damage for Samurai firing ya."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -2154,6 +2452,11 @@
   {
     "name": "sling",
     "description": null,
+    "summary": "Leather strap used to hurl rocks and gems.",
+    "effects": [
+      "Fires rocks, flint stones, and gems using Sling skill.",
+      "Treated as flimsy."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -2182,6 +2485,11 @@
   {
     "name": "crossbow",
     "description": null,
+    "summary": "Mechanical wooden bow that fires heavy iron bolts.",
+    "effects": [
+      "Fires crossbow bolts using Crossbow skill.",
+      "Grants +1 multishot for Gnomes firing crossbow bolts."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
