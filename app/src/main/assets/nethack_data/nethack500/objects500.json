@@ -4,7 +4,9 @@
     "description": null,
     "summary": "Standard iron-tipped arrow used as ammunition for bows.",
     "effects": [
-      "Fired from a bow using Bow skill."
+      "Fired from a bow using Bow skill (benefits from multishot).",
+      "Grants +1 multishot for Rangers.",
+      "Generated as ammunition by arrow traps (disarming an arrow trap yields arrows)."
     ],
     "merge": true,
     "magicItem": false,
@@ -38,10 +40,10 @@
     "description": "runed arrow",
     "summary": "Lightweight wooden arrow crafted by elves, appearing as a runed arrow when unidentified.",
     "effects": [
-      "Fired from a bow using Bow skill.",
-      "Grants +1 multishot for Elves when fired from an elven bow.",
-      "Deals +1 bonus damage for Elves when fired from an elven bow.",
-      "Grants +1 to-hit for Elves when fired from an elven bow."
+      "Fired from a bow using Bow skill (benefits from multishot).",
+      "Grants +1 multishot for Rangers.",
+      "Grants +1 multishot, +1 to-hit, and +1 bonus damage for Elves when fired from an elven bow.",
+      "Monsters firing uncursed elven arrows gain +1 multishot; elven monsters gain +1 damage and +1 multishot with an elven bow."
     ],
     "merge": true,
     "magicItem": false,
@@ -75,8 +77,10 @@
     "description": "crude arrow",
     "summary": "Crude iron arrow favored by orcs.",
     "effects": [
-      "Fired from a bow using Bow skill.",
-      "Grants +1 multishot for Orcs when fired from an orcish bow."
+      "Fired from a bow using Bow skill (benefits from multishot).",
+      "Grants +1 multishot for Rangers.",
+      "Grants +1 multishot for Orcs when fired from an orcish bow.",
+      "Always generated poisoned when spawned as monster throwing ammunition."
     ],
     "merge": true,
     "magicItem": false,
@@ -110,7 +114,8 @@
     "description": null,
     "summary": "Arrow forged with silver, effective against silver-hating monsters.",
     "effects": [
-      "Fired from a bow using Bow skill.",
+      "Fired from a bow using Bow skill (benefits from multishot).",
+      "Grants +1 multishot for Rangers.",
       "Deals bonus silver damage (1d20) against silver-hating monsters such as lycanthropes and demons."
     ],
     "merge": true,
@@ -145,10 +150,10 @@
     "description": "bamboo arrow",
     "summary": "Bamboo-style arrow traditionally paired with a yumi by Samurai.",
     "effects": [
-      "Fired from a bow using Bow skill.",
+      "Fired from a bow using Bow skill (benefits from multishot).",
+      "Grants +1 multishot for Rangers.",
       "Grants +1 multishot when fired from a yumi.",
-      "Deals +1 bonus damage for Samurai when fired from a yumi.",
-      "Grants +1 to-hit for Samurai when fired from a yumi."
+      "Grants +1 to-hit and +1 bonus damage for Samurai when fired from a yumi."
     ],
     "merge": true,
     "magicItem": false,
@@ -182,9 +187,9 @@
     "description": null,
     "summary": "Heavy iron bolt designed to be fired from a crossbow.",
     "effects": [
-      "Fired from a crossbow using Crossbow skill.",
-      "Deals +1 bonus damage against both small and large monsters (effective 1d4+1 / 1d6+1).",
-      "Grants +1 multishot for Gnomes when fired from a crossbow."
+      "Fired from a crossbow using Crossbow skill (benefits from multishot).",
+      "Grants +1 multishot for Rangers.",
+      "Grants +1 multishot for Gnomes (and gnomish monsters) when fired from a crossbow."
     ],
     "merge": true,
     "magicItem": false,
@@ -216,10 +221,11 @@
   {
     "name": "dart",
     "description": null,
-    "summary": "Small, light thrown projectile.",
+    "summary": "Small, light thrown iron projectile.",
     "effects": [
-      "Thrown using Dart skill (benefits from multishot).",
-      "Commonly generated as trap ammunition (dart trap)."
+      "Thrown (counts as a throwing weapon) using Dart skill (benefits from multishot).",
+      "Grants +1 multishot for ninjas and Rangers; Tourists are exempt from the weak-multishot penalty.",
+      "Generated as ammunition by dart traps (disarming a dart trap yields darts; dart traps can fire poisoned darts)."
     ],
     "merge": true,
     "magicItem": false,
@@ -251,9 +257,10 @@
   {
     "name": "shuriken",
     "description": "throwing star",
-    "summary": "Concealed throwing star favored by Samurai and Monks.",
+    "summary": "Concealed throwing star favored by ninjas and Monks.",
     "effects": [
-      "Thrown using Shuriken skill (benefits from multishot)."
+      "Thrown (counts as a throwing weapon) using Shuriken skill (benefits from multishot).",
+      "Grants +1 multishot for Monks, ninjas, and Rangers."
     ],
     "merge": true,
     "magicItem": false,
@@ -287,7 +294,9 @@
     "description": null,
     "summary": "Curved wooden throwing weapon that returns to its thrower.",
     "effects": [
-      "Thrown using Boomerang skill.",
+      "Thrown (counts as a throwing weapon) using Boomerang skill (benefits from multishot).",
+      "Grants +1 multishot for Rangers.",
+      "Grants +4 to-hit when thrown and never breaks from throwing.",
       "Curves in flight and returns to the thrower unless thrown underwater.",
       "Hurtles the thrower 1 space in the opposite direction if thrown while levitating or on the Plane of Air.",
       "Has a 1-in-4 chance (luck-modified) to break into splinters when used in melee."
@@ -322,7 +331,9 @@
     "description": null,
     "summary": "Standard iron-tipped pole weapon usable in melee or thrown.",
     "effects": [
-      "Usable in melee or thrown using Spear skill."
+      "Usable in melee or thrown (counts as a throwing weapon) using Spear skill (benefits from multishot when thrown).",
+      "Grants +1 multishot for Cave-dwellers and Rangers.",
+      "Grants +2 to-hit against xorns, dragons, jabberwocks, nagas, and giants."
     ],
     "merge": true,
     "magicItem": false,
@@ -356,7 +367,9 @@
     "description": "runed spear",
     "summary": "Slender wooden spear crafted by elves, appearing as a runed spear when unidentified.",
     "effects": [
-      "Usable in melee or thrown using Spear skill."
+      "Usable in melee or thrown (counts as a throwing weapon) using Spear skill (benefits from multishot when thrown).",
+      "Grants +1 multishot for Cave-dwellers and Rangers.",
+      "Grants +2 to-hit against xorns, dragons, jabberwocks, nagas, and giants."
     ],
     "merge": true,
     "magicItem": false,
@@ -390,7 +403,9 @@
     "description": "crude spear",
     "summary": "Rough iron spear favored by orcs.",
     "effects": [
-      "Usable in melee or thrown using Spear skill."
+      "Usable in melee or thrown (counts as a throwing weapon) using Spear skill (benefits from multishot when thrown).",
+      "Grants +1 multishot for Cave-dwellers and Rangers.",
+      "Grants +2 to-hit against xorns, dragons, jabberwocks, nagas, and giants."
     ],
     "merge": true,
     "magicItem": false,
@@ -424,7 +439,9 @@
     "description": "stout spear",
     "summary": "Heavy iron spear forged by dwarves, appearing as a stout spear when unidentified.",
     "effects": [
-      "Usable in melee or thrown using Spear skill."
+      "Usable in melee or thrown (counts as a throwing weapon) using Spear skill (benefits from multishot when thrown).",
+      "Grants +1 multishot for Cave-dwellers and Rangers.",
+      "Grants +2 to-hit against xorns, dragons, jabberwocks, nagas, and giants."
     ],
     "merge": true,
     "magicItem": false,
@@ -458,7 +475,9 @@
     "description": null,
     "summary": "Spear forged with silver, effective against silver-hating monsters.",
     "effects": [
-      "Usable in melee or thrown using Spear skill.",
+      "Usable in melee or thrown (counts as a throwing weapon) using Spear skill (benefits from multishot when thrown).",
+      "Grants +1 multishot for Cave-dwellers and Rangers.",
+      "Grants +2 to-hit against xorns, dragons, jabberwocks, nagas, and giants.",
       "Deals bonus silver damage (1d20) against silver-hating monsters such as lycanthropes and demons."
     ],
     "merge": true,
@@ -493,7 +512,9 @@
     "description": "throwing spear",
     "summary": "Light iron throwing spear.",
     "effects": [
-      "Usable in melee or thrown using Spear skill."
+      "Usable in melee or thrown (counts as a throwing weapon) using Spear skill (benefits from multishot when thrown).",
+      "Grants +1 multishot for Cave-dwellers and Rangers.",
+      "Grants +2 to-hit against xorns, dragons, jabberwocks, nagas, and giants."
     ],
     "merge": true,
     "magicItem": false,
@@ -528,7 +549,7 @@
     "summary": "Three-pronged iron pole weapon especially effective against aquatic foes.",
     "effects": [
       "Usable in melee using Trident skill.",
-      "Deals +4 bonus damage against swimming monsters in water, or +2 against eels and snakes.",
+      "Grants +4 to-hit against swimming monsters (M1_SWIM) in water, or +2 to-hit against swimming sea monsters (;) and snakes (S) when out of water.",
       "Eating an uncursed trident exercises Wisdom."
     ],
     "merge": false,
@@ -563,7 +584,8 @@
     "description": null,
     "summary": "Short iron blade useful in melee, thrown combat, and utility.",
     "effects": [
-      "Usable in melee or thrown using Dagger skill (benefits from multishot when thrown).",
+      "Usable in melee or thrown (counts as a throwing weapon) using Dagger skill (benefits from multishot when thrown).",
+      "Grants +1 multishot for Rogues.",
       "Can be used to open tins (3 turns)."
     ],
     "merge": true,
@@ -598,7 +620,8 @@
     "description": "runed dagger",
     "summary": "Graceful wooden-hilted dagger crafted by elves, appearing as a runed dagger when unidentified.",
     "effects": [
-      "Usable in melee or thrown using Dagger skill (benefits from multishot when thrown).",
+      "Usable in melee or thrown (counts as a throwing weapon) using Dagger skill (benefits from multishot when thrown).",
+      "Grants +1 multishot for Rogues.",
       "Can be used to open tins (3 turns)."
     ],
     "merge": true,
@@ -633,7 +656,8 @@
     "description": "crude dagger",
     "summary": "Crude iron dagger favored by orcs.",
     "effects": [
-      "Usable in melee or thrown using Dagger skill (benefits from multishot when thrown).",
+      "Usable in melee or thrown (counts as a throwing weapon) using Dagger skill (benefits from multishot when thrown).",
+      "Grants +1 multishot for Rogues.",
       "Can be used to open tins (3 turns)."
     ],
     "merge": true,
@@ -668,9 +692,10 @@
     "description": null,
     "summary": "Dagger forged with silver, effective against silver-hating monsters.",
     "effects": [
-      "Usable in melee or thrown using Dagger skill (benefits from multishot when thrown).",
-      "Deals bonus silver damage (1d20) against silver-hating monsters such as lycanthropes and demons.",
-      "Can be used to open tins (3 turns)."
+      "Usable in melee or thrown (counts as a throwing weapon) using Dagger skill (benefits from multishot when thrown).",
+      "Grants +1 multishot for Rogues.",
+      "Can be used to open tins (3 turns).",
+      "Deals bonus silver damage (1d20) against silver-hating monsters such as lycanthropes and demons."
     ],
     "merge": true,
     "magicItem": false,
@@ -704,7 +729,8 @@
     "description": null,
     "summary": "Ritual iron dagger favored by spellcasters for engraving.",
     "effects": [
-      "Usable in melee or thrown using Dagger skill (benefits from multishot when thrown).",
+      "Usable in melee using Dagger skill (stacks and can multishot when thrown, but does not count as a throwing weapon).",
+      "Grants +1 multishot for Rogues.",
       "Can carve engravings into the floor without dulling the blade, unless cursed.",
       "Can be used to open tins (3 turns)."
     ],
@@ -740,7 +766,8 @@
     "description": null,
     "summary": "Precision surgical blade carried by Healers.",
     "effects": [
-      "Usable in melee or thrown using Knife skill."
+      "Usable in melee using Knife skill (stacks and can multishot when thrown, but does not count as a throwing weapon).",
+      "Grants +1 multishot for Rangers; Healers are exempt from the weak-multishot penalty."
     ],
     "merge": true,
     "magicItem": false,
@@ -774,7 +801,8 @@
     "description": null,
     "summary": "Simple iron utility blade.",
     "effects": [
-      "Usable in melee or thrown using Knife skill.",
+      "Usable in melee or thrown using Knife skill (benefits from multishot when thrown).",
+      "Grants +1 multishot for Rangers; Healers are exempt from the weak-multishot penalty.",
       "Can be used to open tins (3 turns)."
     ],
     "merge": true,
@@ -810,7 +838,8 @@
     "description": null,
     "summary": "Slender iron thrusting knife.",
     "effects": [
-      "Usable in melee or thrown using Knife skill.",
+      "Usable in melee or thrown using Knife skill (benefits from multishot when thrown).",
+      "Grants +1 multishot for Rangers; Healers are exempt from the weak-multishot penalty.",
       "Can be used to open tins (3 turns)."
     ],
     "merge": true,
@@ -844,10 +873,12 @@
   {
     "name": "worm tooth",
     "description": null,
-    "summary": "Sharp tooth harvested from a purple worm.",
+    "summary": "Sharp tooth harvested from a long worm.",
     "effects": [
-      "Usable in melee or thrown using Knife skill.",
-      "Enchanting a wielded worm tooth with a scroll of enchant weapon transforms it (or a fused stack) into an uncursed crysknife."
+      "Usable in melee using Knife skill (stacks and can multishot when thrown, but does not count as a throwing weapon).",
+      "Grants +1 multishot for Rangers; Healers are exempt from the weak-multishot penalty.",
+      "Enchanting a wielded worm tooth with a scroll of enchant weapon uncurses it and transforms it (or a fused stack) into an uncursed crysknife.",
+      "Dropped by long worms on death; never generated eroded."
     ],
     "merge": true,
     "magicItem": false,
@@ -877,9 +908,10 @@
   {
     "name": "crysknife",
     "description": null,
-    "summary": "Deadly milky-white bone blade forged from a purple worm tooth.",
+    "summary": "Deadly milky-white bone blade forged from a long worm tooth.",
     "effects": [
-      "Usable in melee or thrown using Knife skill.",
+      "Usable in melee or thrown (counts as a throwing weapon) using Knife skill (benefits from multishot when thrown).",
+      "Grants +1 multishot for Rangers; Healers are exempt from the weak-multishot penalty.",
       "Reverts to a worm tooth when no longer held, unless fixed/erodeproof (which still has a 10% chance to revert).",
       "Disenchanting a wielded crysknife reverts it to a worm tooth.",
       "Can be used to open tins (3 turns)."
@@ -917,7 +949,8 @@
     "summary": "Single-handed iron chopping axe.",
     "effects": [
       "Usable in melee using Axe skill.",
-      "Can be applied to chop down trees.",
+      "Deals +1d4 bonus damage against wood golems.",
+      "Can be applied to chop down trees and closed wooden doors.",
       "Can be used to open tins (6 turns)."
     ],
     "merge": false,
@@ -953,7 +986,8 @@
     "summary": "Heavy two-handed iron axe.",
     "effects": [
       "Two-handed weapon (cannot be wielded while wearing a shield); uses Axe skill.",
-      "Can be applied to chop down trees.",
+      "Deals +1d4 bonus damage against wood golems",
+      "Can be applied to chop down trees and closed wooden doors.",
       "At Skilled or higher skill, has a 2.5% chance (reduced by rust) to shatter an enemy's weapon on a critical hit (dieroll 2)."
     ],
     "merge": false,
@@ -1262,7 +1296,8 @@
     "summary": "Versatile iron blade favored by knights and adventurers.",
     "effects": [
       "Usable in melee using Long Sword skill.",
-      "Dipping a long sword in a fountain at XL 5+ as Lawful can transform it into Excalibur (1/6 chance for Knights, 1/30 for other lawfuls)."
+      "Dipping a single non-artifact long sword in a fountain at XL 5+ as Lawful can transform it into Excalibur (1/6 chance for Knights, 1/30 for other lawfuls) if Excalibur does not already exist.",
+      "If a non-Lawful hero triggers the fountain check at XL 5+, the sword is cursed, loses erodeproofing, disenchant -1 (1/3 chance), and the fountain dries up."
     ],
     "merge": false,
     "magicItem": false,
@@ -1436,7 +1471,7 @@
     "summary": "Broad-bladed iron spear-type polearm.",
     "effects": [
       "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
-      "Can be applied while wielded to attack monsters at a distance of 2 squares.",
+      "Can be applied while wielded to attack monsters 2 squares away (orthogonal at Unskilled/Basic, knight's-move at Skilled, diagonal at Expert).",
       "Suffers a to-hit penalty in adjacent melee when not mounted.",
       "At Skilled or higher skill, has a 2.5% chance (reduced by rust) to shatter an enemy's weapon on a critical hit (dieroll 2)."
     ],
@@ -1473,7 +1508,7 @@
     "summary": "Three-pronged iron polearm with side hooks.",
     "effects": [
       "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
-      "Can be applied while wielded to attack monsters at a distance of 2 squares.",
+      "Can be applied while wielded to attack monsters 2 squares away (orthogonal at Unskilled/Basic, knight's-move at Skilled, diagonal at Expert).",
       "Suffers a to-hit penalty in adjacent melee when not mounted.",
       "At Skilled or higher skill, has a 2.5% chance (reduced by rust) to shatter an enemy's weapon on a critical hit (dieroll 2)."
     ],
@@ -1510,7 +1545,7 @@
     "summary": "Winged iron thrusting polearm.",
     "effects": [
       "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
-      "Can be applied while wielded to attack monsters at a distance of 2 squares.",
+      "Can be applied while wielded to attack monsters 2 squares away (orthogonal at Unskilled/Basic, knight's-move at Skilled, diagonal at Expert).",
       "Suffers a to-hit penalty in adjacent melee when not mounted.",
       "At Skilled or higher skill, has a 2.5% chance (reduced by rust) to shatter an enemy's weapon on a critical hit (dieroll 2)."
     ],
@@ -1547,7 +1582,7 @@
     "summary": "Single-edged slashing blade mounted on a long pole.",
     "effects": [
       "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
-      "Can be applied while wielded to attack monsters at a distance of 2 squares.",
+      "Can be applied while wielded to attack monsters 2 squares away (orthogonal at Unskilled/Basic, knight's-move at Skilled, diagonal at Expert).",
       "Suffers a to-hit penalty in adjacent melee when not mounted.",
       "At Skilled or higher skill, has a 2.5% chance (reduced by rust) to shatter an enemy's weapon on a critical hit (dieroll 2)."
     ],
@@ -1584,7 +1619,7 @@
     "summary": "Axe-bladed polearm topped with a spear point.",
     "effects": [
       "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
-      "Can be applied while wielded to attack monsters at a distance of 2 squares.",
+      "Can be applied while wielded to attack monsters 2 squares away (orthogonal at Unskilled/Basic, knight's-move at Skilled, diagonal at Expert).",
       "Suffers a to-hit penalty in adjacent melee when not mounted.",
       "At Skilled or higher skill, has a 2.5% chance (reduced by rust) to shatter an enemy's weapon on a critical hit (dieroll 2)."
     ],
@@ -1622,7 +1657,7 @@
     "summary": "Long, cleaver-bladed polearm.",
     "effects": [
       "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
-      "Can be applied while wielded to attack monsters at a distance of 2 squares.",
+      "Can be applied while wielded to attack monsters 2 squares away (orthogonal at Unskilled/Basic, knight's-move at Skilled, diagonal at Expert).",
       "Suffers a to-hit penalty in adjacent melee when not mounted.",
       "At Skilled or higher skill, has a 2.5% chance (reduced by rust) to shatter an enemy's weapon on a critical hit (dieroll 2)."
     ],
@@ -1659,7 +1694,7 @@
     "summary": "Heavy cleaver-like iron polearm.",
     "effects": [
       "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
-      "Can be applied while wielded to attack monsters at a distance of 2 squares.",
+      "Can be applied while wielded to attack monsters 2 squares away (orthogonal at Unskilled/Basic, knight's-move at Skilled, diagonal at Expert).",
       "Suffers a to-hit penalty in adjacent melee when not mounted.",
       "At Skilled or higher skill, has a 2.5% chance (reduced by rust) to shatter an enemy's weapon on a critical hit (dieroll 2)."
     ],
@@ -1696,7 +1731,7 @@
     "summary": "Curved, scythe-like slashing polearm.",
     "effects": [
       "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
-      "Can be applied while wielded to attack monsters at a distance of 2 squares.",
+      "Can be applied while wielded to attack monsters 2 squares away (orthogonal at Unskilled/Basic, knight's-move at Skilled, diagonal at Expert).",
       "Suffers a to-hit penalty in adjacent melee when not mounted.",
       "At Skilled or higher skill, has a 2.5% chance (reduced by rust) to shatter an enemy's weapon on a critical hit (dieroll 2)."
     ],
@@ -1734,7 +1769,7 @@
     "summary": "Hooked pruning-bill polearm.",
     "effects": [
       "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
-      "Can be applied while wielded to attack monsters at a distance of 2 squares.",
+      "Can be applied while wielded to attack monsters 2 squares away (orthogonal at Unskilled/Basic, knight's-move at Skilled, diagonal at Expert).",
       "Suffers a to-hit penalty in adjacent melee when not mounted.",
       "At Skilled or higher skill, has a 2.5% chance (reduced by rust) to shatter an enemy's weapon on a critical hit (dieroll 2)."
     ],
@@ -1771,7 +1806,7 @@
     "summary": "Combined spear-and-hook iron polearm.",
     "effects": [
       "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
-      "Can be applied while wielded to attack monsters at a distance of 2 squares.",
+      "Can be applied while wielded to attack monsters 2 squares away (orthogonal at Unskilled/Basic, knight's-move at Skilled, diagonal at Expert).",
       "Suffers a to-hit penalty in adjacent melee when not mounted.",
       "At Skilled or higher skill, has a 2.5% chance (reduced by rust) to shatter an enemy's weapon on a critical hit (dieroll 2)."
     ],
@@ -1809,7 +1844,7 @@
     "summary": "Long-shafted hammer-and-spike polearm.",
     "effects": [
       "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
-      "Can be applied while wielded to attack monsters at a distance of 2 squares.",
+      "Can be applied while wielded to attack monsters 2 squares away (orthogonal at Unskilled/Basic, knight's-move at Skilled, diagonal at Expert).",
       "Suffers a to-hit penalty in adjacent melee when not mounted.",
       "At Skilled or higher skill, has a 2.5% chance (reduced by rust) to shatter an enemy's weapon on a critical hit (dieroll 2)."
     ],
@@ -1847,9 +1882,10 @@
     "summary": "Crow-beak war hammer mounted on a long pole.",
     "effects": [
       "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
-      "Can be applied while wielded to attack monsters at a distance of 2 squares.",
+      "Can be applied while wielded to attack monsters 2 squares away (orthogonal at Unskilled/Basic, knight's-move at Skilled, diagonal at Expert).",
       "Suffers a to-hit penalty in adjacent melee when not mounted.",
-      "At Skilled or higher skill, has a 2.5% chance (reduced by rust) to shatter an enemy's weapon on a critical hit (dieroll 2)."
+      "At Skilled or higher skill, has a 2.5% chance (reduced by rust) to shatter an enemy's weapon on a critical hit (dieroll 2).",
+      "Newly generated ravens spawn peaceful while wielded."
     ],
     "merge": false,
     "magicItem": false,
@@ -1885,7 +1921,9 @@
     "summary": "Heavy two-handed iron digging tool and weapon forged by dwarves, appearing as a broad pick when unidentified.",
     "effects": [
       "Two-handed weapon (cannot be wielded while wearing a shield); uses Pick-Axe skill.",
+      "Grants +2 to-hit against xorns and earth elementals.",
       "Can be applied to dig through walls, floors, and boulders.",
+      "Shopkeepers treat it as a digging tool and may warn or block you while carrying it.",
       "At Skilled or higher skill, has a 2.5% chance (reduced by rust) to shatter an enemy's weapon on a critical hit (dieroll 2)."
     ],
     "merge": false,
@@ -1920,9 +1958,10 @@
     "description": null,
     "summary": "Long iron spear designed for mounted combat.",
     "effects": [
-      "Usable in melee using Lance skill.",
-      "Can be applied while wielded to attack monsters at a distance of 2 squares.",
-      "Suffers a to-hit penalty in adjacent melee when not mounted."
+      "One-handed weapon; uses Lance skill.",
+      "Can be applied while wielded to attack monsters 2 squares away (orthogonal at Unskilled/Basic, knight's-move at Skilled, diagonal at Expert).",
+      "Suffers a to-hit penalty in adjacent melee when not mounted.",
+      "When mounted, can joust on melee hits (20% Unskilled, 40% Basic, 60% Skilled, 80% Expert) for +2d10 bonus damage (+2d2 as secondary weapon) and knockback, with a small chance to shatter the lance on impact (affected by luck)."
     ],
     "merge": false,
     "magicItem": false,
@@ -2059,7 +2098,7 @@
     "description": null,
     "summary": "Heavy iron combat hammer.",
     "effects": [
-      "Usable in melee or thrown using Hammer skill."
+      "Usable in melee or thrown (counts as a throwing weapon) using Hammer skill."
     ],
     "merge": false,
     "magicItem": false,
@@ -2128,7 +2167,7 @@
     "summary": "Flexible plastic hose usable as a whip.",
     "effects": [
       "Usable in melee using Whip skill.",
-      "Treated as flimsy when enchantment is below +1."
+      "Treated as flimsy when enchantment is below +1 (cannot be shattered by two-handed critical hits, cannot shatter hard/icy targets, and avoids pressure/drop triggers)."
     ],
     "merge": false,
     "magicItem": false,
@@ -2163,7 +2202,7 @@
     "summary": "Long wooden staff favored by spellcasters and Monks.",
     "effects": [
       "Two-handed weapon (cannot be wielded while wearing a shield); uses Quarterstaff skill.",
-      "Allows spellcasting while wielded even without a free hand, and grants a small spellcasting success bonus (-3 to failure penalty).",
+      "Allows spellcasting while wielded even without a free hand or cursed, and grants a small spellcasting success bonus.",
       "At Skilled or higher skill, has a 2.5% chance (reduced by rust) to shatter an enemy's weapon on a critical hit (dieroll 2)."
     ],
     "merge": false,
@@ -2198,8 +2237,8 @@
     "description": "thonged club",
     "summary": "Iron throwing club attached to a leather thong.",
     "effects": [
-      "Usable in melee or thrown using Club skill.",
-      "Tethered: automatically returns to your hand when thrown while wielded."
+      "Usable in melee or thrown (counts as a throwing weapon) using Club skill.",
+      "Tethered: automatically returns to your hand when thrown while wielded (with a limited throwing range of four tiles)."
     ],
     "merge": false,
     "magicItem": false,
@@ -2268,7 +2307,8 @@
     "summary": "Long braided leather whip.",
     "effects": [
       "Usable in melee using Whip skill.",
-      "Can be applied to disarm enemies, pull distant items, or free yourself when tied up."
+      "Can be applied (or fired while wielded) to disarm enemies, pull distant items, or free yourself when tied up.",
+      "Hostile monsters wielding a bullwhip have a 1-in-5 chance per turn when adjacent to disarm you."
     ],
     "merge": false,
     "magicItem": false,
@@ -2300,7 +2340,7 @@
     "description": null,
     "summary": "Standard wooden bow for firing arrows.",
     "effects": [
-      "Fires arrows (arrow, elven arrow, orcish arrow, silver arrow, ya) using Bow skill."
+      "Fires arrows using Bow skill."
     ],
     "merge": false,
     "magicItem": false,
@@ -2333,7 +2373,8 @@
     "summary": "Graceful wooden bow crafted by elves, appearing as a runed bow when unidentified.",
     "effects": [
       "Fires arrows using Bow skill.",
-      "Grants +1 multishot, +1 to-hit, and +1 bonus damage for Elves firing elven arrows."
+      "Grants +1 multishot, +1 to-hit, and +1 bonus damage for Elves firing elven arrows.",
+      "Monsters firing arrows with an uncursed elven bow gain +1 multishot; elven monsters gain +1 to-hit and +1 multishot with elven arrows."
     ],
     "merge": false,
     "magicItem": false,
@@ -2366,7 +2407,7 @@
     "summary": "Crude wooden bow favored by orcs.",
     "effects": [
       "Fires arrows using Bow skill.",
-      "Grants +1 multishot for Orcs firing orcish arrows."
+      "Grants +1 multishot for Orcs (and orcish monsters) firing orcish arrows."
     ],
     "merge": false,
     "magicItem": false,
@@ -2433,7 +2474,8 @@
     "summary": "Leather strap used to hurl rocks and gems.",
     "effects": [
       "Fires rocks, flint stones, and gems using Sling skill.",
-      "Treated as flimsy."
+      "Grants +1 multishot for Cave-dwellers and Rangers.",
+      "Treated as flimsy (cannot be shattered by two-handed critical hits, cannot shatter hard/icy targets, and avoids pressure/drop triggers)."
     ],
     "merge": false,
     "magicItem": false,
@@ -2466,7 +2508,7 @@
     "summary": "Mechanical wooden bow that fires heavy iron bolts.",
     "effects": [
       "Fires crossbow bolts using Crossbow skill.",
-      "Grants +1 multishot for Gnomes firing crossbow bolts."
+      "Grants +1 multishot for Gnomes (and gnomish monsters) firing crossbow bolts."
     ],
     "merge": false,
     "magicItem": false,
