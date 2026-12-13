@@ -2542,7 +2542,7 @@
     "effects": [
       "Worn on the head (helmet slot).",
       "Elven armor: can be safely enchanted up to +7 (vibrates warningly past +5).",
-      "Non-metallic: does not penalize spellcasting."
+      "Non-metallic (leather): does not penalize spellcasting, but can burn or rot."
     ],
     "merge": false,
     "magicItem": false,
@@ -2575,7 +2575,7 @@
     "summary": "Crude iron helm favored by orcs, appearing as an iron skull cap when unidentified.",
     "effects": [
       "Worn on the head (helmet slot).",
-      "Metallic: increases spellcasting failure rate while worn."
+      "Metallic (iron): increases spellcasting failure rate while worn and can rust."
     ],
     "merge": false,
     "magicItem": false,
@@ -2608,7 +2608,7 @@
     "summary": "Sturdy iron helm forged by dwarves, appearing as a hard hat when unidentified.",
     "effects": [
       "Worn on the head (helmet slot).",
-      "Metallic: increases spellcasting failure rate while worn."
+      "Metallic (iron): increases spellcasting failure rate while worn and can rust."
     ],
     "merge": false,
     "magicItem": false,
@@ -2748,7 +2748,7 @@
     "summary": "Makeshift iron cooking pot worn as a helmet.",
     "effects": [
       "Worn on the head (helmet slot).",
-      "Metallic: increases spellcasting failure rate while worn."
+      "Metallic (iron): increases spellcasting failure rate while worn and can rust."
     ],
     "merge": false,
     "magicItem": false,
@@ -2815,7 +2815,7 @@
     "summary": "Standard iron combat helmet (randomized helmet appearance when unidentified).",
     "effects": [
       "Worn on the head (helmet slot).",
-      "Metallic: increases spellcasting failure rate while worn."
+      "Metallic (iron): increases spellcasting failure rate while worn and can rust."
     ],
     "merge": false,
     "magicItem": false,
@@ -2849,7 +2849,7 @@
     "effects": [
       "Worn on the head (helmet slot).",
       "Grants Warning while worn, revealing nearby hostile monsters.",
-      "Metallic: increases spellcasting failure rate while worn."
+      "Metallic (iron): increases spellcasting failure rate while worn and can rust."
     ],
     "merge": false,
     "magicItem": true,
@@ -2885,7 +2885,7 @@
       "Auto-curses and auto-identifies when put on.",
       "Reverses alignment while worn (Lawful <-> Chaotic; Neutral becomes Lawful or Chaotic and stays persistent to that).",
       "Restores original alignment when removed (must be uncursed first).",
-      "Metallic: increases spellcasting failure rate while worn."
+      "Metallic (iron): increases spellcasting failure rate while worn and can rust."
     ],
     "merge": false,
     "magicItem": true,
@@ -2919,7 +2919,7 @@
     "effects": [
       "Worn on the head (helmet slot).",
       "Grants Telepathy while worn.",
-      "Metallic: increases spellcasting failure rate while worn."
+      "Metallic (iron): increases spellcasting failure rate while worn and can rust."
     ],
     "merge": false,
     "magicItem": true,
@@ -5209,7 +5209,7 @@
     "summary": "Enchanted leather boots that grant great speed (randomized boot appearance when unidentified).",
     "effects": [
       "Worn in the boots slot.",
-      "Grants Very Fast speed while worn and auto-identifies when put on (unless already temporarily Very ast).",
+      "Grants Very Fast speed while worn and auto-identifies when put on (unless already temporarily Very Fast).",
       "Tall boots: fully covers the lower leg (foot-prick attacks have only a 1-in-5 chance to penetrate).",
       "Non-metallic (leather): does not penalize spellcasting, but can burn or rot."
     ],
