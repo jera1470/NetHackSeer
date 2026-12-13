@@ -2538,6 +2538,12 @@
   {
     "name": "elven leather helm",
     "description": "leather hat",
+    "summary": "Lightweight leather helm crafted by elves, appearing as a leather hat when unidentified.",
+    "effects": [
+      "Worn on the head (helmet slot).",
+      "Elven armor: can be safely enchanted up to +7 (vibrates warningly past +5).",
+      "Non-metallic: does not penalize spellcasting."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -2566,6 +2572,11 @@
   {
     "name": "orcish helm",
     "description": "iron skull cap",
+    "summary": "Crude iron helm favored by orcs, appearing as an iron skull cap when unidentified.",
+    "effects": [
+      "Worn on the head (helmet slot).",
+      "Metallic: increases spellcasting failure rate while worn."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -2594,6 +2605,11 @@
   {
     "name": "dwarvish iron helm",
     "description": "hard hat",
+    "summary": "Sturdy iron helm forged by dwarves, appearing as a hard hat when unidentified.",
+    "effects": [
+      "Worn on the head (helmet slot).",
+      "Metallic: increases spellcasting failure rate while worn."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -2622,6 +2638,12 @@
   {
     "name": "fedora",
     "description": null,
+    "summary": "Soft felt hat favored by Archeologists.",
+    "effects": [
+      "Worn on the head (helmet slot).",
+      "Grants +1 Luck and +1 base Luck while worn by an Archeologist.",
+      "Flimsy cloth: can be worn over horns, resists tearing on polymorph, and does not penalize spellcasting."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -2650,6 +2672,14 @@
   {
     "name": "cornuthaum",
     "description": "conical hat",
+    "summary": "Pointed wizard's hat, appearing as a conical hat when unidentified.",
+    "effects": [
+      "Worn on the head (helmet slot).",
+      "Grants Clairvoyance and +1 Charisma when worn by a Wizard; blocks Clairvoyance and imposes -1 Charisma for non-Wizards (auto-identifies on wear).",
+      "Can be safely enchanted up to +7 by a Wizard (vibrates warningly past +5).",
+      "Tourists have a 1/3 chance to read \"WIZZARD\" stitched on it, distinguishing it from a dunce cap.",
+      "Flimsy cloth: can be worn over horns, resists tearing on polymorph, and does not penalize spellcasting."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -2678,6 +2708,15 @@
   {
     "name": "dunce cap",
     "description": "conical hat",
+    "summary": "Cursed cloth cap that severely lowers Intelligence and Wisdom, appearing as a conical hat when unidentified.",
+    "effects": [
+      "Worn on the head (helmet slot).",
+      "Auto-curses when put on and reduces Intelligence and Wisdom while worn to 6 each.",
+      "Protects against mind flayer brain-eating attacks while worn.",
+      "Causes shopkeepers to charge 33% more (4/3 price) while worn.",
+      "Tourists have a 1/3 chance to read \"DUNCE\" stitched on it, distinguishing it from a cornuthaum.",
+      "Flimsy cloth: can be worn over horns, resists tearing on polymorph, and does not penalize spellcasting."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -2706,6 +2745,11 @@
   {
     "name": "dented pot",
     "description": null,
+    "summary": "Makeshift iron cooking pot worn as a helmet.",
+    "effects": [
+      "Worn on the head (helmet slot).",
+      "Metallic: increases spellcasting failure rate while worn."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -2734,6 +2778,12 @@
   {
     "name": "helm of brilliance",
     "description": "crystal helmet",
+    "summary": "Magical crystal helmet that boosts mental attributes, always appearing as a crystal helmet when unidentified.",
+    "effects": [
+      "Worn on the head (helmet slot).",
+      "Modifies Intelligence and Wisdom by its enchantment (e.g. +2 grants +2 INT and +2 WIS).",
+      "Non-metallic (glass): does not penalize spellcasting and cannot rust, but loses its enchantment if cancelled."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -2762,6 +2812,11 @@
   {
     "name": "helmet",
     "description": "plumed helmet",
+    "summary": "Standard iron combat helmet (randomized helmet appearance when unidentified).",
+    "effects": [
+      "Worn on the head (helmet slot).",
+      "Metallic: increases spellcasting failure rate while worn."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -2790,6 +2845,12 @@
   {
     "name": "helm of caution",
     "description": "etched helmet",
+    "summary": "Magical iron helmet that warns of nearby monsters (randomized helmet appearance when unidentified).",
+    "effects": [
+      "Worn on the head (helmet slot).",
+      "Grants Warning while worn, revealing nearby hostile monsters.",
+      "Metallic: increases spellcasting failure rate while worn."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -2818,6 +2879,14 @@
   {
     "name": "helm of opposite alignment",
     "description": "crested helmet",
+    "summary": "Cursed iron helmet that reverses the wearer's alignment (randomized helmet appearance when unidentified).",
+    "effects": [
+      "Worn on the head (helmet slot).",
+      "Auto-curses and auto-identifies when put on.",
+      "Reverses alignment while worn (Lawful <-> Chaotic; Neutral becomes Lawful or Chaotic and stays persistent to that).",
+      "Restores original alignment when removed (must be uncursed first).",
+      "Metallic: increases spellcasting failure rate while worn."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -2846,6 +2915,12 @@
   {
     "name": "helm of telepathy",
     "description": "visored helmet",
+    "summary": "Magical iron helmet that grants telepathy (randomized helmet appearance when unidentified).",
+    "effects": [
+      "Worn on the head (helmet slot).",
+      "Grants Telepathy while worn.",
+      "Metallic: increases spellcasting failure rate while worn."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -2874,6 +2949,13 @@
   {
     "name": "gray dragon scale mail",
     "description": null,
+    "summary": "Lightweight, enchanted suit of armor forged from gray dragon scales.",
+    "effects": [
+      "Worn on the torso (body armor slot).",
+      "Non-metallic (dragon hide): does not penalize spellcasting and is immune to rust, fire, and corrosion.",
+      "Polymorphing while wearing this armor transforms you into the corresponding dragon (normally doesn't happen in practice).",
+      "Grants Magic Resistance while worn."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -2902,6 +2984,14 @@
   {
     "name": "gold dragon scale mail",
     "description": null,
+    "summary": "Radiant suit of armor forged from gold dragon scales.",
+    "effects": [
+      "Worn on the torso (body armor slot).",
+      "Non-metallic (dragon hide): does not penalize spellcasting and is immune to rust, fire, and corrosion.",
+      "Polymorphing while wearing this armor transforms you into the corresponding dragon.",
+      "Emits light without burning fuel while worn: radius 2 (cursed, brightly), 3 (uncursed, brilliantly), or 4 (blessed, radiantly).",
+      "Grants Hallucination resistance (cures and prevents hallucination) while worn."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -2930,6 +3020,13 @@
   {
     "name": "silver dragon scale mail",
     "description": null,
+    "summary": "Mirrored suit of armor forged from silver dragon scales.",
+    "effects": [
+      "Worn on the torso (body armor slot).",
+      "Non-metallic (dragon hide): does not penalize spellcasting and is immune to rust, fire, and corrosion.",
+      "Polymorphing while wearing this armor transforms you into the corresponding dragon.",
+      "Grants Reflection while worn."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -2958,6 +3055,13 @@
   {
     "name": "red dragon scale mail",
     "description": null,
+    "summary": "Crimson suit of armor forged from red dragon scales.",
+    "effects": [
+      "Worn on the torso (body armor slot).",
+      "Non-metallic (dragon hide): does not penalize spellcasting and is immune to rust, fire, and corrosion.",
+      "Polymorphing while wearing this armor transforms you into the corresponding dragon.",
+      "Grants Fire Resistance and Infravision while worn."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -2986,6 +3090,13 @@
   {
     "name": "white dragon scale mail",
     "description": null,
+    "summary": "Frosty suit of armor forged from white dragon scales.",
+    "effects": [
+      "Worn on the torso (body armor slot).",
+      "Non-metallic (dragon hide): does not penalize spellcasting and is immune to rust, fire, and corrosion.",
+      "Polymorphing while wearing this armor transforms you into the corresponding dragon.",
+      "Grants Cold Resistance and Slow Digestion while worn."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -3014,6 +3125,13 @@
   {
     "name": "orange dragon scale mail",
     "description": null,
+    "summary": "Vibrant orange suit of armor forged from orange dragon scales.",
+    "effects": [
+      "Worn on the torso (body armor slot).",
+      "Non-metallic (dragon hide): does not penalize spellcasting and is immune to rust, fire, and corrosion.",
+      "Polymorphing while wearing this armor transforms you into the corresponding dragon.",
+      "Grants Sleep Resistance and Free Action while worn."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -3042,6 +3160,13 @@
   {
     "name": "black dragon scale mail",
     "description": null,
+    "summary": "Jet-black suit of armor forged from black dragon scales.",
+    "effects": [
+      "Worn on the torso (body armor slot).",
+      "Non-metallic (dragon hide): does not penalize spellcasting and is immune to rust, fire, and corrosion.",
+      "Polymorphing while wearing this armor transforms you into the corresponding dragon.",
+      "Grants Disintegration Resistance and Drain Resistance while worn."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -3070,6 +3195,13 @@
   {
     "name": "blue dragon scale mail",
     "description": null,
+    "summary": "Electric-blue suit of armor forged from blue dragon scales.",
+    "effects": [
+      "Worn on the torso (body armor slot).",
+      "Non-metallic (dragon hide): does not penalize spellcasting and is immune to rust, fire, and corrosion.",
+      "Polymorphing while wearing this armor transforms you into the corresponding dragon.",
+      "Grants Shock Resistance and Speed while worn."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -3098,6 +3230,13 @@
   {
     "name": "green dragon scale mail",
     "description": null,
+    "summary": "Emerald-green suit of armor forged from green dragon scales.",
+    "effects": [
+      "Worn on the torso (body armor slot).",
+      "Non-metallic (dragon hide): does not penalize spellcasting and is immune to rust, fire, and corrosion.",
+      "Polymorphing while wearing this armor transforms you into the corresponding dragon.",
+      "Grants Poison Resistance and Sickness Resistance while worn."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -3126,6 +3265,13 @@
   {
     "name": "yellow dragon scale mail",
     "description": null,
+    "summary": "Golden-yellow suit of armor forged from yellow dragon scales.",
+    "effects": [
+      "Worn on the torso (body armor slot).",
+      "Non-metallic (dragon hide): does not penalize spellcasting and is immune to rust, fire, and corrosion.",
+      "Polymorphing while wearing this armor transforms you into the corresponding dragon.",
+      "Grants Acid Resistance and Stoning Resistance while worn (removing it while wielding a cockatrice corpse without gloves triggers petrification)."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -3154,6 +3300,15 @@
   {
     "name": "gray dragon scales",
     "description": null,
+    "summary": "Lightweight, enchanted scales shed by a gray dragon.",
+    "effects": [
+      "Worn on the torso (body armor slot).",
+      "Non-metallic (dragon hide): does not penalize spellcasting and is immune to rust, fire, and corrosion.",
+      "Enchanting dragon scales with a scroll of enchant armor upgrades them into the corresponding dragon scale mail.",
+      "Polymorphing while wearing these scales transforms you into the corresponding dragon.",
+      "Grants Magic Resistance while worn.",
+      "Dropped by adult gray dragons on death (1/3 chance, or 1/20 if revived), always +0 and uncursed."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -3182,6 +3337,16 @@
   {
     "name": "gold dragon scales",
     "description": null,
+    "summary": "Radiant scales shed by a gold dragon.",
+    "effects": [
+      "Worn on the torso (body armor slot).",
+      "Non-metallic (dragon hide): does not penalize spellcasting and is immune to rust, fire, and corrosion.",
+      "Enchanting dragon scales with a scroll of enchant armor upgrades them into the corresponding dragon scale mail.",
+      "Polymorphing while wearing these scales transforms you into the corresponding dragon.",
+      "Emits light without burning fuel while worn: radius 1 (cursed, dimly), 2 (uncursed, brightly), or 3 (blessed, brilliantly); embedded skin scales use radius 1.",
+      "Grants Hallucination resistance (cures and prevents hallucination) while worn.",
+      "Dropped by adult gold dragons on death (1/3 chance, or 1/20 if revived), always +0 and uncursed."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -3210,6 +3375,15 @@
   {
     "name": "silver dragon scales",
     "description": null,
+    "summary": "Mirrored scales shed by a silver dragon.",
+    "effects": [
+      "Worn on the torso (body armor slot).",
+      "Non-metallic (dragon hide): does not penalize spellcasting and is immune to rust, fire, and corrosion.",
+      "Enchanting dragon scales with a scroll of enchant armor upgrades them into the corresponding dragon scale mail.",
+      "Polymorphing while wearing these scales transforms you into the corresponding dragon.",
+      "Grants Reflection while worn.",
+      "Dropped by adult silver dragons on death (1/3 chance, or 1/20 if revived), always +0 and uncursed."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -3238,6 +3412,15 @@
   {
     "name": "red dragon scales",
     "description": null,
+    "summary": "Crimson scales shed by a red dragon.",
+    "effects": [
+      "Worn on the torso (body armor slot).",
+      "Non-metallic (dragon hide): does not penalize spellcasting and is immune to rust, fire, and corrosion.",
+      "Enchanting dragon scales with a scroll of enchant armor upgrades them into the corresponding dragon scale mail.",
+      "Polymorphing while wearing these scales transforms you into the corresponding dragon.",
+      "Grants Fire Resistance and Infravision while worn.",
+      "Dropped by adult red dragons on death (1/3 chance, or 1/20 if revived), always +0 and uncursed."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -3266,6 +3449,15 @@
   {
     "name": "white dragon scales",
     "description": null,
+    "summary": "Frosty scales shed by a white dragon.",
+    "effects": [
+      "Worn on the torso (body armor slot).",
+      "Non-metallic (dragon hide): does not penalize spellcasting and is immune to rust, fire, and corrosion.",
+      "Enchanting dragon scales with a scroll of enchant armor upgrades them into the corresponding dragon scale mail.",
+      "Polymorphing while wearing these scales transforms you into the corresponding dragon.",
+      "Grants Cold Resistance and Slow Digestion while worn.",
+      "Dropped by adult white dragons on death (1/3 chance, or 1/20 if revived), always +0 and uncursed."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -3294,6 +3486,15 @@
   {
     "name": "orange dragon scales",
     "description": null,
+    "summary": "Vibrant orange scales shed by an orange dragon.",
+    "effects": [
+      "Worn on the torso (body armor slot).",
+      "Non-metallic (dragon hide): does not penalize spellcasting and is immune to rust, fire, and corrosion.",
+      "Enchanting dragon scales with a scroll of enchant armor upgrades them into the corresponding dragon scale mail.",
+      "Polymorphing while wearing these scales transforms you into the corresponding dragon.",
+      "Grants Sleep Resistance and Free Action while worn.",
+      "Dropped by adult orange dragons on death (1/3 chance, or 1/20 if revived), always +0 and uncursed."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -3322,6 +3523,15 @@
   {
     "name": "black dragon scales",
     "description": null,
+    "summary": "Jet-black scales shed by a black dragon.",
+    "effects": [
+      "Worn on the torso (body armor slot).",
+      "Non-metallic (dragon hide): does not penalize spellcasting and is immune to rust, fire, and corrosion.",
+      "Enchanting dragon scales with a scroll of enchant armor upgrades them into the corresponding dragon scale mail.",
+      "Polymorphing while wearing these scales transforms you into the corresponding dragon.",
+      "Grants Disintegration Resistance and Drain Resistance while worn.",
+      "Dropped by adult black dragons on death (1/3 chance, or 1/20 if revived), always +0 and uncursed."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -3350,6 +3560,15 @@
   {
     "name": "blue dragon scales",
     "description": null,
+    "summary": "Electric-blue scales shed by a blue dragon.",
+    "effects": [
+      "Worn on the torso (body armor slot).",
+      "Non-metallic (dragon hide): does not penalize spellcasting and is immune to rust, fire, and corrosion.",
+      "Enchanting dragon scales with a scroll of enchant armor upgrades them into the corresponding dragon scale mail.",
+      "Polymorphing while wearing these scales transforms you into the corresponding dragon.",
+      "Grants Shock Resistance and Speed while worn.",
+      "Dropped by adult blue dragons on death (1/3 chance, or 1/20 if revived), always +0 and uncursed."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -3378,6 +3597,15 @@
   {
     "name": "green dragon scales",
     "description": null,
+    "summary": "Emerald-green scales shed by a green dragon.",
+    "effects": [
+      "Worn on the torso (body armor slot).",
+      "Non-metallic (dragon hide): does not penalize spellcasting and is immune to rust, fire, and corrosion.",
+      "Enchanting dragon scales with a scroll of enchant armor upgrades them into the corresponding dragon scale mail.",
+      "Polymorphing while wearing these scales transforms you into the corresponding dragon.",
+      "Grants Poison Resistance and Sickness Resistance while worn.",
+      "Dropped by adult green dragons on death (1/3 chance, or 1/20 if revived), always +0 and uncursed."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -3406,6 +3634,15 @@
   {
     "name": "yellow dragon scales",
     "description": null,
+    "summary": "Golden-yellow scales shed by a yellow dragon.",
+    "effects": [
+      "Worn on the torso (body armor slot).",
+      "Non-metallic (dragon hide): does not penalize spellcasting and is immune to rust, fire, and corrosion.",
+      "Enchanting dragon scales with a scroll of enchant armor upgrades them into the corresponding dragon scale mail.",
+      "Polymorphing while wearing these scales transforms you into the corresponding dragon.",
+      "Grants Acid Resistance and Stoning Resistance while worn (removing them while wielding a cockatrice corpse without gloves triggers petrification).",
+      "Dropped by adult yellow dragons on death (1/3 chance, or 1/20 if revived), always +0 and uncursed."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -3434,6 +3671,11 @@
   {
     "name": "plate mail",
     "description": null,
+    "summary": "Heavy suit of overlapping iron plates offering high protection.",
+    "effects": [
+      "Worn on the torso (body armor slot).",
+      "Metallic (iron): increases spellcasting failure rate while worn and can rust."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -3462,6 +3704,11 @@
   {
     "name": "crystal plate mail",
     "description": null,
+    "summary": "Heavy suit of translucent plate armor crafted from enchanted glass.",
+    "effects": [
+      "Worn on the torso (body armor slot).",
+      "Non-metallic (glass): does not penalize spellcasting and cannot rust, burn, or corrode."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -3490,6 +3737,11 @@
   {
     "name": "bronze plate mail",
     "description": null,
+    "summary": "Heavy suit of bronze plate armor.",
+    "effects": [
+      "Worn on the torso (body armor slot).",
+      "Metallic (copper): increases spellcasting failure rate while worn, but cannot rust."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -3518,6 +3770,11 @@
   {
     "name": "splint mail",
     "description": null,
+    "summary": "Suit of armor reinforced with vertical iron splints.",
+    "effects": [
+      "Worn on the torso (body armor slot).",
+      "Metallic (iron): increases spellcasting failure rate while worn and can rust."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -3546,6 +3803,11 @@
   {
     "name": "banded mail",
     "description": null,
+    "summary": "Suit of armor constructed from horizontal iron bands.",
+    "effects": [
+      "Worn on the torso (body armor slot).",
+      "Metallic (iron): increases spellcasting failure rate while worn and can rust."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -3574,6 +3836,11 @@
   {
     "name": "dwarvish mithril-coat",
     "description": null,
+    "summary": "Fine, lightweight shirt of dwarvish mithril mail.",
+    "effects": [
+      "Worn on the torso (body armor slot).",
+      "Metallic (mithril): increases spellcasting failure rate while worn, but is immune to rust, fire, and corrosion."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -3602,6 +3869,12 @@
   {
     "name": "elven mithril-coat",
     "description": null,
+    "summary": "Fine, lightweight shirt of elven mithril mail.",
+    "effects": [
+      "Worn on the torso (body armor slot).",
+      "Elven armor: can be safely enchanted up to +7 (vibrates warningly past +5).",
+      "Metallic (mithril): increases spellcasting failure rate while worn, but is immune to rust, fire, and corrosion."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -3630,6 +3903,11 @@
   {
     "name": "chain mail",
     "description": null,
+    "summary": "Standard suit of interlocking iron rings.",
+    "effects": [
+      "Worn on the torso (body armor slot).",
+      "Metallic (iron): increases spellcasting failure rate while worn and can rust."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -3658,6 +3936,11 @@
   {
     "name": "orcish chain mail",
     "description": "crude chain mail",
+    "summary": "Roughly forged iron chain mail favored by orcs, appearing as crude chain mail when unidentified.",
+    "effects": [
+      "Worn on the torso (body armor slot).",
+      "Metallic (iron): increases spellcasting failure rate while worn and can rust."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -3686,6 +3969,11 @@
   {
     "name": "scale mail",
     "description": null,
+    "summary": "Suit of overlapping iron scales sewn onto a backing.",
+    "effects": [
+      "Worn on the torso (body armor slot).",
+      "Metallic (iron): increases spellcasting failure rate while worn and can rust."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -3714,6 +4002,11 @@
   {
     "name": "studded leather armor",
     "description": null,
+    "summary": "Heavy leather armor reinforced with metal studs.",
+    "effects": [
+      "Worn on the torso (body armor slot).",
+      "Non-metallic (leather): does not penalize spellcasting, but can burn or rot."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -3742,6 +4035,11 @@
   {
     "name": "ring mail",
     "description": null,
+    "summary": "Leather armor reinforced with sewn iron rings.",
+    "effects": [
+      "Worn on the torso (body armor slot).",
+      "Metallic (iron): increases spellcasting failure rate while worn and can rust."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -3770,6 +4068,11 @@
   {
     "name": "orcish ring mail",
     "description": "crude ring mail",
+    "summary": "Roughly forged iron ring mail favored by orcs, appearing as crude ring mail when unidentified.",
+    "effects": [
+      "Worn on the torso (body armor slot).",
+      "Metallic (iron): increases spellcasting failure rate while worn and can rust."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -3798,6 +4101,11 @@
   {
     "name": "leather armor",
     "description": null,
+    "summary": "Sturdy suit of boiled leather armor.",
+    "effects": [
+      "Worn on the torso (body armor slot).",
+      "Non-metallic (leather): does not penalize spellcasting, but can burn or rot."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -3826,6 +4134,11 @@
   {
     "name": "leather jacket",
     "description": null,
+    "summary": "Light, casual leather jacket.",
+    "effects": [
+      "Worn on the torso (body armor slot).",
+      "Non-metallic (leather): does not penalize spellcasting, but can burn or rot."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -3854,6 +4167,13 @@
   {
     "name": "Hawaiian shirt",
     "description": null,
+    "summary": "Brightly patterned tropical shirt favored by Tourists.",
+    "effects": [
+      "Worn in the shirt slot (underneath body armor and cloaks; cannot be donned or removed while wearing either).",
+      "Causes shopkeepers to charge 33% more (4/3 price) if worn visibly without body armor or a cloak.",
+      "Can be read (unless blind or covered by body armor) to view its design without breaking illiterate conduct.",
+      "Non-metallic (cloth): does not penalize spellcasting, but can burn or rot."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -3882,6 +4202,13 @@
   {
     "name": "T-shirt",
     "description": null,
+    "summary": "Casual cotton shirt printed with a witty slogan.",
+    "effects": [
+      "Worn in the shirt slot (underneath body armor and cloaks; cannot be donned or removed while wearing either).",
+      "Causes shopkeepers to charge 33% more (4/3 price) if worn visibly without body armor or a cloak.",
+      "Can be read (unless blind or covered by body armor) to view its message, which breaks illiterate conduct.",
+      "Non-metallic (cloth): does not penalize spellcasting, but can burn or rot."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -3910,6 +4237,14 @@
   {
     "name": "mummy wrapping",
     "description": null,
+    "summary": "Tattered cloth bandages worn by mummies.",
+    "effects": [
+      "Worn in the cloak slot (always appears as a mummy wrapping).",
+      "Blocks Invisibility while worn, making an invisible wearer visible.",
+      "Absorbs invisibility spells and zaps from a wand of make invisible while worn.",
+      "Can still be worn in many polymorphed forms that normally cannot wear cloaks.",
+      "Non-metallic (cloth): does not penalize spellcasting, but can burn or rot."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -3938,6 +4273,13 @@
   {
     "name": "elven cloak",
     "description": "faded pall",
+    "summary": "Lightweight, silent cloak crafted by elves, always appearing as a faded pall when unidentified.",
+    "effects": [
+      "Worn in the cloak slot.",
+      "Grants Stealth while worn.",
+      "Elven armor: can be safely enchanted up to +7 (vibrates warningly past +5).",
+      "Non-metallic (cloth): does not penalize spellcasting, but can burn or rot."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -3966,6 +4308,11 @@
   {
     "name": "orcish cloak",
     "description": "coarse mantelet",
+    "summary": "Rough, heavy cloth cloak favored by orcs, always appearing as a coarse mantelet when unidentified.",
+    "effects": [
+      "Worn in the cloak slot.",
+      "Non-metallic (cloth): does not penalize spellcasting, but can burn or rot."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -3994,6 +4341,12 @@
   {
     "name": "dwarvish cloak",
     "description": "hooded cloak",
+    "summary": "Thick, insulated cloak forged by dwarves, always appearing as a hooded cloak when unidentified.",
+    "effects": [
+      "Worn in the cloak slot.",
+      "Provides 90% protection against fire and cold damage to carried inventory items while worn.",
+      "Non-metallic (cloth): does not penalize spellcasting, but can burn or rot."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -4022,6 +4375,12 @@
   {
     "name": "oilskin cloak",
     "description": "slippery cloak",
+    "summary": "Water-repellent, slick cloak, always appearing as a slippery cloak when unidentified.",
+    "effects": [
+      "Worn in the cloak slot.",
+      "Causes grabbing and wrapping monsters to slip off instead of holding you (33% chance to fail if cursed).",
+      "Non-metallic (cloth): does not penalize spellcasting, but can burn or rot."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -4050,6 +4409,12 @@
   {
     "name": "robe",
     "description": null,
+    "summary": "Flowing caster's robe worn over armor.",
+    "effects": [
+      "Worn in the cloak slot.",
+      "Halves the spellcasting failure penalty from metallic body armor, or grants a spellcasting success bonus when not wearing metallic body armor.",
+      "Non-metallic (cloth): does not penalize spellcasting, but can burn or rot."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -4078,6 +4443,14 @@
   {
     "name": "alchemy smock",
     "description": "apron",
+    "summary": "Protective lab apron favored by alchemists, always appearing as an apron when unidentified.",
+    "effects": [
+      "Worn in the cloak slot.",
+      "Grants both Poison Resistance and Acid Resistance while worn.",
+      "Reduces the chance of non-acid, uncursed potion-mixing explosions from 1-in-10 to 1-in-30 while worn.",
+      "Can be read (unless blind) to view its message, which breaks illiterate conduct.",
+      "Non-metallic (cloth): does not penalize spellcasting, but can burn or rot."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -4106,6 +4479,11 @@
   {
     "name": "leather cloak",
     "description": null,
+    "summary": "Supple leather cloak offering basic protection.",
+    "effects": [
+      "Worn in the cloak slot.",
+      "Non-metallic (leather): does not penalize spellcasting, but can burn or rot."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -4134,6 +4512,12 @@
   {
     "name": "cloak of protection",
     "description": "tattered cape",
+    "summary": "Enchanted cloak that bolsters armor class and magic cancellation (randomized cloak appearance when unidentified).",
+    "effects": [
+      "Worn in the cloak slot.",
+      "Grants Protection (+3 AC, MC 3) while worn and auto-identifies when put on.",
+      "Non-metallic (cloth): does not penalize spellcasting, but can burn or rot."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -4162,6 +4546,12 @@
   {
     "name": "cloak of invisibility",
     "description": "opera cloak",
+    "summary": "Enchanted cloak that conceals the wearer from sight (randomized cloak appearance when unidentified).",
+    "effects": [
+      "Worn in the cloak slot.",
+      "Grants Invisibility while worn and auto-identifies when put on or removed (unless blind or already invisible).",
+      "Non-metallic (cloth): does not penalize spellcasting, but can burn or rot."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -4190,6 +4580,12 @@
   {
     "name": "cloak of magic resistance",
     "description": "ornamental cope",
+    "summary": "Enchanted cloak that shields the wearer from magical attacks (randomized cloak appearance when unidentified).",
+    "effects": [
+      "Worn in the cloak slot.",
+      "Grants Magic Resistance while worn.",
+      "Non-metallic (cloth): does not penalize spellcasting, but can burn or rot."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -4218,6 +4614,12 @@
   {
     "name": "cloak of displacement",
     "description": "piece of cloth",
+    "summary": "Enchanted cloak that projects an illusory offset image (randomized cloak appearance when unidentified).",
+    "effects": [
+      "Worn in the cloak slot.",
+      "Grants Displacement while worn, causing monsters to attack an adjacent square instead of your true position.",
+      "Non-metallic (cloth): does not penalize spellcasting, but can burn or rot."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -4246,6 +4648,12 @@
   {
     "name": "small shield",
     "description": "wooden shield",
+    "summary": "Light wooden shield, always appearing as a wooden shield when unidentified.",
+    "effects": [
+      "Worn in the shield slot (cannot be wielded with a two-handed weapon).",
+      "Light shield: avoids the heavy-shield 1/4 (or 1/2 for specialty spell) spellcasting success penalty.",
+      "Non-metallic (wood): cannot rust, but can burn."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -4274,6 +4682,13 @@
   {
     "name": "shield of drain resistance",
     "description": "wooden shield",
+    "summary": "Enchanted wooden shield that protects against life-draining attacks, always appearing as a wooden shield when unidentified.",
+    "effects": [
+      "Worn in the shield slot (cannot be wielded with a two-handed weapon).",
+      "Grants Drain Resistance while worn.",
+      "Light shield: avoids the heavy-shield 1/4 (or 1/2 for specialty spell) spellcasting success penalty.",
+      "Non-metallic (wood): cannot rust, but can burn."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -4302,6 +4717,13 @@
   {
     "name": "shield of shock resistance",
     "description": "wooden shield",
+    "summary": "Enchanted wooden shield that protects against electrical attacks, always appearing as a wooden shield when unidentified.",
+    "effects": [
+      "Worn in the shield slot (cannot be wielded with a two-handed weapon).",
+      "Grants Shock Resistance while worn.",
+      "Light shield: avoids the heavy-shield 1/4 (or 1/2 for specialty spell) spellcasting success penalty.",
+      "Non-metallic (wood): cannot rust, but can burn."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -4330,6 +4752,13 @@
   {
     "name": "elven shield",
     "description": "blue and green shield",
+    "summary": "Ornate wooden shield crafted by elves, always appearing as a blue and green shield when unidentified.",
+    "effects": [
+      "Worn in the shield slot (cannot be wielded with a two-handed weapon).",
+      "Elven armor: can be safely enchanted up to +7 (vibrates warningly past +5).",
+      "Heavy shield: cuts spellcasting success chance to 1/4 (1/2 for your role's specialty spell).",
+      "Non-metallic (wood): cannot rust, but can burn."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -4358,6 +4787,12 @@
   {
     "name": "Uruk-hai shield",
     "description": "white-handed shield",
+    "summary": "Iron shield bearing a white hand emblem, always appearing as a white-handed shield when unidentified.",
+    "effects": [
+      "Worn in the shield slot (cannot be wielded with a two-handed weapon).",
+      "Heavy shield: cuts spellcasting success chance to 1/4 (1/2 for your role's specialty spell).",
+      "Metallic (iron): can rust."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -4386,6 +4821,12 @@
   {
     "name": "orcish shield",
     "description": "red-eyed shield",
+    "summary": "Crude iron shield bearing a red eye emblem, always appearing as a red-eyed shield when unidentified.",
+    "effects": [
+      "Worn in the shield slot (cannot be wielded with a two-handed weapon).",
+      "Heavy shield: cuts spellcasting success chance to 1/4 (1/2 for your role's specialty spell).",
+      "Metallic (iron): can rust."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -4414,6 +4855,12 @@
   {
     "name": "large shield",
     "description": null,
+    "summary": "Heavy, full-sized iron shield.",
+    "effects": [
+      "Worn in the shield slot (cannot be wielded with a two-handed weapon).",
+      "Heavy shield: cuts spellcasting success chance to 1/4 (1/2 for your role's specialty spell).",
+      "Metallic (iron): can rust."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -4442,6 +4889,12 @@
   {
     "name": "dwarvish roundshield",
     "description": "large round shield",
+    "summary": "Heavy circular iron shield forged by dwarves, always appearing as a large round shield when unidentified.",
+    "effects": [
+      "Worn in the shield slot (cannot be wielded with a two-handed weapon).",
+      "Heavy shield: cuts spellcasting success chance to 1/4 (1/2 for your role's specialty spell).",
+      "Metallic (iron): can rust."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -4470,6 +4923,13 @@
   {
     "name": "shield of reflection",
     "description": "polished silver shield",
+    "summary": "Mirrored silver shield that bounces rays and gaze attacks back at their source, always appearing as a polished silver shield when unidentified.",
+    "effects": [
+      "Worn in the shield slot (cannot be wielded with a two-handed weapon).",
+      "Grants Reflection while worn.",
+      "Heavy shield: cuts spellcasting success chance to 1/4 (1/2 for your role's specialty spell).",
+      "Metallic (silver): cannot rust."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -4498,6 +4958,12 @@
   {
     "name": "leather gloves",
     "description": "old gloves",
+    "summary": "Supple pair of leather gloves (randomized glove appearance when unidentified).",
+    "effects": [
+      "Worn in the gloves slot.",
+      "Protects your hands when wielding or touching petrifying corpses (such as cockatrices).",
+      "Non-metallic (leather): does not penalize spellcasting or bow accuracy, but can burn or rot."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -4526,6 +4992,14 @@
   {
     "name": "gauntlets of fumbling",
     "description": "padded gloves",
+    "summary": "Cursed leather gloves that make the wearer clumsy (randomized glove appearance when unidentified).",
+    "effects": [
+      "Worn in the gloves slot.",
+      "Grants Fumbling while worn and inflicts 1d20 turns of temporary fumbling when put on.",
+      "Imposes a -3 to-hit penalty when firing bows.",
+      "Protects your hands when wielding or touching petrifying corpses (such as cockatrices).",
+      "Non-metallic (leather): does not penalize spellcasting, but can burn or rot."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -4554,6 +5028,14 @@
   {
     "name": "gauntlets of power",
     "description": "riding gloves",
+    "summary": "Heavy iron gauntlets that grant tremendous physical strength (randomized glove appearance when unidentified).",
+    "effects": [
+      "Worn in the gloves slot.",
+      "Sets Strength to 25 while worn and auto-identifies when put on.",
+      "Imposes a -2 to-hit penalty when firing bows.",
+      "Protects your hands when wielding or touching petrifying corpses (such as cockatrices).",
+      "Metallic (iron): increases spellcasting failure rate while worn and can rust."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -4582,6 +5064,13 @@
   {
     "name": "gauntlets of dexterity",
     "description": "fencing gloves",
+    "summary": "Enchanted leather gloves that enhance agility (randomized glove appearance when unidentified).",
+    "effects": [
+      "Worn in the gloves slot.",
+      "Modifies Dexterity by their enchantment.",
+      "Protects your hands when wielding or touching petrifying corpses (such as cockatrices).",
+      "Non-metallic (leather): does not penalize spellcasting or bow accuracy, but can burn or rot."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -4610,6 +5099,13 @@
   {
     "name": "low boots",
     "description": "walking shoes",
+    "summary": "Simple ankle-high leather shoes, always appearing as walking shoes when unidentified.",
+    "effects": [
+      "Worn in the boots slot.",
+      "Low-cut footwear: 50% chance for foot-prick attacks to hit an exposed area before boot armor is checked.",
+      "Created (+0, uncursed, erodeproof) when a crocodile corpse is polymorphed.",
+      "Non-metallic (leather): does not penalize spellcasting, but can burn or rot."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -4638,6 +5134,16 @@
   {
     "name": "iron shoes",
     "description": "hard shoes",
+    "summary": "Heavy iron-shod shoes, always appearing as hard shoes when unidentified.",
+    "effects": [
+      "Worn in the boots slot.",
+      "Low-cut footwear: 50% chance for foot-prick attacks to hit an exposed area before boot armor is checked.",
+      "Protects your legs from bear traps and from the spikes in spiked pits.",
+      "Reduces land mine explosion damage to roughly 1/4.",
+      "If positively enchanted (+1 or higher), absorbs anti-magic traps by losing 1 enchantment instead of draining you.",
+      "Stepping on a polymorph trap transforms iron shoes into kicking boots instead of polymorphing you.",
+      "Metallic (iron): increases spellcasting failure rate while worn and can rust."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -4666,6 +5172,12 @@
   {
     "name": "high boots",
     "description": "jackboots",
+    "summary": "Sturdy knee-high leather boots, always appearing as jackboots when unidentified.",
+    "effects": [
+      "Worn in the boots slot.",
+      "Tall boots: fully covers the lower leg (foot-prick attacks have only a 1-in-5 chance to penetrate).",
+      "Non-metallic (leather): does not penalize spellcasting, but can burn or rot."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -4694,6 +5206,13 @@
   {
     "name": "speed boots",
     "description": "combat boots",
+    "summary": "Enchanted leather boots that grant great speed (randomized boot appearance when unidentified).",
+    "effects": [
+      "Worn in the boots slot.",
+      "Grants Very Fast speed while worn and auto-identifies when put on (unless already temporarily Very ast).",
+      "Tall boots: fully covers the lower leg (foot-prick attacks have only a 1-in-5 chance to penetrate).",
+      "Non-metallic (leather): does not penalize spellcasting, but can burn or rot."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -4722,6 +5241,13 @@
   {
     "name": "water walking boots",
     "description": "jungle boots",
+    "summary": "Enchanted leather boots that allow walking on water (randomized boot appearance when unidentified).",
+    "effects": [
+      "Worn in the boots slot.",
+      "Grants Water Walking while worn, allowing safe travel over water and lifting you out if put on while submerged.",
+      "Tall boots: fully covers the lower leg (foot-prick attacks have only a 1-in-5 chance to penetrate).",
+      "Non-metallic (leather): does not penalize spellcasting, but can burn or rot."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -4750,6 +5276,13 @@
   {
     "name": "jumping boots",
     "description": "hiking boots",
+    "summary": "Enchanted leather boots that grant the ability to jump (randomized boot appearance when unidentified).",
+    "effects": [
+      "Worn in the boots slot.",
+      "Grants Jumping (#jump) while worn.",
+      "Tall boots: fully covers the lower leg (foot-prick attacks have only a 1-in-5 chance to penetrate).",
+      "Non-metallic (leather): does not penalize spellcasting, but can burn or rot."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -4778,6 +5311,14 @@
   {
     "name": "elven boots",
     "description": "mud boots",
+    "summary": "Quiet, supple boots crafted by elves (randomized boot appearance when unidentified).",
+    "effects": [
+      "Worn in the boots slot.",
+      "Grants Stealth while worn.",
+      "Elven armor: can be safely enchanted up to +7 (vibrates warningly past +5).",
+      "Tall boots: fully covers the lower leg (foot-prick attacks have only a 1-in-5 chance to penetrate).",
+      "Non-metallic (leather): does not penalize spellcasting, but can burn or rot."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -4806,6 +5347,17 @@
   {
     "name": "kicking boots",
     "description": "buckled boots",
+    "summary": "Heavy iron-reinforced boots built for powerful kicks (randomized boot appearance when unidentified).",
+    "effects": [
+      "Worn in the boots slot.",
+      "Kicking attacks deal +5 bonus damage and always succeed (guaranteed hit/kick check).",
+      "Protects your legs from bear traps and from the spikes in spiked pits.",
+      "Reduces land mine explosion damage to roughly 1/4.",
+      "If positively enchanted (+1 or higher), absorbs anti-magic traps by losing 1 enchantment instead of draining you.",
+      "Stepping on a polymorph trap transforms kicking boots into iron shoes instead of polymorphing you.",
+      "Tall boots: fully covers the lower leg (foot-prick attacks have only a 1-in-5 chance to penetrate).",
+      "Metallic (iron): increases spellcasting failure rate while worn and can rust."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -4834,6 +5386,13 @@
   {
     "name": "fumble boots",
     "description": "riding boots",
+    "summary": "Cursed leather boots that cause the wearer to trip and slip (randomized boot appearance when unidentified).",
+    "effects": [
+      "Worn in the boots slot.",
+      "Grants Fumbling while worn and inflicts 1d20 turns of temporary fumbling when put on.",
+      "Tall boots: fully covers the lower leg (foot-prick attacks have only a 1-in-5 chance to penetrate).",
+      "Non-metallic (leather): does not penalize spellcasting, but can burn or rot."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -4862,6 +5421,13 @@
   {
     "name": "levitation boots",
     "description": "snow boots",
+    "summary": "Enchanted leather boots that keep the wearer floating above the ground (randomized boot appearance when unidentified).",
+    "effects": [
+      "Worn in the boots slot.",
+      "Grants Levitation while worn and auto-identifies when put on (unless already levitating).",
+      "Tall boots: fully covers the lower leg (foot-prick attacks have only a 1-in-5 chance to penetrate).",
+      "Non-metallic (leather): does not penalize spellcasting, but can burn or rot."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
