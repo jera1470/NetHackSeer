@@ -403,8 +403,8 @@ class DetailViewModel(
     private fun mapToItemDetails(item: ItemEntity): ItemDetails {
         val acText = "${item.ac}"
 
-        val damageSmall = if (item.smallDamage > 0) "1d${item.smallDamage}" else null
-        val damageLarge = if (item.largeDamage > 0) "1d${item.largeDamage}" else null
+        val damageSmall = item.smallDamage.takeIf { it.isNotEmpty() && it != "0" }
+        val damageLarge = item.largeDamage.takeIf { it.isNotEmpty() && it != "0" }
 
         val categoryDisplayName = getSymbolDisplayName(item.symbol)
             .replaceFirstChar { if (it.isLowerCase()) it.titlecase() else it.toString() }
