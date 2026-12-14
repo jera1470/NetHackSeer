@@ -5456,6 +5456,15 @@
   {
     "name": "ring of adornment",
     "description": "wooden",
+    "summary": "Enchanted ring that modifies Charisma while worn (randomized ring appearance when unidentified).",
+    "effects": [
+      "Worn on a finger (ring slot; up to two rings at once).",
+      "Modifies Charisma by its enchantment while worn (auto-identifies if non-zero).",
+      "Incubi/succubi may ask to take it (female hero) or put it on your finger (male hero), auto-identifying it.",
+      "Sink test: \"The faucets flash brightly for a moment.\" (when blind: \"You hear the ring bouncing down the drainpipe.\"; ring is lost\u20145% back-up, 19% buried, 76% destroyed).",
+      "Eating while polymorphed: 1-in-3 chance to adjust Charisma by its enchantment (lost on revert).",
+      "Enchantable via scroll of charging: explodes with n/7 chance at enchantment n (0 < n < 7), or always at <= -5 or >= +7."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -5484,6 +5493,14 @@
   {
     "name": "ring of gain strength",
     "description": "granite",
+    "summary": "Enchanted ring that modifies Strength while worn (randomized ring appearance when unidentified).",
+    "effects": [
+      "Worn on a finger (ring slot; up to two rings at once).",
+      "Modifies Strength by its enchantment while worn (auto-identifies if non-zero).",
+      "Sink test: \"The water flow seems stronger now.\" (>= 0) or \"The water flow seems weaker now.\" (< 0) (ring is lost\u20145% back-up, 19% buried, 76% destroyed).",
+      "Eating while polymorphed: 1-in-3 chance to adjust Strength by its enchantment (lost on revert).",
+      "Enchantable via scroll of charging: explodes with n/7 chance at enchantment n (0 < n < 7), or always at <= -5 or >= +7."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -5512,6 +5529,14 @@
   {
     "name": "ring of gain constitution",
     "description": "opal",
+    "summary": "Enchanted ring that modifies Constitution while worn (randomized ring appearance when unidentified).",
+    "effects": [
+      "Worn on a finger (ring slot; up to two rings at once).",
+      "Modifies Constitution by its enchantment while worn (auto-identifies if non-zero).",
+      "Sink test: \"The water flow seems greater now.\" (>= 0) or \"The water flow seems lesser now.\" (< 0) (ring is lost\u20145% back-up, 19% buried, 76% destroyed).",
+      "Eating while polymorphed: 1-in-3 chance to adjust Constitution by its enchantment (lost on revert).",
+      "Enchantable via scroll of charging: explodes with n/7 chance at enchantment n (0 < n < 7), or always at <= -5 or >= +7."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -5540,6 +5565,14 @@
   {
     "name": "ring of increase accuracy",
     "description": "clay",
+    "summary": "Enchanted ring that modifies melee and ranged to-hit accuracy while worn (randomized ring appearance when unidentified).",
+    "effects": [
+      "Worn on a finger (ring slot; up to two rings at once).",
+      "Modifies to-hit bonus by its enchantment while worn.",
+      "Sink test: \"The water flow hits the drain.\" (>= 0) or \"The water flow misses the drain.\" (< 0) (ring is lost\u20145% back-up, 19% buried, 76% destroyed).",
+      "Eating while polymorphed: 1-in-3 chance to adjust to-hit bonus (full amount below 10, randomized 10-19, 0-1 at 20-39, capped at 40; kept on revert).",
+      "Enchantable via scroll of charging: explodes with n/7 chance at enchantment n (0 < n < 7), or always at <= -5 or >= +7."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -5568,6 +5601,14 @@
   {
     "name": "ring of increase damage",
     "description": "coral",
+    "summary": "Enchanted ring that modifies melee and ranged damage while worn (randomized ring appearance when unidentified).",
+    "effects": [
+      "Worn on a finger (ring slot; up to two rings at once).",
+      "Modifies weapon damage bonus by its enchantment while worn.",
+      "Sink test: \"The water's force seems greater now.\" (>= 0) or \"The water's force seems smaller now.\" (< 0) (ring is lost\u20145% back-up, 19% buried, 76% destroyed).",
+      "Eating while polymorphed: 1-in-3 chance to adjust damage bonus (full amount below 10, randomized 10-19, 0-1 at 20-39, capped at 40; kept on revert).",
+      "Enchantable via scroll of charging: explodes with n/7 chance at enchantment n (0 < n < 7), or always at <= -5 or >= +7."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -5596,6 +5637,14 @@
   {
     "name": "ring of protection",
     "description": "black onyx",
+    "summary": "Enchanted ring that improves Armor Class while worn (randomized ring appearance when unidentified).",
+    "effects": [
+      "Worn on a finger (ring slot; up to two rings at once).",
+      "Improves Armor Class (AC) by its enchantment while worn (auto-identifies if non-zero) and enhances Magic Cancellation of worn armor by +1 (not cumulative).",
+      "Sink test: \"The sink glows silver for a moment.\" (>= 0) or \"The sink glows black for a moment.\" (< 0) (when blind: \"You hear the ring bouncing down the drainpipe.\"; ring is lost\u20145% back-up, 19% buried, 76% destroyed).",
+      "Eating while polymorphed: 1-in-3 chance to grant Protection intrinsic and an AC bonus (full amount below 10, randomized 10-19, 0-1 at 20-39, capped at 40; kept on revert).",
+      "Enchantable via scroll of charging: explodes with n/7 chance at enchantment n (0 < n < 7), or always at <= -5 or >= +7."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -5624,6 +5673,14 @@
   {
     "name": "ring of regeneration",
     "description": "moonstone",
+    "summary": "Enchanted ring that greatly accelerates HP regeneration while worn (randomized ring appearance when unidentified).",
+    "effects": [
+      "Worn on a finger (ring slot; up to two rings at once).",
+      "Grants Regeneration while worn: restores 1 HP per turn (plus a (level + Con)% chance for +1 more), even while moving encumbered.",
+      "Rapidly increases hunger rate while worn (50% chance per turn to drain 1 extra nutrition).",
+      "Sink test: \"The sink looks as good as new.\" (when blind: \"You hear the ring bouncing down the drainpipe.\"; ring is lost\u20145% back-up, 19% buried, 76% destroyed).",
+      "Eating while polymorphed: 1-in-3 chance to grant permanent Regeneration (kept on revert)."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": false,
@@ -5652,6 +5709,13 @@
   {
     "name": "ring of searching",
     "description": "tiger eye",
+    "summary": "Enchanted ring that automatically searches adjacent squares each turn while worn (randomized ring appearance when unidentified).",
+    "effects": [
+      "Worn on a finger (ring slot; up to two rings at once).",
+      "Grants Searching while worn, automatically searching adjacent squares for traps, secret doors, and hidden monsters each turn (unless disabled on the level).",
+      "Sink test: \"You thought <ring> got lost in the sink, but there it is!\" (ring is always returned to the floor).",
+      "Eating while polymorphed: 1-in-3 chance to grant permanent Searching (kept on revert)."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": false,
@@ -5680,6 +5744,13 @@
   {
     "name": "ring of stealth",
     "description": "jade",
+    "summary": "Enchanted ring that prevents waking sleeping monsters while worn (randomized ring appearance when unidentified).",
+    "effects": [
+      "Worn on a finger (ring slot; up to two rings at once).",
+      "Grants Stealth while worn (auto-identifies if you have no other source of Stealth) and prevents you from leaving tracks.",
+      "Sink test: \"The sink seems to blend into the floor for a moment.\" (when blind: \"You hear the ring bouncing down the drainpipe.\"; ring is lost\u20145% back-up, 19% buried, 76% destroyed).",
+      "Eating while polymorphed: 1-in-3 chance to grant permanent Stealth (kept on revert)."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": false,
@@ -5708,6 +5779,13 @@
   {
     "name": "ring of sustain ability",
     "description": "bronze",
+    "summary": "Enchanted ring that prevents attribute loss while worn (randomized ring appearance when unidentified).",
+    "effects": [
+      "Worn on a finger (ring slot; up to two rings at once).",
+      "Grants Fixed Ability while worn, preventing attributes from being drained or reduced (temporary strength loss from starvation still applies).",
+      "Sink test: \"The water flow seems fixed.\" (ring is lost\u20145% back-up, 19% buried, 76% destroyed).",
+      "Eating while polymorphed: grants no intrinsic."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": false,
@@ -5736,6 +5814,14 @@
   {
     "name": "ring of levitation",
     "description": "agate",
+    "summary": "Enchanted ring that grants Levitation while worn (randomized ring appearance when unidentified).",
+    "effects": [
+      "Worn on a finger (ring slot; up to two rings at once).",
+      "Grants Levitation while worn (auto-identifies when put on or removed).",
+      "Prevents picking up items from the floor or descending stairs normally while levitating.",
+      "Sink test: \"The sink quivers upward for a moment.\" (ring is lost\u20145% back-up, 19% buried, 76% destroyed).",
+      "Eating while polymorphed: 1-in-3 chance to grant temporary Levitation for 10d20 turns."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": false,
@@ -5764,6 +5850,14 @@
   {
     "name": "ring of hunger",
     "description": "topaz",
+    "summary": "Detrimental ring that rapidly drains nutrition while worn (randomized ring appearance when unidentified).",
+    "effects": [
+      "Worn on a finger (ring slot; up to two rings at once).",
+      "Grants Hunger while worn, draining 1 extra nutrition whenever rn2(20) is even (50% chance per turn).",
+      "Generates cursed 90% of the time.",
+      "Sink test: Destroys non-resistant objects on the sink square, printing \"Suddenly, <item> vanish(es) from the sink!\" (when blind: destroys silently and prints \"You hear the ring bouncing down the drainpipe.\"; ring is lost\u20145% back-up, 19% buried, 76% destroyed).",
+      "Eating while polymorphed: 1-in-3 chance to grant permanent Hunger (kept on revert)."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": false,
@@ -5792,6 +5886,14 @@
   {
     "name": "ring of aggravate monster",
     "description": "sapphire",
+    "summary": "Detrimental ring that wakes and angers nearby monsters while worn (randomized ring appearance when unidentified).",
+    "effects": [
+      "Worn on a finger (ring slot; up to two rings at once).",
+      "Grants Aggravate Monster while worn, waking sleeping monsters, drawing nearby monsters toward you, and doubling tameness loss when abusing pets.",
+      "Generates cursed 90% of the time.",
+      "Sink test: \"Several flies buzz angrily around the sink.\" (random plural monsters when hallucinating; ring is lost\u20145% back-up, 19% buried, 76% destroyed).",
+      "Eating while polymorphed: 1-in-3 chance to grant permanent Aggravate Monster (kept on revert)."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": false,
@@ -5820,6 +5922,14 @@
   {
     "name": "ring of conflict",
     "description": "ruby",
+    "summary": "Enchanted ring that causes nearby monsters to attack each other while worn (randomized ring appearance when unidentified).",
+    "effects": [
+      "Worn on a finger (ring slot; up to two rings at once).",
+      "Grants Conflict while worn, causing non-resistant monsters (including pets, steeds, shopkeepers, and priests) to fight each other.",
+      "Rapidly increases hunger rate while worn (50% chance per turn, when rn2(20) is even, to drain 1 extra nutrition).",
+      "Sink test: \"You hear loud noises coming from the drain.\" (ring is lost\u20145% back-up, 19% buried, 76% destroyed).",
+      "Eating while polymorphed: 1-in-3 chance to grant permanent Conflict (kept on revert)."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": false,
@@ -5848,6 +5958,13 @@
   {
     "name": "ring of warning",
     "description": "diamond",
+    "summary": "Enchanted ring that reveals nearby hostile monsters while worn (randomized ring appearance when unidentified).",
+    "effects": [
+      "Worn on a finger (ring slot; up to two rings at once).",
+      "Grants Warning while worn, displaying unseen hostile monsters as warning symbols and alerting you to melting ice underfoot.",
+      "Sink test: \"The sink glows white for a moment.\" (when blind: \"You hear the ring bouncing down the drainpipe.\"; ring is lost\u20145% back-up, 19% buried, 76% destroyed).",
+      "Eating while polymorphed: 1-in-3 chance to grant permanent Warning (kept on revert)."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": false,
@@ -5876,6 +5993,13 @@
   {
     "name": "ring of poison resistance",
     "description": "pearl",
+    "summary": "Enchanted ring that grants Poison Resistance while worn (randomized ring appearance when unidentified).",
+    "effects": [
+      "Worn on a finger (ring slot; up to two rings at once).",
+      "Grants Poison Resistance while worn.",
+      "Sink test: \"You smell rotten <fruit>.\" (ring is lost\u20145% back-up, 19% buried, 76% destroyed).",
+      "Eating while polymorphed: 1-in-3 chance to grant permanent Poison Resistance (kept on revert)."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": false,
@@ -5904,6 +6028,13 @@
   {
     "name": "ring of fire resistance",
     "description": "iron",
+    "summary": "Enchanted ring that grants Fire Resistance while worn (randomized ring appearance when unidentified).",
+    "effects": [
+      "Worn on a finger (ring slot; up to two rings at once).",
+      "Grants Fire Resistance while worn.",
+      "Sink test: \"The hot water faucet flashes brightly for a moment.\" (when blind: \"You hear the ring bouncing down the drainpipe.\"; ring is lost\u20145% back-up, 19% buried, 76% destroyed).",
+      "Eating while polymorphed: 1-in-3 chance to grant permanent Fire Resistance (kept on revert)."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": false,
@@ -5932,6 +6063,13 @@
   {
     "name": "ring of cold resistance",
     "description": "brass",
+    "summary": "Enchanted ring that grants Cold Resistance while worn (randomized ring appearance when unidentified).",
+    "effects": [
+      "Worn on a finger (ring slot; up to two rings at once).",
+      "Grants Cold Resistance while worn.",
+      "Sink test: \"The cold water faucet flashes brightly for a moment.\" (when blind: \"You hear the ring bouncing down the drainpipe.\"; ring is lost\u20145% back-up, 19% buried, 76% destroyed).",
+      "Eating while polymorphed: 1-in-3 chance to grant permanent Cold Resistance (kept on revert)."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": false,
@@ -5960,6 +6098,14 @@
   {
     "name": "ring of shock resistance",
     "description": "copper",
+    "summary": "Enchanted ring that grants Shock Resistance while worn (randomized ring appearance when unidentified).",
+    "effects": [
+      "Worn on a finger (ring slot; up to two rings at once).",
+      "Grants Shock Resistance while worn.",
+      "The ring itself is immune to shock damage.",
+      "Sink test: \"Static electricity surrounds the sink.\" (ring is lost\u20145% back-up, 19% buried, 76% destroyed).",
+      "Eating while polymorphed: 1-in-3 chance to grant permanent Shock Resistance (kept on revert)."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": false,
@@ -5988,6 +6134,13 @@
   {
     "name": "ring of free action",
     "description": "twisted",
+    "summary": "Enchanted ring that prevents paralysis and sleep while worn (randomized ring appearance when unidentified).",
+    "effects": [
+      "Worn on a finger (ring slot; up to two rings at once).",
+      "Grants Free Action while worn, preventing paralysis, sleep effects, and passive paralyzing attacks.",
+      "Sink test: \"You see the ring slide right down the drain!\" (when blind: \"You hear the ring bouncing down the drainpipe.\"; ring is lost\u20145% back-up, 19% buried, 76% destroyed).",
+      "Eating while polymorphed: 1-in-3 chance to grant permanent Sleep Resistance instead of Free Action (kept on revert)."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": false,
@@ -6016,6 +6169,14 @@
   {
     "name": "ring of slow digestion",
     "description": "steel",
+    "summary": "Enchanted ring that eliminates normal per-turn nutrition loss while worn (randomized ring appearance when unidentified).",
+    "effects": [
+      "Worn on a finger (ring slot; up to two rings at once).",
+      "Grants Slow Digestion while worn, preventing the normal 1-nutrition-per-turn hunger drain and preventing further monster digestion attacks.",
+      "Does not cancel extra hunger drain from regeneration, conflict, encumbrance, or a ring of hunger.",
+      "Indigestible: cannot be eaten by you (even when polymorphed) or by monsters and pets.",
+      "Sink test: \"The ring is regurgitated!\" (ring is always returned to the floor)."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": false,
@@ -6044,6 +6205,16 @@
   {
     "name": "ring of teleportation",
     "description": "silver",
+    "summary": "Enchanted ring that causes random teleportation while worn (randomized ring appearance when unidentified).",
+    "effects": [
+      "Worn on a finger (ring slot; up to two rings at once).",
+      "Grants Teleportitis while worn: 1/85 chance per turn to randomly teleport across the level.",
+      "Allows intentional #teleport at XP level 12+ (8+ for Wizards) and emergency teleport attempts when drowning or buried.",
+      "With Teleport Control, lets you choose your destination on each trigger.",
+      "Generates cursed 90% of the time.",
+      "Sink test: \"The sink vanishes.\" or \"The sink momentarily vanishes.\" (if sink vanishes, ring is lost\u201420% buried, 80% destroyed; otherwise 5% back-up, 19% buried, 76% destroyed).",
+      "Eating while polymorphed: 1-in-3 chance to grant permanent Teleportitis (kept on revert)."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": false,
@@ -6072,6 +6243,14 @@
   {
     "name": "ring of teleport control",
     "description": "gold",
+    "summary": "Enchanted ring that lets you choose your destination when teleporting while worn (randomized ring appearance when unidentified).",
+    "effects": [
+      "Worn on a finger (ring slot; up to two rings at once).",
+      "Grants Teleport Control while worn, allowing targeted teleportation when not Stunned on levels that permit it.",
+      "Guarantees emergency teleport escapes when drowning or buried (with Teleportitis) and discourages monsters from zapping wands of teleportation at you.",
+      "Sink test: \"The sink looks like it is being beamed aboard somewhere.\" (when blind: \"You hear the ring bouncing down the drainpipe.\"; ring is lost\u20145% back-up, 19% buried, 76% destroyed).",
+      "Eating while polymorphed: 1-in-3 chance to grant permanent Teleport Control (kept on revert)."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": false,
@@ -6100,6 +6279,15 @@
   {
     "name": "ring of polymorph",
     "description": "ivory",
+    "summary": "Enchanted ring that causes random polymorphing while worn (randomized ring appearance when unidentified).",
+    "effects": [
+      "Worn on a finger (ring slot; up to two rings at once).",
+      "Grants Polymorphitis while worn: 1/100 chance per turn to transform into a random monster unless protected by Unchanging.",
+      "With Polymorph Control, lets you choose your new form on each trigger.",
+      "Generates cursed 90% of the time.",
+      "Sink test: Polymorphs the sink into another feature (or removes the ring, printing \"You hear the ring bouncing down the drainpipe.\"; ring is lost\u201420% buried, 80% destroyed).",
+      "Eating while polymorphed: 1-in-3 chance to grant permanent Polymorphitis (kept on revert)."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": false,
@@ -6128,6 +6316,14 @@
   {
     "name": "ring of polymorph control",
     "description": "emerald",
+    "summary": "Enchanted ring that lets you choose your form when polymorphed while worn (randomized ring appearance when unidentified).",
+    "effects": [
+      "Worn on a finger (ring slot; up to two rings at once).",
+      "Grants Polymorph Control while worn, allowing you to choose your monster form when polymorphed (unless Stunned or Unaware).",
+      "Prevents system shock when polymorphing and keeps you at 1 HP instead of dying if reverting would drop HP to 0 or below.",
+      "Sink test: \"The sink momentarily looks like a regularly erupting geyser.\" (when blind: \"You hear the ring bouncing down the drainpipe.\"; ring is lost\u20145% back-up, 19% buried, 76% destroyed).",
+      "Eating while polymorphed: 1-in-3 chance to grant permanent Polymorph Control (kept on revert)."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": false,
@@ -6156,6 +6352,14 @@
   {
     "name": "ring of invisibility",
     "description": "wire",
+    "summary": "Enchanted ring that makes you invisible while worn (randomized ring appearance when unidentified).",
+    "effects": [
+      "Worn on a finger (ring slot; up to two rings at once).",
+      "Grants Invisibility while worn (auto-identifies when put on unless already invisible, blocked, or blind).",
+      "Most monsters cannot see you; monsters with See Invisible still detect you, and shopkeepers block entry while invisible.",
+      "Sink test: \"You don't see anything happen to the sink.\" (when blind: \"You hear the ring bouncing down the drainpipe.\"; ring is lost\u20145% back-up, 19% buried, 76% destroyed).",
+      "Eating while polymorphed: 1-in-3 chance to grant permanent Invisibility (kept on revert)."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": false,
@@ -6184,6 +6388,13 @@
   {
     "name": "ring of see invisible",
     "description": "engagement",
+    "summary": "Enchanted ring that lets you see invisible monsters while worn (randomized ring appearance when unidentified).",
+    "effects": [
+      "Worn on a finger (ring slot; up to two rings at once).",
+      "Grants See Invisible while worn, revealing invisible monsters and your own invisible body (auto-identifies if already invisible and not blind).",
+      "Sink test: \"You see some air in the sink.\" (\"oxygen molecules\" when hallucinating; when blind: \"You hear the ring bouncing down the drainpipe.\"; ring is lost\u20145% back-up, 19% buried, 76% destroyed).",
+      "Eating while polymorphed: 1-in-3 chance to grant permanent See Invisible (kept on revert)."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": false,
@@ -6212,6 +6423,14 @@
   {
     "name": "ring of protection from shape changers",
     "description": "shiny",
+    "summary": "Enchanted ring that blocks monster shapeshifting while worn (randomized ring appearance when unidentified).",
+    "effects": [
+      "Worn on a finger (ring slot; up to two rings at once).",
+      "Grants Protection from Shape Changers while worn, forcing chameleons, mimics, and werecreatures back to their natural form.",
+      "Prevents monsters from shapeshifting while worn; shapeshifters resume changing when removed.",
+      "Sink test: \"The sink looks nothing like a fountain.\" (when blind: \"You hear the ring bouncing down the drainpipe.\"; ring is lost\u20145% back-up, 19% buried, 76% destroyed).",
+      "Eating while polymorphed: 1-in-3 chance to grant permanent Protection from Shape Changers (kept on revert)."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": false,
