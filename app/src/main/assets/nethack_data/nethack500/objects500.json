@@ -6459,6 +6459,13 @@
   {
     "name": "amulet of ESP",
     "description": "circular",
+    "summary": "Enchanted amulet that grants Telepathy while worn (randomized amulet appearance when unidentified).",
+    "effects": [
+      "Worn around the neck (amulet slot; one amulet at a time).",
+      "Grants Unblind Telepathy while worn: senses minded monsters within 8 tiles when sighted, or across the entire level when Blind.",
+      "Increases vulnerability to mind flayer psychic blasts (locks onto your telepathy).",
+      "Eating while polymorphed: 1-in-5 chance to grant permanent Telepathy (kept on revert)."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": false,
@@ -6487,6 +6494,13 @@
   {
     "name": "amulet of life saving",
     "description": "spherical",
+    "summary": "Enchanted amulet that saves you from fatal death once before crumbling to dust (randomized amulet appearance when unidentified).",
+    "effects": [
+      "Worn around the neck (amulet slot; one amulet at a time).",
+      "Grants Life Saving while worn: averts death (except genocide, quitting, or trickery), restores HP up to 50 + 5 * Con, resets low nutrition, cures fatal sickness, frees you from grabs/lava, reduces Constitution by 1, and crumbles to dust.",
+      "Also saves monsters wearing it when they would otherwise die.",
+      "Eating while polymorphed: grants no intrinsic."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": false,
@@ -6515,6 +6529,14 @@
   {
     "name": "amulet of strangulation",
     "description": "oval",
+    "summary": "Detrimental amulet that strangles you to death within 6 turns while worn (randomized amulet appearance when unidentified).",
+    "effects": [
+      "Worn around the neck (amulet slot; one amulet at a time).",
+      "Strangles you unless you are headless OR both mindless and Breathless (auto-identifies when put on), killing you after 6 turns unless removed, polymorphed into an immune form, or cured by prayer (which destroys the amulet).",
+      "Polymorphing between vulnerable forms resets the 6-turn countdown.",
+      "Generates cursed 90% of the time.",
+      "Monsters and pets will not eat it; eating while polymorphed has a 1-in-5 chance to make you choke (fatal unless Breathless, Hunger is active, or a 1-in-20 save succeeds)."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": false,
@@ -6543,6 +6565,14 @@
   {
     "name": "amulet of restful sleep",
     "description": "triangular",
+    "summary": "Enchanted amulet that periodically puts you to sleep while worn (randomized amulet appearance when unidentified).",
+    "effects": [
+      "Worn around the neck (amulet slot; one amulet at a time).",
+      "Grants Sleepy while worn, periodically putting you to sleep for 1d20 turns (unless already unconscious or Sleep Resistant).",
+      "While asleep from Sleepy (in normal form), regenerates 1-2 extra HP per turn.",
+      "Generates cursed 90% of the time.",
+      "Eating while polymorphed: 1-in-5 chance to grant permanent Sleepy (kept on revert)."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": false,
@@ -6571,6 +6601,12 @@
   {
     "name": "amulet versus poison",
     "description": "pyramidal",
+    "summary": "Enchanted amulet that grants Poison Resistance while worn (randomized amulet appearance when unidentified).",
+    "effects": [
+      "Worn around the neck (amulet slot; one amulet at a time).",
+      "Grants Poison Resistance while worn.",
+      "Eating while polymorphed: 1-in-5 chance to grant permanent Poison Resistance (kept on revert)."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": false,
@@ -6599,6 +6635,14 @@
   {
     "name": "amulet of change",
     "description": "square",
+    "summary": "Enchanted amulet that permanently changes your sex and disintegrates when worn (randomized amulet appearance when unidentified).",
+    "effects": [
+      "Worn around the neck (amulet slot; one amulet at a time).",
+      "Immediately changes your sex when put on (unless Unchanging) and disintegrates.",
+      "If polymorphed into a single-gender monster, changes only your base sex and does not auto-identify.",
+      "Generates cursed 90% of the time.",
+      "Eating while polymorphed: 1-in-5 chance to permanently change your sex and auto-identify."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": false,
@@ -6627,6 +6671,14 @@
   {
     "name": "amulet of unchanging",
     "description": "concave",
+    "summary": "Enchanted amulet that locks your current form and prevents polymorphing or sliming while worn (randomized amulet appearance when unidentified).",
+    "effects": [
+      "Worn around the neck (amulet slot; one amulet at a time).",
+      "Grants Unchanging while worn: prevents polymorphing, lycanthrope shifts, sex changes, and reverting to your normal form.",
+      "Prevents sliming and cures existing Slimed status when put on.",
+      "If your polymorphed HP reaches 0 or below while Unchanging, you die instead of reverting.",
+      "Eating while polymorphed: 1-in-5 chance to immediately revert to your normal form (unless already Unchanging)."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": false,
@@ -6655,6 +6707,13 @@
   {
     "name": "amulet of reflection",
     "description": "hexagonal",
+    "summary": "Enchanted amulet that reflects rays, breath weapons, and Medusa's gaze while worn (randomized amulet appearance when unidentified).",
+    "effects": [
+      "Worn around the neck (amulet slot; one amulet at a time).",
+      "Grants Reflection while worn, bouncing ray attacks (wands, breath weapons, divine lightning wrath, and Medusa's visible gaze) back at their source.",
+      "Does not reflect area explosions or physical missiles.",
+      "Eating while polymorphed: grants no intrinsic."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": false,
@@ -6683,6 +6742,14 @@
   {
     "name": "amulet of magical breathing",
     "description": "octagonal",
+    "summary": "Enchanted amulet that lets you breathe underwater and in poison gas while worn (randomized amulet appearance when unidentified).",
+    "effects": [
+      "Worn around the neck (amulet slot; one amulet at a time).",
+      "Grants Magical Breathing while worn, preventing drowning underwater and protecting against poison gas clouds.",
+      "Boosts energy (Pw) regeneration rate while worn.",
+      "Removing it while underwater or in poison gas immediately exposes you to drowning or gas.",
+      "Eating while polymorphed: 1-in-5 chance to grant permanent Magical Breathing (kept on revert)."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": false,
@@ -6711,6 +6778,12 @@
   {
     "name": "amulet of guarding",
     "description": "perforated",
+    "summary": "Enchanted amulet that improves Armor Class and Magic Cancellation while worn (randomized amulet appearance when unidentified).",
+    "effects": [
+      "Worn around the neck (amulet slot; one amulet at a time).",
+      "Grants Protection while worn (auto-identifies when put on), improving AC by 2 and increasing worn armor Magic Cancellation by +2 (capped at MC 3).",
+      "Eating while polymorphed: 1-in-5 chance to grant Protection intrinsic and a bounded +2 AC bonus (full below 10, randomized 10-19, 0-1 at 20-39, capped at 40; kept on revert)."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": false,
@@ -6739,6 +6812,13 @@
   {
     "name": "amulet of flying",
     "description": "cubical",
+    "summary": "Enchanted amulet that grants controlled flight while worn (randomized amulet appearance when unidentified).",
+    "effects": [
+      "Worn around the neck (amulet slot; one amulet at a time).",
+      "Grants Flying while worn (auto-identifies when put on or removed unless overridden by Levitation), letting you pass safely over pits, traps, water, and lava while still able to reach the floor.",
+      "Overridden by Levitation; removing it over water or lava drops you in.",
+      "Eating while polymorphed: grants no intrinsic."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": false,
@@ -6767,6 +6847,13 @@
   {
     "name": "cheap plastic imitation of the Amulet of Yendor",
     "description": "Amulet of Yendor",
+    "summary": "Non-magical decoy that looks identical to the Amulet of Yendor until identified.",
+    "effects": [
+      "Worn around the neck (amulet slot; one amulet at a time).",
+      "Has no magical effects when worn (and imposes no amulet hunger penalty).",
+      "Identified when closely inspected, tested, or offered on an altar.",
+      "Cannot be eaten (even when polymorphed)."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": false,
@@ -6795,6 +6882,14 @@
   {
     "name": "Amulet of Yendor",
     "description": "Amulet of Yendor",
+    "summary": "Unique quest artifact required to ascend on the Astral Plane.",
+    "effects": [
+      "Worn around the neck (amulet slot; one amulet at a time).",
+      "When worn or wielded, has a 1-in-15 chance per turn to sense nearby magic portals by warmth (\"warm\" within 12 tiles, \"very warm\" within 8, \"hot\" within 3).",
+      "Carrying it drains 1 extra nutrition whenever rn2(20) == 16 (5% chance per turn), separate from wearing an amulet.",
+      "Sacrificing it on your god's high altar on the Astral Plane wins the game.",
+      "Cannot be eaten (even when polymorphed)."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": false,
