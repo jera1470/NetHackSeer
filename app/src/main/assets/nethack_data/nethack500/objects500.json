@@ -6746,7 +6746,7 @@
     "effects": [
       "Worn around the neck (amulet slot; one amulet at a time).",
       "Grants Magical Breathing while worn, preventing drowning underwater and protecting against poison gas clouds.",
-      "Boosts energy (Pw) regeneration rate while worn.",
+      "Boosts energy (Pw) regeneration rate while worn by adding 2 (e.g. 1d3 -> 1d5).",
       "Removing it while underwater or in poison gas immediately exposes you to drowning or gas.",
       "Eating while polymorphed: 1-in-5 chance to grant permanent Magical Breathing (kept on revert)."
     ],
@@ -6882,12 +6882,11 @@
   {
     "name": "Amulet of Yendor",
     "description": "Amulet of Yendor",
-    "summary": "Unique quest artifact required to ascend on the Astral Plane.",
+    "summary": "THE unique Amulet of Yendor required to ascend on the Astral Plane and win!",
     "effects": [
       "Worn around the neck (amulet slot; one amulet at a time).",
       "When worn or wielded, has a 1-in-15 chance per turn to sense nearby magic portals by warmth (\"warm\" within 12 tiles, \"very warm\" within 8, \"hot\" within 3).",
-      "Carrying it drains 1 extra nutrition whenever rn2(20) == 16 (5% chance per turn), separate from wearing an amulet.",
-      "Sacrificing it on your god's high altar on the Astral Plane wins the game.",
+      "Every turn, 5% chance that carrying it drains 1 extra nutrition, separate from wearing an amulet.",
       "Cannot be eaten (even when polymorphed)."
     ],
     "merge": false,
