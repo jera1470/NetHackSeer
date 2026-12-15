@@ -6917,6 +6917,12 @@
   {
     "name": "large box",
     "description": null,
+    "summary": "Wooden lockable container that protects items from water unless cursed.",
+    "effects": [
+      "Container (apply or #loot to open; cannot be placed inside another container).",
+      "Generates locked 80% of the time and trapped 10% of the time (some special boxes contain Schrodinger's cat from quantum mechanics).",
+      "Waterproof unless cursed (1-in-3 chance water leaks in when cursed); can burn in fire, dumping its contents."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": false,
@@ -6945,6 +6951,12 @@
   {
     "name": "chest",
     "description": null,
+    "summary": "Heavy wooden lockable container that protects items from water unless cursed.",
+    "effects": [
+      "Container (apply or #loot to open; cannot be placed inside another container).",
+      "Generates locked 80% of the time and trapped 10% of the time.",
+      "Waterproof unless cursed (1-in-3 chance water leaks in when cursed); can burn in fire, dumping its contents."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": false,
@@ -6973,6 +6985,12 @@
   {
     "name": "ice box",
     "description": null,
+    "summary": "Heavy insulated container that preserves corpses and stops decay timers.",
+    "effects": [
+      "Container (apply or #loot to open; cannot be placed inside another container).",
+      "Stops corpse rot, monster revival, and glob-shrinking timers for items stored inside (and uncancels ice troll corpses).",
+      "Immune to fire; waterproof unless cursed (1-in-3 chance water leaks in when cursed)."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": false,
@@ -7001,6 +7019,11 @@
   {
     "name": "sack",
     "description": "bag",
+    "summary": "Lightweight cloth container for carrying items (appears as a bag until identified).",
+    "effects": [
+      "Container (apply or #loot to open; cannot hold boxes, chests, ice boxes, boulders, or large statues).",
+      "Not waterproof and can burn in fire."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": false,
@@ -7029,6 +7052,12 @@
   {
     "name": "oilskin sack",
     "description": "bag",
+    "summary": "Waterproof cloth container that keeps contents dry unless cursed (appears as a bag until identified).",
+    "effects": [
+      "Container (apply or #loot to open; cannot hold boxes, chests, ice boxes, boulders, or large statues).",
+      "Waterproof unless cursed (1-in-3 chance water leaks in when cursed); auto-identifies when it blocks water.",
+      "Can burn in fire."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": false,
@@ -7057,6 +7086,14 @@
   {
     "name": "bag of holding",
     "description": "bag",
+    "summary": "Magical container that reduces the weight of carried contents (appears as a bag until identified).",
+    "effects": [
+      "Container (apply or #loot to open; cannot hold boxes, chests, ice boxes, boulders, or large statues).",
+      "Modifies contents' weight: 1/4 when blessed (rounded up), 1/2 when uncursed (rounded up), or 2x when cursed.",
+      "When cursed, each item inside has a 1-in-13 chance to vanish whenever you loot or insert into it.",
+      "Explodes if a bag of holding, charged bag of tricks, or charged wand of cancellation is placed inside (even nested), destroying the bag and triggering item and scattering contents (1-in-13 lost per item).",
+      "Not waterproof and can burn in fire."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": false,
@@ -7085,6 +7122,13 @@
   {
     "name": "bag of tricks",
     "description": "bag",
+    "summary": "Magical bag that summons hostile monsters when applied or looted (appears as a bag until identified).",
+    "effects": [
+      "Generates with 3-20 charges.",
+      "Applying or looting it consumes 1 charge and summons a random monster (1-in-23 chance to summon 2-8 monsters); auto-identifies if a summoned monster is seen or sensed.",
+      "Recharging via scroll of charging: cursed empties charges; uncursed adds 2-6; blessed adds 6-15 (if <= 10 charges) or 6-10 (if > 10), capped at 50.",
+      "Causes a magical explosion if placed inside a bag of holding while it has charges."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -7113,6 +7157,11 @@
   {
     "name": "skeleton key",
     "description": "key",
+    "summary": "Iron key used to lock or unlock doors, boxes, and chests (appears as a key until identified).",
+    "effects": [
+      "Apply to lock or unlock adjacent doors and containers.",
+      "Success chance per turn: (70 + Dex)% on doors; (75 + Dex)% on boxes/chests (halved if the container is cursed)."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": false,
@@ -7141,6 +7190,11 @@
   {
     "name": "lock pick",
     "description": null,
+    "summary": "Thieving tool used to pick locks on doors, boxes, and chests.",
+    "effects": [
+      "Apply to lock or unlock adjacent doors and containers.",
+      "Success chance per turn: (3 * Dex)% on doors (+30% for Rogues); (4 * Dex)% on boxes/chests (+25% for Rogues, halved if the container is cursed)."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": false,
@@ -7169,6 +7223,11 @@
   {
     "name": "credit card",
     "description": null,
+    "summary": "Plastic card that can slip open simple locks on doors, boxes, and chests.",
+    "effects": [
+      "Apply to unlock (cannot lock) adjacent doors and containers; can also be read for bank flavor text.",
+      "Success chance per turn: (2 * Dex)% on doors (+20% for Rogues); (Dex)% on boxes/chests (+20% for Rogues, halved if the container is cursed)."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": false,
@@ -7197,6 +7256,12 @@
   {
     "name": "tallow candle",
     "description": "candle",
+    "summary": "Short-burning candle that provides light and can fuel the Candelabrum of Invocation (appears as a candle until identified).",
+    "effects": [
+      "Apply to light or extinguish; burns for 200 turns (warns at 75 turns remaining).",
+      "Light radius scales with stack size: 1-3 candles = radius 2, 4-8 = radius 3, 9-15 = radius 4.",
+      "Can be attached to a Candelabrum of Invocation (7 candles required for the Invocation)."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": false,
@@ -7225,6 +7290,12 @@
   {
     "name": "wax candle",
     "description": "candle",
+    "summary": "Long-burning candle that provides light and can fuel the Candelabrum of Invocation (appears as a candle until identified).",
+    "effects": [
+      "Apply to light or extinguish; burns for 400 turns (warns at 75 turns remaining).",
+      "Light radius scales with stack size: 1-3 candles = radius 2, 4-8 = radius 3, 9-15 = radius 4.",
+      "Can be attached to a Candelabrum of Invocation (7 candles required for the Invocation)."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": false,
@@ -7253,6 +7324,12 @@
   {
     "name": "brass lantern",
     "description": null,
+    "summary": "Electric light source that illuminates a 3-tile radius without needing oil.",
+    "effects": [
+      "Apply to switch on/off; generates with 1000-1499 turns of power (radius 3; warns at 150, 100, 50, and 25 turns).",
+      "Cannot be refilled with a potion of oil or used underwater; if cursed, has a 1-in-2 chance to fail to light.",
+      "Recharging via scroll of charging: cursed turns off and empties power; uncursed adds 750 turns (max 1500); blessed sets to 1500."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": false,
@@ -7281,6 +7358,13 @@
   {
     "name": "oil lamp",
     "description": "lamp",
+    "summary": "Refillable light source that illuminates a 3-tile radius (appears as a lamp until identified).",
+    "effects": [
+      "Apply to light/extinguish; generates with 1000-1499 turns of oil (radius 3; warns at 150, 100, 50, and 25 turns).",
+      "Can be refilled with a potion of oil; cannot be used underwater.",
+      "If cursed, has a 1-in-2 chance to fail to light (1-in-3 of those spills oil, making hands/gloves slippery for 2d10 turns).",
+      "Recharging via scroll of charging: cursed turns off and empties oil; uncursed adds 750 turns (max 1500); blessed sets to 1500."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": false,
@@ -7309,6 +7393,13 @@
   {
     "name": "magic lamp",
     "description": "lamp",
+    "summary": "Infinite-burning lamp containing a djinni that may grant a wish when rubbed (appears as a lamp until identified).",
+    "effects": [
+      "Apply to light/extinguish; burns forever (radius 3) without consuming fuel (unless wished-for/empty with 0 charges).",
+      "Rubbing (#rub) has a 1-in-3 chance per turn (if charged) to release the djinni and convert the lamp into an oil lamp (otherwise 1-in-3 puff of smoke, 1-in-3 nothing).",
+      "Djinni outcome by BUC — Blessed: 80% wish, 5% tame, 5% peaceful, 5% vanishes, 5% hostile; Uncursed: 20% each; Cursed: 5% each except 80% hostile.",
+      "If cursed, has a 1-in-2 chance to fail to light (1-in-3 of those spills oil for 2d10 turns of slippery hands/gloves)."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": false,
@@ -7337,6 +7428,13 @@
   {
     "name": "expensive camera",
     "description": null,
+    "summary": "Rechargeable camera that fires a blinding flash at monsters.",
+    "effects": [
+      "Generates with 30-99 charges; cannot be used underwater.",
+      "Apply in a direction to fire a blinding flash (aiming at yourself or firing while cursed with 1-in-2 odds flashes you instead).",
+      "Recharging via scroll of charging: cursed empties charges; uncursed adds 10-20 (min 50); blessed adds 15-30 (min 50/75), capped at 127.",
+      "Fragile: can break if thrown or kicked."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -7365,6 +7463,12 @@
   {
     "name": "mirror",
     "description": "looking glass",
+    "summary": "Fragile glass mirror that frightens animals and reflects gaze attacks back at monsters (appears as a looking glass until identified).",
+    "effects": [
+      "Apply at a monster: petrifies Medusa, paralyzes floating eyes, confuses umber hulks, is stolen by nymphs/incubi/succubi, and frightens non-humanoid animals (80% chance).",
+      "Apply at yourself: paralyzes you if polymorphed into a floating eye (unless Free Action) or confuses you as an umber hulk.",
+      "If cursed, has a 1-in-2 chance to fog up and fail; fragile (can break when thrown, kicked, or used in melee)."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": false,
@@ -7393,6 +7497,16 @@
   {
     "name": "crystal ball",
     "description": "glass orb",
+    "summary": "Magical scrying orb that locates objects, monsters, or dungeon features by symbol (appears as a glass orb until identified).",
+    "effects": [
+      "Generates with 3-7 charges; cannot be used while Blind.",
+      "Backfire check when charged: if cursed or rnd(oops) > Int (oops = 16 blessed, 20 uncursed, 8 quest artifact), consumes 1 charge and triggers a random mishap (1-in-4 if blessed/artifact, 1-in-5 otherwise): comprehension failure, confusion, blindness (unless blind-resistant), hallucination (each for rnd(100 - 3 * Int) turns), or explosion (unblessed non-artifacts only: destroys ball for 1d30 physical damage).",
+      "Scrying: consumes 1 charge, immobilizes you for 1d10 turns, and prompts for a symbol to detect matching dungeon furniture, object class (or boulders), monster class (including mimics), or traps (^).",
+      "If no matching targets exist, prints \"The vision is unclear.\" (1-in-100 chance to see the Wizard of Yendor gazing back); unrecognized symbols show a random level rumor.",
+      "When hallucinating: consumes 1 charge and immobilizes you for 1d4 turns with psychedelic visions without scrying.",
+      "When empty (0 charges): immobilizes you for 1d2 turns with an unclear vision; if cancelled (< 0 charges), implodes harmlessly and is destroyed.",
+      "Recharging via scroll of charging: cursed zeroes charges and curses; uncursed adds 1-2 charges (max 7) and uncurses; blessed sets to 7 and blesses."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -7421,6 +7535,13 @@
   {
     "name": "lenses",
     "description": null,
+    "summary": "Protective eyewear that speeds up spellbook reading and improves searching without blinding you.",
+    "effects": [
+      "Worn in the eyewear/blindfold slot (Put on with P or Apply).",
+      "Speeds up spellbook reading by 50% (1-in-2 chance per turn to skip delay) and grants +2 to spellbook comprehension.",
+      "Grants +2 to searching bonus when not Blind.",
+      "Protects your eyes from thrown cream pies and raven blinding attacks; fragile glass (can break if thrown)."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": false,
@@ -7449,6 +7570,12 @@
   {
     "name": "blindfold",
     "description": null,
+    "summary": "Cloth eyewear that induces voluntary blindness while worn.",
+    "effects": [
+      "Worn in the eyewear/blindfold slot (Put on with P or Apply).",
+      "Grants voluntary Blindness while worn, enabling level-wide Telepathy and protecting against Medusa's petrifying gaze and floating eye paralysis.",
+      "Protects your eyes from thrown cream pies and raven blinding attacks."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": false,
@@ -7477,6 +7604,12 @@
   {
     "name": "towel",
     "description": null,
+    "summary": "Versatile cloth for wiping off grease or pie, or wearing as a blindfold (blocks potion vapors when wet).",
+    "effects": [
+      "Apply (when unworn) to wipe slippery oil/grease off hands/gloves or cream pie gunk off your face, or to erase engravings.",
+      "If cursed when applied: 1-in-3 chance to make hands slimy (3-12 turns), 1-in-3 to put gunk on your face (3-12 turns) or knock off eyewear, 1-in-3 works normally.",
+      "Put on (P) to wear as a blindfold (voluntary Blindness; protects eyes from cream pies/ravens); if wet, blocks harmful potion vapors."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": false,
@@ -7505,6 +7638,11 @@
   {
     "name": "saddle",
     "description": null,
+    "summary": "Leather riding saddle used to mount and ride tame steeds.",
+    "effects": [
+      "Apply to an adjacent tame steed-capable monster to saddle it, allowing you to #ride it.",
+      "A cursed saddle cannot be removed from a steed until uncursed."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": false,
@@ -7533,6 +7671,12 @@
   {
     "name": "leash",
     "description": null,
+    "summary": "Leather leash for keeping up to two tame pets tethered close to you.",
+    "effects": [
+      "Apply to, attach to, or detach from an adjacent tame monster (maximum 2 leashed pets at once).",
+      "Keeps the leashed pet close by, pulls it along through stairs and teleports, and cannot be dropped or bagged while attached.",
+      "Snaps free automatically if the pet dies, becomes untame, or too far away."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": false,
@@ -7561,6 +7705,12 @@
   {
     "name": "stethoscope",
     "description": null,
+    "summary": "Medical instrument for checking monster HP, AC, and hidden creatures without spending a turn.",
+    "effects": [
+      "Apply in a direction to inspect a monster's HP, max HP, AC, and status (revealing hidden or mimicking monsters), or at yourself/steed/corpses.",
+      "First use each turn is a free action (0 turns); repeated use on the same turn costs 1 turn.",
+      "Requires hands, a free hand, and hearing (cannot use if Deaf); if cursed, 1-in-2 chance to only hear your own heartbeat."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": false,
@@ -7589,6 +7739,13 @@
   {
     "name": "tinning kit",
     "description": null,
+    "summary": "Portable canning kit that preserves fresh monster corpses into tins.",
+    "effects": [
+      "Generates with 30-99 charges; takes 1 turn to apply.",
+      "Apply to convert an uneaten, non-Rider corpse (with nutrition > 0) into a homemade tin inheriting the kit's BUC status (unpaid shop corpses are billed).",
+      "Tinning a petrifying corpse (e.g. cockatrice) without gloves or Stone Resistance causes instant petrification; tinning a Rider corpse revives it.",
+      "Recharging via scroll of charging: cursed zeroes charges; uncursed adds 10-20 (min 50); blessed adds 15-30 (min 50/75), capped at 127."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -7617,6 +7774,12 @@
   {
     "name": "tin opener",
     "description": null,
+    "summary": "Handy opener that dramatically speeds up opening tins.",
+    "effects": [
+      "Apply (or wield while eating a tin) to open tins faster: 0 turns when blessed, 0-1 turns when uncursed, 0-2 turns when cursed.",
+      "A blessed tin opener always opens blessed tins in 0 turns.",
+      "A cursed tin opener welds to your hand if wielded."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": false,
@@ -7645,6 +7808,13 @@
   {
     "name": "can of grease",
     "description": null,
+    "summary": "Container of grease used to waterproof items and help slip free from grabs.",
+    "effects": [
+      "Generates with 5-25 charges.",
+      "Apply to grease an item (except coins) or coat your hands/gloves (5-15 turns of slippery fingers); greased items resist water/rust and aid escaping grabs when applied to specific armor.",
+      "If already slippery, or 1-in-2 when cursed/Fumbling, applying drops the can; cursing an item application also coats hands/gloves for 10-15 turns.",
+      "Recharging via scroll of charging: cursed zeroes charges; uncursed adds 2-6; blessed adds 6-15 (<= 10) or 6-10 (> 10), capped at 50."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -7673,6 +7843,12 @@
   {
     "name": "figurine",
     "description": null,
+    "summary": "Magical mineral figurine that transforms into a living monster when applied.",
+    "effects": [
+      "Apply in an adjacent direction (cannot use while swallowed) to summon that monster (shatters if genocided or spot is occupied).",
+      "Disposition by BUC — Blessed: 80% tame, 10% peaceful, 10% hostile; Uncursed: 10% tame, 80% peaceful, 10% hostile; Cursed: 10% tame, 10% peaceful, 80% hostile.",
+      "A cursed figurine can spontaneously transform while carried (uncurse/bless to stop the timer)."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": false,
@@ -7701,6 +7877,14 @@
   {
     "name": "magic marker",
     "description": null,
+    "summary": "Magical pen that writes known scrolls and spellbooks onto blank paper and makes permanent floor engravings.",
+    "effects": [
+      "Generates with 30-99 charges; requires hands (drops if hands/gloves are slippery).",
+      "Apply to write a scroll or spellbook onto blank paper (costs 50%-100% of base ink cost; cannot write spellbooks while Blind).",
+      "Requires knowing the scroll's name/label or spellbook's name/fresh memory (otherwise fails unless a Luck check succeeds, destroying scrolls or fading spellbooks).",
+      "Can also engrave permanent messages on the floor.",
+      "Can only be recharged ONCE via scroll of charging (cursed zeroes charges; uncursed adds 10-20 min 50; blessed adds 15-30 min 50/75, max 127); further attempts dry it out permanently."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -7729,6 +7913,12 @@
   {
     "name": "land mine",
     "description": null,
+    "summary": "Explosive iron mine that can be armed as a trap to blast targets and create a pit.",
+    "effects": [
+      "Apply on a clear floor square to arm it (2-5 turns based on Dex, doubled if Blind; unskilled riders risk setting it off immediately).",
+      "When triggered: deals 1d16 physical damage (quartered to (dmg + 3)/4 if wearing iron shoes), wounds both legs for 41-75 turns, and blasts open a pit.",
+      "Levitating or Flying creatures can still accidentally trigger it via air currents (1-in-3 if unseen, 1-in-3 if seen)."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": false,
@@ -7757,6 +7947,13 @@
   {
     "name": "beartrap",
     "description": null,
+    "summary": "Heavy iron jaw trap that damages, wounds, and immobilizes creatures that step onto it.",
+    "effects": [
+      "Apply on a clear floor square to arm it (2-5 turns by Dex, +0-4 turns if Str < 18, doubled if Blind; unskilled riders risk dropping it unarmed: 40%+ if cursed/Fumbling, 20%+ otherwise).",
+      "When triggered by you: deals 2d4 physical damage, wounds a random leg for 10-19 turns, and holds you in place for 4-7 turns (iron shoes block the damage and leg wound; small, amorphous, whirly, or unsolid forms escape harmlessly).",
+      "When triggered by a steed: hits the steed for 2d4 damage and holds you unless the steed dies; monsters larger than small (not amorphous/whirly/unsolid/airborne) are trapped and take 2d4 damage unless wearing iron shoes.",
+      "Levitating or Flying creatures pass safely over it."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": false,
@@ -7785,6 +7982,13 @@
   {
     "name": "tin whistle",
     "description": "whistle",
+    "summary": "Mundane whistle that wakes nearby monsters and calls tame pets toward you (appears as a whistle until identified).",
+    "effects": [
+      "Requires ability to blow (blocked if Strangled, Breathless, or headless); underwater it only blows bubbles.",
+      "Apply to wake sleeping/meditating monsters (without angering them; leaves frozen/paralyzed monsters asleep) within squared distance < XP level * 20.",
+      "Also calls tame pets within squared distance < XP level * 20 toward you and clears their fleeing state.",
+      "If cursed, immediately summons the Vault Guard if you are inside a vault with no active guard."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": false,
@@ -7813,6 +8017,12 @@
   {
     "name": "magic whistle",
     "description": "whistle",
+    "summary": "Magical whistle that teleports all your tame pets on the level to you (appears as a whistle until identified).",
+    "effects": [
+      "Requires ability to blow (works underwater at a higher pitch; blocked by level stasis).",
+      "Apply to teleport all tame pets on the level (except your steed) to adjacent squares, freeing them from pits, webs, and bear traps and revealing hidden/mimicking pets (auto-identifies).",
+      "If cursed, 1-in-2 chance to fail and instead emit a hum that wakes nearby monsters/calls pets within squared distance < XP level * 20, with a 1-in-2 chance of teleporting you to a random pet (if teleport is allowed)."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": false,
@@ -7841,6 +8051,12 @@
   {
     "name": "wooden flute",
     "description": "flute",
+    "summary": "Wooden wind instrument that can pacify nearby snakes and play tunes (appears as a flute until identified).",
+    "effects": [
+      "Requires ability to blow; cannot be played underwater.",
+      "Apply to improvise (2 turns): if not Stunned or Confused and rn2(Dex) + XP level > 25, trills and pacifies snakes within squared distance < XP level * 3.",
+      "Can play a 5-note tune (A-G) to open the Castle drawbridge."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": false,
@@ -7869,6 +8085,14 @@
   {
     "name": "magic flute",
     "description": "flute",
+    "summary": "Magical flute that puts nearby monsters to sleep when improvised (appears as a flute until identified).",
+    "effects": [
+      "Generates with 4-8 charges; requires ability to blow and cannot be played underwater.",
+      "Apply to improvise (2 turns): if charged and not Stunned/Confused, consumes 1 charge and puts monsters within squared distance < XP level * 5 to sleep for 10d10 turns (subject to sleep resistance).",
+      "When empty (0 charges) or while Stunned/Confused, plays as a mundane wooden flute instead.",
+      "Can play a 5-note tune (A-G) to open the Castle drawbridge.",
+      "Recharging via scroll of charging: cursed zeroes charges; uncursed adds 1d4; blessed adds 2d4, capped at 20."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -7897,6 +8121,12 @@
   {
     "name": "tooled horn",
     "description": "horn",
+    "summary": "Loud bone horn that wakes and frightens nearby monsters (appears as a horn until identified).",
+    "effects": [
+      "Requires ability to blow; cannot be played underwater.",
+      "Apply to improvise (2 turns): if not Stunned or Confused, wakes monsters within squared distance < XP level * 30 and frightens those within < XP level * 10.",
+      "Can play a 5-note tune (A-G) to open the Castle drawbridge."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": false,
@@ -7925,6 +8155,14 @@
   {
     "name": "frost horn",
     "description": "horn",
+    "summary": "Magical horn that blasts a ray of cold when improvised (appears as a horn until identified).",
+    "effects": [
+      "Generates with 4-8 charges; requires ability to blow and cannot be played underwater.",
+      "Apply to improvise (2 turns): if charged and not Stunned/Confused, consumes 1 charge, fires a cold ray (6d6 base, range 6-11) in the chosen direction, and auto-identifies (aiming at yourself deals 12d6 cold damage unless Cold Resistant).",
+      "When empty (0 charges) or Stunned/Confused, acts as a mundane tooled horn.",
+      "Can play a 5-note tune (A-G) to open the Castle drawbridge.",
+      "Recharging via scroll of charging: cursed zeroes charges; uncursed adds 1d4; blessed adds 2d4, capped at 20."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -7953,6 +8191,14 @@
   {
     "name": "fire horn",
     "description": "horn",
+    "summary": "Magical horn that blasts a ray of fire when improvised (appears as a horn until identified).",
+    "effects": [
+      "Generates with 4-8 charges; requires ability to blow and cannot be played underwater.",
+      "Apply to improvise (2 turns): if charged and not Stunned/Confused, consumes 1 charge, fires a fire ray (6d6 base, range 6-11) in the chosen direction, and auto-identifies (aiming at yourself deals 12d6 fire damage unless Fire Resistant and can burn items).",
+      "When empty (0 charges) or Stunned/Confused, acts as a mundane tooled horn.",
+      "Can play a 5-note tune (A-G) to open the Castle drawbridge.",
+      "Recharging via scroll of charging: cursed zeroes charges; uncursed adds 1d4; blessed adds 2d4, capped at 20."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -7981,6 +8227,13 @@
   {
     "name": "horn of plenty",
     "description": "horn",
+    "summary": "Magical cornucopia that produces food or non-magical potions when applied (appears as a horn until identified).",
+    "effects": [
+      "Generates with 3-20 charges; not a musical instrument (cannot play tunes).",
+      "Apply (or #tip into a container) to consume 1 charge and produce food (12-in-13 chance; food rations have a 1-in-7 chance to become royal jelly) or a non-magical potion (1-in-13 chance, never sickness).",
+      "Created items inherit the horn's BUC status and auto-identify the horn (unpaid shop horns bill you for generated items).",
+      "Recharging via scroll of charging: cursed zeroes charges; uncursed adds 2-6; blessed adds 6-15 (<= 10) or 6-10 (> 10), capped at 50."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -8009,6 +8262,12 @@
   {
     "name": "wooden harp",
     "description": "harp",
+    "summary": "Wooden stringed instrument that can pacify nearby nymphs (appears as a harp until identified).",
+    "effects": [
+      "Cannot be played underwater.",
+      "Apply to improvise (2 turns): if not Stunned/Confused and rn2(Dex) + XP level > 25, plays a lilting melody that pacifies nymphs within squared distance < XP level * 3.",
+      "Can play a 5-note tune (A-G) to open the Castle drawbridge."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": false,
@@ -8037,6 +8296,14 @@
   {
     "name": "magic harp",
     "description": "harp",
+    "summary": "Magical stringed instrument that charms nearby monsters into tame pets (appears as a harp until identified).",
+    "effects": [
+      "Generates with 4-8 charges; cannot be played underwater.",
+      "Apply to improvise (2 turns): if charged and not Stunned/Confused, consumes 1 charge and charms monsters within squared distance <= (XP level - 1)/3 + 1 (subject to magic resistance; pacifies angry shopkeepers; affects only your engulfer if swallowed).",
+      "When empty (0 charges) or Stunned/Confused, plays as a mundane wooden harp instead.",
+      "Can play a 5-note tune (A-G) to open the Castle drawbridge.",
+      "Recharging via scroll of charging: cursed zeroes charges; uncursed adds 1d4; blessed adds 2d4, capped at 20."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -8065,6 +8332,11 @@
   {
     "name": "bell",
     "description": null,
+    "summary": "Copper handbell that wakes nearby monsters (and can summon a nymph if cursed).",
+    "effects": [
+      "Apply to ring and wake nearby sleeping monsters (muffled underwater or when swallowed).",
+      "If cursed: 1-in-4 chance to summon a nymph (unless all nymph types are genocided), which then usually shatters the bell (93% unless resists), speeds the nymph up, or stuns/pauses you for 1-2 turns."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": false,
@@ -8093,6 +8365,13 @@
   {
     "name": "bugle",
     "description": null,
+    "summary": "Brass military horn that wakes all soldiers on the level and wakes or scares nearby monsters.",
+    "effects": [
+      "Requires ability to blow; cannot be played underwater.",
+      "Apply to improvise (2 turns): if not Stunned or Confused, wakes all mercenaries/soldiers on the level (except town guards; non-tame mercs turn hostile and ready for battle).",
+      "Wakes other monsters within squared distance < XP level * 30 (freeing frozen/paralyzed ones and rousing non-unique waiting monsters) and scares non-mindless, non-resistant monsters within < XP level * 10 (making them flee).",
+      "When Stunned or Confused, fails to trigger the military/waking effect; can play a 5-note tune (A-G) to open the Castle drawbridge."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": false,
@@ -8121,6 +8400,13 @@
   {
     "name": "leather drum",
     "description": "drum",
+    "summary": "Loud percussion instrument that wakes and scares nearby monsters and deafens you (appears as a drum until identified).",
+    "effects": [
+      "Cannot be played underwater.",
+      "Apply to beat (2 turns, no tune prompt): wakes monsters within squared distance < XP level * 40 (freeing frozen/paralyzed ones and rousing non-unique waiting monsters) and scares non-mindless, non-resistant monsters within < (XP level * 40) / 3.",
+      "If Stunned or Confused, range shrinks to < XP level * 5 (scares within < (XP level * 5) / 3).",
+      "Deafens you for 30-49 turns unless already Deaf, Stunned, or Confused."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": false,
@@ -8149,6 +8435,14 @@
   {
     "name": "drum of earthquake",
     "description": "drum",
+    "summary": "Magical drum that triggers an earthquake, opens pits, wakes unique waiting monsters, and scares monsters (appears as a drum until identified).",
+    "effects": [
+      "Generates with 4-8 charges; cannot be played underwater.",
+      "Apply to beat (2 turns): if charged and not Stunned/Confused, consumes 1 charge, triggers an earthquake in radius 2 * ((XP level - 1)/3 + 1), wakes all monsters on the level (scaring non-mindless, non-resistant ones within < (rows * cols) / 3), and auto-identifies without deafening you.",
+      "Earthquake effects: wakes and angers monsters in the quake zone (including unique monsters waiting for you), shakes loose ceiling/hidden monsters, reveals mimics and secret corridors, and can collapse fountains, sinks, graves, thrones, and non-high altars into pits.",
+      "When empty (0 charges) or Stunned/Confused, acts like a leather drum without causing deafness.",
+      "Recharging via scroll of charging: cursed zeroes charges; uncursed adds 1d4; blessed adds 2d4, capped at 20."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -8177,6 +8471,13 @@
   {
     "name": "pick-axe",
     "description": null,
+    "summary": "Heavy iron digging tool and one-handed weapon for tunneling through walls, rocks, and floors.",
+    "effects": [
+      "Apply (auto-wields) to dig walls, boulders, statues, pits, or downward through floors (Dwarves dig at 2x speed; cannot dig underwater or while entangled in a web; applying at yourself hits you for 1d2 + dmg bonus + enchantment).",
+      "Can also pry open tins in 6 turns.",
+      "Shopkeepers warn or bar entry if you carry a pick-axe into a shop.",
+      "Counts as a weapon-tool, using the Pickaxe skill."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -8207,6 +8508,13 @@
   {
     "name": "grappling hook",
     "description": null,
+    "summary": "Iron flail weapon that can snag distant items, strike or pull monsters, and yank you toward solid ground.",
+    "effects": [
+      "Apply (must be wielded; cannot use while swallowed) to cast at a visible tile within squared distance <= 4 (<= 5 at Skilled, <= 8 at Expert).",
+      "Can snag objects, strike monsters (or pull in very small ones, 1-in-4), or yank you 1 tile toward solid ground (scuffing floor engravings at your feet).",
+      "At < Skilled skill, targets randomly and has a 1-in-5 chance to hook yourself for 10-19 physical damage; Skilled+ lets you choose target (50% accurate at Skilled, 95% at Expert+).",
+      "Counts as a weapon tool, using the Flail skill."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -8237,6 +8545,13 @@
   {
     "name": "unicorn horn",
     "description": null,
+    "summary": "Magical horn that cures status afflictions when applied, purifies potions, and serves as a strong piercing weapon.",
+    "effects": [
+      "Apply (unblessed/blessed) to cure timed afflictions (Sickness, Blindness except cream/engulfed, Hallucination, Vomiting, Confusion, Stun, Deafness): Blessed attempts rn2(2d4) cures (0-7; 22.7% chance of 0); Uncursed attempts rn2(2d2) cures (0-3; 35.4% chance of 0).",
+      "Apply (cursed): inflicts a random affliction (Sickness, Blindness, Confusion, Stun, Vomiting, Hallucination, or Deafness) for 10-99 turns.",
+      "Dip into potions (1 at a time): turns sickness into fruit juice (inheriting horn's cursedness), and hallucination, blindness, or confusion into uncursed, undiluted water.",
+      "Counts as a weapon-tool, using the Unicorn Horn skill."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -8267,6 +8582,13 @@
   {
     "name": "Candelabrum of Invocation",
     "description": "candelabrum",
+    "summary": "Unique gold candelabrum required for the Invocation ritual on the vibrating square (appears as a candelabrum until identified).",
+    "effects": [
+      "Unique invocation relic (cannot be wished for); holds up to 7 tallow or wax candles (apply candles to attach them).",
+      "Apply to light or extinguish (cannot be used underwater; if cursed, fails to light); burn time equals the shortest-burning attached candle.",
+      "Light radius scales with attached candles: 1-3 = radius 2, 4-6 = radius 3, 7 = radius 4.",
+      "Invocation ritual: must be uncursed or blessed, hold 7 attached candles, and be lit when reading the Book of the Dead on the vibrating square."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": false,
@@ -8295,6 +8617,14 @@
   {
     "name": "Bell of Opening",
     "description": "silver bell",
+    "summary": "Unique silver bell required for the Invocation ritual that also opens locks, reveals traps, or summons undead (appears as a silver bell until identified).",
+    "effects": [
+      "Unique invocation relic (cannot be wished for); generates with 3 charges.",
+      "Invocation ritual: must be uncursed or blessed and rung (consuming 1 charge) on the vibrating square within 5 turns before reading the Book of the Dead.",
+      "Apply elsewhere (charged) — Blessed: unpunishes you (removes iron ball/chain) and unlocks/opens adjacent doors, containers, and drawbridges; Uncursed: reveals nearby secret doors and traps; Cursed: summons undead around you (all wake nearby monsters).",
+      "If swallowed: uncursed/blessed opens your engulfer; if empty (0 charges): acts as a mundane bell and cannot perform the Invocation.",
+      "Recharging via scroll of charging: cursed zeroes charges; uncursed adds 1; blessed adds 1d3, capped at 5."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
