@@ -10672,6 +10672,14 @@
   {
     "name": "scroll of enchant armor",
     "description": "ZELGO MER",
+    "summary": "A magical scroll that enchants worn armor or hardens dragon scales into dragon scale mail (randomized scroll label when unidentified).",
+    "effects": [
+      "Reading enchants a random piece of worn armor (more effective on uncursed, blessed, elven, a cornuthaum, and nonmagical armor, and blesses it if blessed or uncurses it if uncursed). If read on dragon scales (non-cursed), it hardens them into dragon scale mail (and adds +1 and blesses them if blessed).",
+      "Safe up to +3 (+5 for elven armor or a cornuthaum); enchanting above that limit risks evaporating the armor. Cursed scrolls disenchant and curse the armor instead (and risk evaporating below -3 or -5).",
+      "Reading while not wearing armor makes your skin glow or feel warm without identifying the scroll, exercising Strength and Constitution (abusing them if cursed).",
+      "Reading while confused makes a random piece of worn armor erodeproof and fully repairs any existing erosion if uncursed or blessed, or strips erodeproofing if cursed.",
+      "Writing with a magic marker has a base ink cost of 16 (consumes 8 to 15 charges)."
+    ],
     "merge": true,
     "magicItem": true,
     "charge": false,
@@ -10700,6 +10708,14 @@
   {
     "name": "scroll of destroy armor",
     "description": "JUYED AWK YACC",
+    "summary": "A destructive scroll that erodes or disintegrates worn armor, or erodeproofs armor when cursed and confused (randomized scroll label when unidentified).",
+    "effects": [
+      "Reading an uncursed scroll erodes 1 to 4 random pieces of worn armor (destroying a piece if already at maximum erosion); if no armor is affected, your skin itches without identifying the scroll and Strength and Constitution are abused.",
+      "Reading a blessed scroll lets you choose a piece of worn armor to disintegrate if wearing more than one (otherwise disintegrates a random cursed piece, or falls back to eroding armor).",
+      "Reading a cursed scroll disintegrates a piece of worn armor (prioritizing outer layers first); if the randomly selected armor is also cursed, it instead lowers its enchantment by 1 (down to -6) and stuns you for 10 to 19 turns.",
+      "Reading while confused strips erodeproofing from a random piece of worn armor if uncursed or blessed, or makes it erodeproof (without repairing existing damage) IF cursed; if wearing no armor, your bones itch and Strength and Constitution are abused.",
+      "Writing with a magic marker has a base ink cost of 10 (consumes 5 to 9 charges)."
+    ],
     "merge": true,
     "magicItem": true,
     "charge": false,
@@ -10728,6 +10744,13 @@
   {
     "name": "scroll of confuse monster",
     "description": "NR 9",
+    "summary": "A magical scroll that charges your bare hands to confuse monsters on melee hit (randomized scroll label when unidentified).",
+    "effects": [
+      "Reading an uncursed or blessed scroll in human form makes your hands glow red and grants 4 to 5 charges (5 to 12 if blessed, or +1 if you already have 40 or more) that confuse non-confused monsters on your next bare-handed melee hits, resisted by monster MR.",
+      "Reading a cursed scroll, or reading while polymorphed into a non-human form, confuses you for 1d100 turns instead.",
+      "Reading while confused (and human) cures your confusion if the scroll is blessed, or confuses you for 1d100 more turns if uncursed or cursed.",
+      "Writing with a magic marker has a base ink cost of 12 (consumes 6 to 11 charges)."
+    ],
     "merge": true,
     "magicItem": true,
     "charge": false,
@@ -10756,6 +10779,13 @@
   {
     "name": "scroll of scare monster",
     "description": "XIXAXA XOXAXA XUXAXA",
+    "summary": "A protective scroll that wards a floor tile against monsters or makes visible monsters flee when read (randomized scroll label when unidentified).",
+    "effects": [
+      "Reading an uncursed or blessed scroll makes all visible monsters flee unless they resist; reading while cursed or confused wakes, unfreezes, and stops fleeing for all visible monsters instead.",
+      "Dropping it on the floor prevents most monsters from stepping or teleporting onto its square (even in Gehennom and the Endgame), except humans, unique monsters, shopkeepers in their own shop, priests in their own temple, and (for teleporting) angels and Riders. Gelatinous cubes will not eat or engulf it.",
+      "Picking it back up unblesses a blessed scroll, marks an uncursed scroll as used on the first pickup, and turns it to dust if cursed or picked up a second time.",
+      "Writing with a magic marker has a base ink cost of 20 (consumes 10 to 19 charges)."
+    ],
     "merge": true,
     "magicItem": true,
     "charge": false,
@@ -10784,6 +10814,13 @@
   {
     "name": "scroll of remove curse",
     "description": "PRATYAVAYAH",
+    "summary": "A restorative scroll that lifts curses from your gear and frees you from punishment (randomized scroll label when unidentified).",
+    "effects": [
+      "Reading an uncursed scroll uncurses all worn or wielded items (including an offhand weapon in two-weapon mode, quivered ammo/sling gems, an active leash, your steed's saddle if ridden on, and any loadstone in inventory); reading a blessed scroll uncurses every item in your entire inventory.",
+      "Reading when not confused also frees you from a punishment iron ball and chain or a buried ball trap (even if cursed). A cursed scroll otherwise disintegrates without affecting items.",
+      "Reading an uncursed or blessed scroll while confused randomly blesses or curses uncursed items in the same scope and clears your knowledge of their beatitude, without unpunishing you.",
+      "Writing with a magic marker has a base ink cost of 16 (consumes 8 to 15 charges)."
+    ],
     "merge": true,
     "magicItem": true,
     "charge": false,
@@ -10812,6 +10849,14 @@
   {
     "name": "scroll of enchant weapon",
     "description": "DAIYEN FOOELS",
+    "summary": "A magical scroll that enchants your wielded weapon or turns worm teeth into a crysknife (randomized scroll label when unidentified).",
+    "effects": [
+      "Reading an uncursed scroll enchants your primary wielded weapon by +1 and uncurses it; a blessed scroll enchants by +1 to +(3 - enchantment/3) (1-in-enchantment chance for +1 at +9 or higher) and uncurses it. A cursed scroll disenchants by -1 (blocked on named artifacts).",
+      "Safe up to +5 (or -5 when cursed); enchanting above +5 or disenchanting below -5 has a 2-in-3 chance to evaporate the entire wielded stack.",
+      "Non-cursed reading fuses wielded worm teeth into a crysknife (cursed turns a crysknife back into a worm tooth); wielding a cursed non-weapon that welds (like a tin opener) uncurses it instead.",
+      "Reading while confused with an erodeable weapon makes it erodeproof and repairs all erosion if uncursed or blessed, or strips erodeproofing if cursed.",
+      "Writing with a magic marker has a base ink cost of 16 (consumes 8 to 15 charges)."
+    ],
     "merge": true,
     "magicItem": true,
     "charge": false,
@@ -10840,6 +10885,13 @@
   {
     "name": "scroll of create monster",
     "description": "LEP GEX VEN ZEA",
+    "summary": "A summoning scroll that spawns one or more monsters nearby (randomized scroll label when unidentified).",
+    "effects": [
+      "Reading a blessed scroll summons 1 random monster nearby; an uncursed scroll summons 1 monster (with a 1-in-73 chance to summon 2 to 5 instead); a cursed scroll summons 13 monsters (with a 1-in-73 chance for 14 to 17).",
+      "Reading while confused summons acid blobs instead of random monsters (in the same counts).",
+      "Monsters may read it defensively to summon monsters around themselves.",
+      "Writing with a magic marker has a base ink cost of 10 (consumes 5 to 9 charges)."
+    ],
     "merge": true,
     "magicItem": true,
     "charge": false,
@@ -10868,6 +10920,13 @@
   {
     "name": "scroll of taming",
     "description": "PRIRUTSENIE",
+    "summary": "A charming scroll that tames adjacent monsters or pacifies shopkeepers (randomized scroll label when unidentified).",
+    "effects": [
+      "Reading an uncursed or blessed scroll attempts to tame all monsters in a 3x3 area around you (or the monster engulfing you) unless they resist or are untamable; shopkeepers are pacified even if they resist. Blessed scrolls also raise low tameness on already-tame pets by 2 or 3 (up to 10).",
+      "Reading a cursed scroll angers all monsters in range instead.",
+      "Reading while confused expands the radius from 1 square (3x3) to 5 squares (11x11) around you (unless swallowed).",
+      "Writing with a magic marker has a base ink cost of 20 (consumes 10 to 19 charges)."
+    ],
     "merge": true,
     "magicItem": true,
     "charge": false,
@@ -10896,6 +10955,14 @@
   {
     "name": "scroll of genocide",
     "description": "ELBIB YLOH",
+    "summary": "A powerful scroll that permanently erases a monster species or class from the dungeon (randomized scroll label when unidentified).",
+    "effects": [
+      "Reading an uncursed scroll lets you permanently genocide one monster species (or choose \"none\" to preserve genocideless conduct); genociding your own role, race, or Unchanging form is fatal (delayed until reverting if polymorphed).",
+      "Reading a blessed scroll lets you genocide an entire monster class by symbol or class name (or choose \"none\").",
+      "Reading a cursed scroll instead summons 4 to 6 of the chosen monster around you (or a random monster if you enter \"none\" or fail to choose).",
+      "Reading while confused still does class genocide if blessed, but targets your own base species if uncursed (fatal) or cursed (summons 4 to 6 of your base species).",
+      "Writing with a magic marker has a base ink cost of 30 (consumes 15 to 29 charges)."
+    ],
     "merge": true,
     "magicItem": true,
     "charge": false,
@@ -10924,6 +10991,14 @@
   {
     "name": "scroll of light",
     "description": "VERR YED HORRE",
+    "summary": "An illuminating scroll that lights or darkens your surroundings and harms gremlins (randomized scroll label when unidentified).",
+    "effects": [
+      "Reading an uncursed scroll permanently lights tiles within radius 5 (or the entire room on the Rogue level) and damages nearby gremlins (and you for 1d5 damage if polymorphed into a gremlin).",
+      "Reading a blessed scroll lights a wider radius of 9, damages gremlins, and may bless lit artifact light sources in your inventory (Sunsword or gold dragon scales/mail).",
+      "Reading a cursed scroll darkens tiles within radius 5, snuffs out ordinary lit light sources in your inventory, and may curse lit artifact light sources.",
+      "Reading while confused surrounds you with 3 to 4 tame, cancelled yellow lights (5 to 6 if blessed), or 3 to 4 tame, cancelled black lights if cursed, which will not explode.",
+      "Writing with a magic marker has a base ink cost of 8 (consumes 4 to 7 charges)."
+    ],
     "merge": true,
     "magicItem": true,
     "charge": false,
@@ -10952,6 +11027,14 @@
   {
     "name": "scroll of teleportation",
     "description": "VENZAR BORGAVVE",
+    "summary": "A translocation scroll that teleports you across the current level or between dungeon levels (randomized scroll label when unidentified).",
+    "effects": [
+      "Reading an uncursed scroll teleports you (and your steed if ridden) to a random spot on the current level, or lets you choose your destination if you have Teleport Control and aren't Stunned (blocked on no-teleport levels).",
+      "Reading a blessed scroll grants controlled teleportation on the current level even without Teleport Control (unless Stunned).",
+      "Reading a cursed scroll, or reading while confused, triggers level teleportation to another dungeon level instead.",
+      "Sighted monsters may read it defensively to teleport away (or level-teleport if cursed, except guards, priests, and shopkeepers in their own shops).",
+      "Writing with a magic marker has a base ink cost of 20 (consumes 10 to 19 charges)."
+    ],
     "merge": true,
     "magicItem": true,
     "charge": false,
@@ -10980,6 +11063,13 @@
   {
     "name": "scroll of gold detection",
     "description": "THARR",
+    "summary": "A divination scroll that locates gold on the level, or reveals traps when confused or cursed (randomized scroll label when unidentified).",
+    "effects": [
+      "Reading an uncursed scroll reveals all gold coins on the level (on the floor, in containers, and carried by monsters, including gold golems); a blessed scroll also reveals all gold-material objects.",
+      "Reading while confused detects all floor traps (including magic portals), trapped containers (floor, buried, and carried), and trapped doors on the level.",
+      "Reading a cursed scroll (confused or not) also detects traps instead of gold, but displays them disguised as gold pieces.",
+      "Writing with a magic marker has a base ink cost of 8 (consumes 4 to 7 charges)."
+    ],
     "merge": true,
     "magicItem": true,
     "charge": false,
@@ -11008,6 +11098,13 @@
   {
     "name": "scroll of food detection",
     "description": "YUM YUM",
+    "summary": "A divination scroll that locates all food on the level, or potions when confused or cursed (randomized scroll label when unidentified).",
+    "effects": [
+      "Reading an uncursed scroll reveals all food items on the level (on the floor, in containers, and carried by monsters); if none exist, your nose twitches without identifying the scroll.",
+      "Reading a blessed scroll also grants a one-time food edibility sense (making your nose tingle) that warns you before eating rotten, tainted, or dangerous food.",
+      "Reading a cursed scroll, or reading while confused, detects potions on the level instead of food.",
+      "Writing with a magic marker has a base ink cost of 8 (consumes 4 to 7 charges)."
+    ],
     "merge": true,
     "magicItem": true,
     "charge": false,
@@ -11036,6 +11133,14 @@
   {
     "name": "scroll of identify",
     "description": "KERNOD WEL",
+    "summary": "An essential scroll that reveals the true type, beatitude, and charges of items in your inventory (randomized scroll label when unidentified).",
+    "effects": [
+      "Reading an uncursed scroll identifies 1 item of your choice (4-in-5 chance), or 2, 3, 4 items or your entire inventory (1-in-20 chance each).",
+      "Reading a blessed scroll has a 1-in-5 chance to identify your entire inventory, and otherwise identifies 1 to 4 items (at least 2 if it rolls 1 and your Luck is positive).",
+      "Reading a cursed scroll only identifies the scroll itself if you haven't discovered it yet; once discovered, a cursed scroll identifies 1 item.",
+      "Reading while confused only identifies the scroll itself without identifying any other items.",
+      "Writing with a magic marker has a base ink cost of 14 (consumes 7 to 13 charges)."
+    ],
     "merge": true,
     "magicItem": true,
     "charge": false,
@@ -11064,6 +11169,14 @@
   {
     "name": "scroll of magic mapping",
     "description": "ELAM EBOW",
+    "summary": "A cartographic scroll that reveals the layout of the current dungeon level (randomized scroll label when unidentified).",
+    "effects": [
+      "Reading an uncursed scroll reveals the terrain and rooms of the entire current level (including secret passages, but not secret doors).",
+      "Reading a blessed scroll also converts every secret door on the level into a normal door before mapping.",
+      "Reading a cursed scroll, or reading while confused, produces a garbled and inaccurate map instead (though a blessed scroll still reveals secret doors).",
+      "On non-mappable levels, reading fails and confuses you for 1d30 turns.",
+      "Writing with a magic marker has a base ink cost of 8 (consumes 4 to 7 charges)."
+    ],
     "merge": true,
     "magicItem": true,
     "charge": false,
@@ -11092,6 +11205,13 @@
   {
     "name": "scroll of amnesia",
     "description": "DUAM XNAHT",
+    "summary": "A detrimental scroll that wipes learned spells and drains weapon skills (randomized scroll label when unidentified).",
+    "effects": [
+      "Reading an uncursed or cursed scroll makes you forget all learned spells, drains 1d5 weapon skill points/slots, forgets having seen monsters on the level (except your steed or engulfer), clears felt ball-and-chain status, and abuses Wisdom.",
+      "Reading a blessed scroll spares your learned spells and only drains 1d3 weapon skill points/slots (still forgetting monsters, felt ball-and-chain, and abusing Wisdom).",
+      "Reading while confused behaves identically to normal reading (based on beatitude).",
+      "Writing with a magic marker has a base ink cost of 8 (consumes 4 to 7 charges)."
+    ],
     "merge": true,
     "magicItem": true,
     "charge": false,
@@ -11120,6 +11240,14 @@
   {
     "name": "scroll of fire",
     "description": "ANDOVA BEGARIN",
+    "summary": "An explosive scroll that unleashes a fiery blast, or burns away green slime (randomized scroll label when unidentified).",
+    "effects": [
+      "Reading an uncursed or cursed scroll creates a 3x3 fiery explosion centered on you for 3 to 4 fire damage (1 to 3 if cursed) and burns away any green slime covering you.",
+      "Reading a blessed scroll lets you aim the 3x3 explosion at a visible tile within range (or centers on you if out of range) for 15 to 25 fire damage.",
+      "Reading while confused only burns your hands for 1 HP damage (or nothing if fire resistant or underwater).",
+      "Monsters turning into green slime may read it to burn away the slime.",
+      "Writing with a magic marker has a base ink cost of 8 (consumes 4 to 7 charges)."
+    ],
     "merge": true,
     "magicItem": true,
     "charge": false,
@@ -11148,6 +11276,14 @@
   {
     "name": "scroll of earth",
     "description": "KIRJE",
+    "summary": "A summoning scroll that drops boulders from the ceiling onto surrounding tiles (randomized scroll label when unidentified).",
+    "effects": [
+      "Reading an uncursed scroll drops boulders onto the 8 surrounding open tiles and onto your own square (does nothing on the Rogue level or Endgame levels other than the Plane of Earth); incurs Sokoban Luck penalties if read in Sokoban.",
+      "Reading a blessed scroll drops boulders onto the 8 surrounding open tiles without dropping one on you; reading a cursed scroll drops a boulder only on your square.",
+      "Reading while confused drops rocks instead of boulders.",
+      "Adjacent sighted monsters may read it offensively to drop boulders on you.",
+      "Writing with a magic marker has a base ink cost of 8 (consumes 4 to 7 charges)."
+    ],
     "merge": true,
     "magicItem": true,
     "charge": false,
@@ -11176,6 +11312,12 @@
   {
     "name": "scroll of punishment",
     "description": "VE FORBRYDERNE",
+    "summary": "A punitive scroll that chains a heavy iron ball to your leg (randomized scroll label when unidentified).",
+    "effects": [
+      "Reading an uncursed or cursed scroll attaches a heavy iron ball and chain to you (if your form is amorphous, whirly, or unsolid, it drops to the floor instead). If you are already punished, it increases the iron ball's weight by 160 (320 if cursed).",
+      "Reading a blessed scroll, or reading while confused, only makes you feel guilty without punishing you.",
+      "Writing with a magic marker has a base ink cost of 10 (consumes 5 to 9 charges)."
+    ],
     "merge": true,
     "magicItem": true,
     "charge": false,
@@ -11204,6 +11346,14 @@
   {
     "name": "scroll of charging",
     "description": "HACKEM MUCHE",
+    "summary": "A valuable scroll that recharges wands, rings, and chargeable tools, or restores spellcasting energy when confused (randomized scroll label when unidentified).",
+    "effects": [
+      "Reading an uncursed or blessed scroll recharges a chosen wand, chargeable ring, chargeable tool, oil lamp, or brass lantern; blessed grants higher/maximum charges, while selecting a non-chargeable item wastes the scroll.",
+      "A wand of wishing can only be recharged once (a 2nd attempt always explodes it), while other wands have an escalating explosion risk ((recharges^3)/343, reaching 100% on the 8th recharge); a magic marker can only be recharged once (further attempts fail); chargeable rings explode for 1d(3*|enchantment|) damage if enchantment is <= -5 or > 0d7; the Bell of Opening caps at 5 charges; and crystal balls cap at 7 charges (and are blessed/uncursed/cursed to match the scroll).",
+      "Reading a cursed scroll drains the chosen item's charges to 0 (extinguishing lit oil lamps/lanterns, cursing crystal balls, and still incrementing a wand's recharge count/explosion risk; cursed rings drop by 1d2).",
+      "Reading while confused restores your spellcasting energy (Pw) to maximum - or raises max energy by 4d4 (6d4 if blessed) if already at or near max - while a cursed scroll drains your current energy to 0.",
+      "Writing with a magic marker has a base ink cost of 16 (consumes 8 to 15 charges)."
+    ],
     "merge": true,
     "magicItem": true,
     "charge": false,
@@ -11232,6 +11382,12 @@
   {
     "name": "scroll of stinking cloud",
     "description": "VELOX NEB",
+    "summary": "An offensive scroll that creates a lingering cloud of toxic gas at a chosen location (randomized scroll label when unidentified).",
+    "effects": [
+      "Reading prompts for a visible, accessible tile within range and creates a lingering poison-gas cloud there: 25 tiles dealing 12 damage per turn if blessed, 15 tiles dealing 8 damage if uncursed, or 5 tiles dealing 4 damage if cursed (wasted with a whiff of rotten eggs if aimed out of range or into solid rock).",
+      "Reading while confused behaves identically to normal reading (based on beatitude).",
+      "Writing with a magic marker has a base ink cost of 20 (consumes 10 to 19 charges)."
+    ],
     "merge": true,
     "magicItem": true,
     "charge": false,
@@ -11260,6 +11416,13 @@
   {
     "name": "scroll of mail",
     "description": "stamped",
+    "summary": "A non-magical, waterproof scroll delivered by a mail daemon.",
+    "effects": [
+      "Always appears as a stamped scroll (never randomized) and is delivered by a mail daemon when external mail arrives.",
+      "Reading displays external mail (prompting before breaking illiterate conduct), or prints junk mail / Eye of Larn flavor if from bones/wishing, or \"Postage Due\" / \"Return to Sender\" if written with a magic marker; confusion does not alter reading.",
+      "Immune to water damage (never blanks into blank paper). Eating it while polymorphed gives 0 nutrition.",
+      "Writing with a magic marker has a base ink cost of 2 (consumes 1 charge)."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": false,
@@ -11288,6 +11451,13 @@
   {
     "name": "scroll of blank paper",
     "description": "unlabeled",
+    "summary": "A non-magical, unlabeled sheet of blank parchment used to write new scrolls with a magic marker.",
+    "effects": [
+      "Always appears as an unlabeled scroll (never randomized) and cannot be written with a magic marker.",
+      "Reading identifies it as blank without consuming the scroll and without breaking illiterate conduct.",
+      "Can be written on with a magic marker to create any other scroll (at that scroll's ink cost).",
+      "Also produced when other scrolls (except mail) are blanked by water or cancellation."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": false,
