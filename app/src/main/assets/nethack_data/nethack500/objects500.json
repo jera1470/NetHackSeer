@@ -12973,6 +12973,13 @@
   {
     "name": "wand of light",
     "description": "glass",
+    "summary": "A non-directional wand that illuminates your surroundings when zapped (randomized wand appearance when unidentified).",
+    "effects": [
+      "Starts with 11 to 15 charges and has a recharge limit of 15; monsters will not use this wand.",
+      "Zapping lights the room or area around you (ignoring BUC status, and having no effect while swallowed, underwater, or on the Plane of Water), identifying the wand if you are not blind and dealing 1 to 5 damage to you if polymorphed into a gremlin or any gremlin by you.",
+      "Engraving with it spends a charge to trigger the normal lighting effect (identifying the wand if you are not blind) with no special engraving message, then writes in the dust.",
+      "Breaking it (requires Strength 5 or higher) triggers a magical explosion for 1 to 4*charges damage, lights the area, flashes adjacent monsters (waking them, revealing invisible monsters and mimics, blinding non-resistant monsters, and dealing (1+charges)d4 light damage to gremlins), and blinds you for d(charges, 25) + 1d25 turns unless blind-resistant (plus up to 20 damage if a gremlin)."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -13001,6 +13008,13 @@
   {
     "name": "wand of secret door detection",
     "description": "balsa",
+    "summary": "A non-directional wand that reveals hidden doors, corridors, traps, and monsters nearby when zapped (randomized wand appearance when unidentified).",
+    "effects": [
+      "Starts with 11 to 15 charges and has a recharge limit of 15; monsters will not use this wand.",
+      "Zapping searches within a radius of 8 squares around you (unless swallowed), revealing secret doors, secret corridors, traps, and hidden monsters, and identifying the wand even if blind or nothing is found.",
+      "Engraving with it spends a charge to trigger the normal detection effect (identifying the wand) with no special engraving message, then writes in the dust.",
+      "Breaking it (requires Strength 5 if balsa or glass, or 10 otherwise) destroys the wand with no additional effect."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -13029,6 +13043,13 @@
   {
     "name": "wand of enlightenment",
     "description": "crystal",
+    "summary": "A non-directional wand that grants full self-knowledge of your attributes and intrinsics when zapped (randomized wand appearance when unidentified).",
+    "effects": [
+      "Starts with 11 to 15 charges and has a recharge limit of 15; monsters will not use this wand.",
+      "Zapping displays your full enlightenment status (intrinsics, resistances, and hidden attributes), exercises Wisdom, and identifies the wand.",
+      "Engraving with it spends a charge to trigger the normal enlightenment effect (identifying the wand) with no special engraving message, then writes in the dust.",
+      "Breaking it (requires Strength 5 if balsa or glass, or 10 otherwise) destroys the wand with no additional effect."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -13057,6 +13078,13 @@
   {
     "name": "wand of create monster",
     "description": "maple",
+    "summary": "A non-directional wand that summons one or more random monsters nearby when zapped (randomized wand appearance when unidentified).",
+    "effects": [
+      "Starts with 11 to 15 charges and has a recharge limit of 15; monsters can use this wand defensively to summon a random monster beside themselves (identifying it if you see both the wand and the monster).",
+      "Zapping creates 1 random monster nearby (or a 1-in-23 chance to create 2 to 8 monsters), identifying the wand if you see a new monster appear.",
+      "Engraving with it spends a charge to trigger the normal monster-creation effect (identifying the wand if you see a monster appear) with no special engraving message, then writes in the dust.",
+      "Breaking it (requires Strength 5 if balsa or glass, or 10 otherwise) triggers a magical explosion for 1 to 4*charges damage and summons up to 9 random monsters around you."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -13085,6 +13113,13 @@
   {
     "name": "wand of wishing",
     "description": "pine",
+    "summary": "A non-directional wand that grants a wish when zapped (randomized wand appearance when unidentified).",
+    "effects": [
+      "Starts with 1 charge and has a recharge limit of 1 (it can only be recharged once; any further recharge attempt always makes it explode); monsters will not use this wand.",
+      "Zapping prompts you to wish for an item and identifies the wand, unless Luck + rn2(5) < 0, in which case nothing happens and it stays unidentified.",
+      "Engraving with it spends a charge to trigger the normal wishing effect (with the same Luck check and identification) with no special engraving message, then writes in the dust.",
+      "Breaking it (requires Strength 5 if balsa or glass, or 10 otherwise) destroys the wand with no additional effect."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -13113,6 +13148,13 @@
   {
     "name": "wand of stasis",
     "description": "redwood",
+    "summary": "A non-directional wand that temporarily blocks all teleportation on the current level when zapped (randomized wand appearance when unidentified).",
+    "effects": [
+      "Starts with 3 to 6 charges and has a recharge limit of 15; monsters will not use this wand.",
+      "Zapping activates stasis on the current level for 10 to 30 turns (keeping the longer duration if already active) with no message and without identifying the wand, blocking all teleportation (including covetous monsters, teleport away, magic whistling, and Rider revival displacement).",
+      "Engraving with it spends a charge to trigger the normal stasis effect with no special engraving message and without identifying the wand, then writes in the dust.",
+      "Breaking it (requires Strength 5 if balsa or glass, or 10 otherwise) destroys the wand with no additional effect."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -13141,6 +13183,13 @@
   {
     "name": "wand of nothing",
     "description": "oak",
+    "summary": "A non-magical wand that has no effect when zapped (randomized wand appearance when unidentified).",
+    "effects": [
+      "Randomly initialized each game as either non-directional (11 to 15 starting charges, recharge limit 15) or immediate (4 to 8 starting charges, recharge limit 8); monsters will not use this wand.",
+      "Zapping does nothing at all, prints no special message, does not wake monsters, and does not identify the wand.",
+      "Engraving with it spends a charge and writes in the dust with no special engraving message and without identifying the wand.",
+      "Breaking it (requires Strength 5 if balsa or glass, or 10 otherwise) destroys the wand with no additional effect."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": true,
@@ -13169,6 +13218,13 @@
   {
     "name": "wand of striking",
     "description": "ebony",
+    "summary": "An immediate-direction wand that fires a bolt of physical force identical to the force bolt spell (randomized wand appearance when unidentified).",
+    "effects": [
+      "Starts with 4 to 8 charges and has a recharge limit of 8; monsters can zap this wand offensively.",
+      "Zapping fires a force bolt that deals 2d12 physical damage to a hit monster, shatters boulders, statues, and locked doors/containers, and damages non-headstone engravings; aiming at yourself deals 2d12 physical damage, and aiming down hits your steed if ridden or floor targets below.",
+      "Engraving with it spends a charge without auto-identifying the wand and prints \"The wand unsuccessfully fights your attempt to write!\", then writes in the dust.",
+      "Breaking it (requires Strength 5 if balsa or glass, or 10 otherwise) unleashes a wall of force around you, triggering a magical explosion for 1 to d(1+charges, 6) damage that crashes open adjacent doors and applies striking effects to surrounding monsters, objects, and yourself."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -13197,6 +13253,13 @@
   {
     "name": "wand of make invisible",
     "description": "marble",
+    "summary": "An immediate-direction wand that turns monsters, or yourself, invisible (randomized wand appearance when unidentified).",
+    "effects": [
+      "Starts with 4 to 8 charges and has a recharge limit of 8; monsters can zap this wand on themselves to turn invisible.",
+      "Zapping turns a hit monster permanently invisible (revealing mimics, and identifying the wand only if you can see invisible) and erases non-headstone engravings in its path; aiming at yourself grants 31 to 45 turns of invisibility (unless blocked by a worn mummy wrapping), and aiming down turns your steed invisible.",
+      "Engraving with it spends a charge without auto-identifying the wand, erases any non-headstone engraving on your square (printing \"The engraving on the <surface> vanishes!\" if not blind), and then writes in the dust.",
+      "Breaking it (requires Strength 5 if balsa or glass, or 10 otherwise) triggers a magical explosion for 1 to 4*charges damage and applies invisibility to surrounding monsters and yourself."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -13225,6 +13288,13 @@
   {
     "name": "wand of slow monster",
     "description": "tin",
+    "summary": "An immediate-direction wand that slows monsters or cancels your haste (randomized wand appearance when unidentified).",
+    "effects": [
+      "Starts with 4 to 8 charges and has a recharge limit of 8; monsters will not use this wand.",
+      "Zapping slows a hit monster by one stage unless resisted (revealing mimics and expelling you if swallowed by a whirly engulfer) with no effect on objects; aiming at yourself removes your fast speed (identifying the wand if you were fast), and aiming down slows your steed if ridden.",
+      "Engraving with it spends a charge without auto-identifying the wand and prints \"The bugs on the <surface> slow down!\" if not blind, then writes in the dust.",
+      "Breaking it (requires Strength 5 if balsa or glass, or 10 otherwise) triggers a magical explosion for 1 to 4*charges damage and applies the slow effect to surrounding monsters and yourself."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -13253,6 +13323,13 @@
   {
     "name": "wand of speed monster",
     "description": "brass",
+    "summary": "An immediate-direction wand that speeds up monsters or grants you temporary very fast speed (randomized wand appearance when unidentified).",
+    "effects": [
+      "Starts with 4 to 8 charges and has a recharge limit of 8; monsters can zap this wand on themselves to become one stage faster.",
+      "Zapping speeds up a hit monster by one stage unless resisted (waking it without angering peaceful targets and revealing mimics) with no effect on objects; aiming at yourself grants 50 to 74 turns of very fast speed and identifies the wand, and aiming down speeds up your steed if ridden.",
+      "Engraving with it spends a charge without auto-identifying the wand and prints \"The bugs on the <surface> speed up!\" if not blind, then writes in the dust.",
+      "Breaking it (requires Strength 5 if balsa or glass, or 10 otherwise) triggers a magical explosion for 1 to 4*charges damage and applies the speed effect to surrounding monsters and yourself."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -13281,6 +13358,13 @@
   {
     "name": "wand of undead turning",
     "description": "copper",
+    "summary": "An immediate-direction wand that damages and scares undead, revives corpses, and hatches eggs (randomized wand appearance when unidentified).",
+    "effects": [
+      "Starts with 4 to 8 charges and has a recharge limit of 8; monsters can zap this wand both defensively and offensively.",
+      "Zapping deals 1d8 damage to undead (doubled if blessed, halved on resistance) and scares them unless resisted, while reviving corpses and hatching eggs in its path or in a hit monster's inventory; aiming at yourself affects you if undead and revives carried corpses, and aiming down affects floor corpses and eggs below.",
+      "Engraving with it spends a charge and writes in the dust with no special engraving message and without auto-identifying the wand.",
+      "Breaking it (requires Strength 5 if balsa or glass, or 10 otherwise) triggers a magical explosion for 1 to 4*charges damage and applies undead turning to surrounding monsters, objects, and yourself."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -13309,6 +13393,13 @@
   {
     "name": "wand of polymorph",
     "description": "silver",
+    "summary": "An immediate-direction wand that polymorphs monsters, objects, or yourself into random forms (randomized wand appearance when unidentified).",
+    "effects": [
+      "Starts with 4 to 8 charges and has a recharge limit of 8; monsters can zap this wand on themselves to transform into a stronger form if their difficulty is 6 or less.",
+      "Zapping polymorphs a hit monster unless magic-resistant (with a 1-in-25 chance of system shock death for non-shapechangers), polymorphs objects in its path, and randomizes non-headstone engravings; aiming at yourself polymorphs you (blocked by magic resistance or an amulet of unchanging), and aiming down polymorphs your steed if ridden or floor objects below.",
+      "Engraving with it spends a charge without auto-identifying the wand and replaces any existing floor engraving with a random engraving (preserving the engraving type if blind) rather than your chosen text.",
+      "Breaking it (requires Strength 5 if balsa or glass, or 10 otherwise) triggers a magical explosion for 1 to 4*charges damage and applies polymorph to surrounding monsters, objects, and yourself."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -13337,6 +13428,14 @@
   {
     "name": "wand of cancellation",
     "description": "platinum",
+    "summary": "An immediate-direction wand that strips magical properties and enchantments from monsters, items, and traps (randomized wand appearance when unidentified).",
+    "effects": [
+      "Starts with 4 to 8 charges and has a recharge limit of 8; monsters will not proactively zap this wand.",
+      "Zapping cancels a hit monster (suppressing special abilities, reverting shapeshifters and hiding mimics, and instantly killing clay golems) unless resisted, cancels hit objects (draining charges/enchantments, unblessing/uncursed status, blanking scrolls and spellbooks except cancellation and the Book of the Dead, diluting potions to water or fruit juice, and stopping non-Rider troll corpses from reviving), erases non-headstone engravings, and detonates magical traps (20+3d6 damage).",
+      "Aiming at yourself cancels your entire inventory and unpolymorphs you (killing you in clay golem form), and aiming down cancels your steed if ridden.",
+      "Engraving with it spends a charge without auto-identifying the wand, erases any non-headstone engraving on your square (printing \"The engraving on the <surface> vanishes!\" if not blind), and then writes in the dust.",
+      "Breaking it (requires Strength 5 if balsa or glass, or 10 otherwise) triggers a magical explosion for 1 to 4*charges damage and applies cancellation to surrounding monsters, objects, and yourself."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -13365,6 +13464,13 @@
   {
     "name": "wand of teleportation",
     "description": "iridium",
+    "summary": "An immediate-direction wand that randomly teleports monsters, objects, engravings, or yourself (randomized wand appearance when unidentified).",
+    "effects": [
+      "Starts with 4 to 8 charges and has a recharge limit of 8; monsters can zap this wand defensively or offensively to teleport themselves or you.",
+      "Zapping randomly teleports a hit monster elsewhere on the level (revealing mimics, and revealing invisible monsters if they fail to teleport) and teleports objects and non-headstone engravings in its path; aiming at yourself teleports you (using teleport control if you have it and are not stunned), and aiming down teleports both you and your steed if ridden.",
+      "Engraving with it spends a charge without auto-identifying the wand, teleports any non-headstone engraving on your square elsewhere (printing \"The engraving on the <surface> vanishes!\" if not blind), and then writes in the dust.",
+      "Breaking it (requires Strength 5 if balsa or glass, or 10 otherwise) triggers a magical explosion for 1 to 4*charges damage and applies teleportation to surrounding monsters, objects, and yourself."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -13393,6 +13499,14 @@
   {
     "name": "wand of opening",
     "description": "zinc",
+    "summary": "An immediate-direction wand that unlocks doors and containers, opens drawbridges, and frees you from traps or holds (randomized wand appearance when unidentified).",
+    "effects": [
+      "Starts with 4 to 8 charges and has a recharge limit of 8; monsters do not use this wand.",
+      "Zapping unlocks doors and containers, lowers raised drawbridges, frees monsters from holding traps or triggers falling traps beneath them, releases your hold on/from an engulfer or grabber, reveals door/box mimics, and unsaddles your steed if aimed down.",
+      "Aiming at yourself releases holds, removes an iron ball and chain (unpunishes), and either frees you from a holding trap or unlocks carried containers and triggers escaped trapdoors; aiming down opens drawbridges, frees you from bear traps/webs, or triggers pits/holes/trapdoors.",
+      "Engraving with it spends a charge and writes in the dust with no special engraving message and without auto-identifying the wand.",
+      "Breaking it (requires Strength 5 if balsa or glass, or 10 otherwise) releases you if grabbed or engulfed (identifying the wand if seen), or destroys the wand with no other effect."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -13421,6 +13535,14 @@
   {
     "name": "wand of locking",
     "description": "aluminum",
+    "summary": "An immediate-direction wand that closes and locks doors and containers, raises drawbridges, and closes holding traps (randomized wand appearance when unidentified).",
+    "effects": [
+      "Starts with 4 to 8 charges and has a recharge limit of 8; monsters do not use this wand.",
+      "Zapping closes and locks doors and containers, raises lowered drawbridges, closes holding traps (bear traps and webs) around a monster, and reveals door/box mimics.",
+      "Aiming at yourself closes a holding trap on you if untied or locks carried containers otherwise; aiming down locks floor containers or raises an open drawbridge.",
+      "Engraving with it spends a charge and writes in the dust with no special engraving message and without auto-identifying the wand.",
+      "Breaking it (requires Strength 5 if balsa or glass, or 10 otherwise) destroys the wand with no additional effect."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -13449,6 +13571,14 @@
   {
     "name": "wand of probing",
     "description": "uranium",
+    "summary": "An immediate-direction wand that inspects monsters, containers, buried items, and hidden terrain (randomized wand appearance when unidentified).",
+    "effects": [
+      "Starts with 4 to 8 charges and has a recharge limit of 8; monsters do not use this wand.",
+      "Zapping probes a hit monster (revealing its HP, status, and inventory and identifying the wand), reveals container/statue contents and box/chest traps, and maps terrain and reveals secret doors/traps in its path.",
+      "Aiming at yourself probes your own inventory and updates your status line; aiming down probes your steed if ridden or floor objects, buried items, and terrain below.",
+      "Engraving with it spends a charge and writes in the dust with no special engraving message and without auto-identifying the wand.",
+      "Breaking it (requires Strength 5 if balsa or glass, or 10 otherwise) destroys the wand with no additional effect."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -13477,6 +13607,13 @@
   {
     "name": "wand of digging",
     "description": "iron",
+    "summary": "A ray wand that carves tunnels through rock, walls, boulders, and floors (randomized wand appearance when unidentified).",
+    "effects": [
+      "Starts with 4 to 8 charges and has a recharge limit of 8; monsters can zap this wand defensively to dig a pit or hole beneath themselves and escape.",
+      "Zapping fires a digging ray (8 to 25 squares) that carves through diggable walls, rock, trees, doors, boulders, and statues; aiming down digs a pit or hole beneath you (falling through a hole deals 1d6 physical damage unless levitating/flying), aiming up drops a boulder on your head if the ceiling is diggable (1d6 damage, or 1d2 with a hard helmet), and aiming at yourself has no effect.",
+      "Engraving with it spends a charge, auto-identifies the wand, permanently engraves your text into the surface, and prints a surface-specific message (such as \"Gravel flies up from the floor.\" or \"You hear drilling!\" when blind).",
+      "Breaking it (requires Strength 5 if balsa or glass, or 10 otherwise) triggers a magical explosion for 1 to 4*charges damage and digs pits or holes in your square and the 8 surrounding squares (angering guards or shopkeepers if walls or doors are dug)."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -13505,6 +13642,13 @@
   {
     "name": "wand of magic missile",
     "description": "steel",
+    "summary": "A ray wand that fires a bouncing ray of magic missiles (randomized wand appearance when unidentified).",
+    "effects": [
+      "Starts with 4 to 8 charges and has a recharge limit of 8; monsters can zap this wand offensively.",
+      "Zapping fires a bouncing magic-missile ray (2d6 damage per hit, blocked by magic resistance or reflection); aiming at yourself deals 4d6 damage unless magic-resistant.",
+      "Engraving with it spends a charge without auto-identifying the wand and prints \"The <surface> is riddled by bullet holes!\" if not blind, then writes in the dust.",
+      "Breaking it (requires Strength 5 if balsa or glass, or 10 otherwise) triggers a 3x3 magical explosion centered on you for 4*charges damage and identifies the wand."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -13533,6 +13677,13 @@
   {
     "name": "wand of fire",
     "description": "hexagonal",
+    "summary": "A ray wand that fires a bouncing ray of fire (randomized wand appearance when unidentified).",
+    "effects": [
+      "Starts with 4 to 8 charges and has a recharge limit of 8; monsters can zap this wand offensively.",
+      "Zapping fires a bouncing ray of fire (6d6 damage per hit, +7 against cold-resistant monsters, blocked by fire resistance or reflection) that can burn armor/items, boil potions, melt ice, burn webs/sliming, and roast corpses; aiming at yourself deals 12d6 fire damage (unless fire-resistant, which heals iron golems and burns away slime), burns armor, and ignites/destroys vulnerable inventory.",
+      "Engraving with it spends a charge, auto-identifies the wand, permanently burns (BURN) your text into the floor, and prints \"Flames fly from the wand.\" (or \"You feel the wand heat up.\" if blind).",
+      "Breaking it (requires Strength 5 if balsa or glass, or 10 otherwise) triggers a 3x3 fiery explosion centered on you for 8*charges damage and identifies the wand."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -13561,6 +13712,13 @@
   {
     "name": "wand of cold",
     "description": "short",
+    "summary": "A ray wand that fires a bouncing ray of cold (randomized wand appearance when unidentified).",
+    "effects": [
+      "Starts with 4 to 8 charges and has a recharge limit of 8; monsters can zap this wand offensively.",
+      "Zapping fires a bouncing ray of cold (6d6 damage per hit, blocked by cold resistance or reflection) that freezes water and lava and can shatter potions; aiming at yourself deals 12d6 cold damage (unless cold-resistant) and can shatter vulnerable carried potions.",
+      "Engraving with it spends a charge without auto-identifying the wand, prints \"A few ice cubes drop from the wand.\" if not blind (and erases any burned floor engraving on your square), then writes in the dust.",
+      "Breaking it (requires Strength 5 if balsa or glass, or 10 otherwise) triggers a 3x3 frosty explosion centered on you for 8*charges damage and identifies the wand."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -13589,6 +13747,13 @@
   {
     "name": "wand of sleep",
     "description": "runed",
+    "summary": "A ray wand that fires a bouncing ray of sleep identical to the sleep spell (randomized wand appearance when unidentified).",
+    "effects": [
+      "Starts with 4 to 8 charges and has a recharge limit of 8; monsters can zap this wand offensively when you are awake.",
+      "Zapping fires a bouncing sleep ray that puts non-resistant monsters to sleep for 1 to 12 turns (blocked by sleep resistance or reflection); aiming at yourself puts you to sleep for 1 to 50 turns unless sleep-resistant.",
+      "Engraving with it spends a charge without auto-identifying the wand and prints \"The bugs on the <surface> stop moving!\" if not blind (indistinguishable from a wand of death), then writes in the dust.",
+      "Breaking it (requires Strength 5 if balsa or glass, or 10 otherwise) triggers a magical explosion for 1 to 4*charges damage, puts surrounding non-resistant monsters to sleep for (1+charges)d12 turns, and puts you to sleep for 1 to 50 turns unless sleep-resistant."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -13617,6 +13782,13 @@
   {
     "name": "wand of death",
     "description": "long",
+    "summary": "A ray wand that fires a bouncing death ray identical to the finger of death spell (randomized wand appearance when unidentified).",
+    "effects": [
+      "Starts with 4 to 8 charges and has a recharge limit of 8; monsters can zap this wand offensively.",
+      "Zapping fires a bouncing death ray that instantly kills living, non-demon monsters unless magic-resistant (blocked by magic resistance or reflection); aiming at yourself kills you instantly (even with magic resistance) unless polymorphed into a nonliving form or demon.",
+      "Engraving with it spends a charge without auto-identifying the wand and prints \"The bugs on the <surface> stop moving!\" if not blind (indistinguishable from a wand of sleep), then writes in the dust.",
+      "Breaking it (requires Strength 5 if balsa or glass, or 10 otherwise) triggers a 3x3 magical explosion centered on you for 16*charges damage and identifies the wand."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
@@ -13645,6 +13817,13 @@
   {
     "name": "wand of lightning",
     "description": "curved",
+    "summary": "A ray wand that fires a bouncing ray of lightning (randomized wand appearance when unidentified).",
+    "effects": [
+      "Starts with 4 to 8 charges and has a recharge limit of 8; monsters can zap this wand offensively.",
+      "Zapping fires a bouncing ray of lightning (6d6 shock damage per hit, blocked by shock resistance or reflection) that can destroy rings and wands; aiming at yourself deals 12d6 shock damage (unless shock-resistant), can destroy carried rings and wands, and blinds you for 1 to 100 turns unless blind-resistant.",
+      "Engraving with it spends a charge, auto-identifies the wand, permanently burns (BURN) your text into the floor, and prints \"Lightning arcs from the wand.\" while blinding you if you write on the ground unless blind-resistant (or \"You hear crackling!\" / \"Your hair stands up!\" if already blind).",
+      "Breaking it (requires Strength 5 if balsa or glass, or 10 otherwise) triggers a 3x3 magical explosion centered on you for 16*charges damage and identifies the wand."
+    ],
     "merge": false,
     "magicItem": true,
     "charge": true,
