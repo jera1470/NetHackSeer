@@ -13852,6 +13852,10 @@
   {
     "name": "dilithium crystal",
     "description": "white",
+    "effects": [
+      "Does not generate randomly on shallow levels; only becomes eligible to spawn at ledger level 27 or deeper, with its relative probability adjusted by depth.",
+      "Too soft to engrave permanently; using it to engrave writes in the dust."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": false,
@@ -13880,6 +13884,10 @@
   {
     "name": "diamond",
     "description": "white",
+    "effects": [
+      "Does not generate randomly on shallow levels; only becomes eligible to spawn at ledger level 24 or deeper, with its relative probability adjusted by depth.",
+      "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": false,
@@ -13908,6 +13916,10 @@
   {
     "name": "ruby",
     "description": "red",
+    "effects": [
+      "Does not generate randomly on shallow levels; only becomes eligible to spawn at ledger level 21 or deeper, with its relative probability adjusted by depth.",
+      "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": false,
@@ -13936,6 +13948,10 @@
   {
     "name": "jacinth",
     "description": "orange",
+    "effects": [
+      "Does not generate randomly on shallow levels; only becomes eligible to spawn at ledger level 18 or deeper, with its relative probability adjusted by depth.",
+      "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": false,
@@ -13964,6 +13980,10 @@
   {
     "name": "sapphire",
     "description": "blue",
+    "effects": [
+      "Does not generate randomly on shallow levels; only becomes eligible to spawn at ledger level 15 or deeper, with its relative probability adjusted by depth.",
+      "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": false,
@@ -13992,6 +14012,10 @@
   {
     "name": "black opal",
     "description": "black",
+    "effects": [
+      "Does not generate randomly on shallow levels; only becomes eligible to spawn at ledger level 12 or deeper, with its relative probability adjusted by depth.",
+      "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": false,
@@ -14020,6 +14044,10 @@
   {
     "name": "emerald",
     "description": "green",
+    "effects": [
+      "Does not generate randomly on shallow levels; only becomes eligible to spawn at ledger level 9 or deeper, with its relative probability adjusted by depth.",
+      "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": false,
@@ -14048,6 +14076,11 @@
   {
     "name": "turquoise",
     "description": "green",
+    "effects": [
+      "Does not generate randomly on shallow levels; only becomes eligible to spawn at ledger level 6 or deeper, with its relative probability adjusted by depth.",
+      "Color is randomized each game between green (50%) and blue (50%).",
+      "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": false,
@@ -14076,6 +14109,10 @@
   {
     "name": "citrine",
     "description": "yellow",
+    "effects": [
+      "Does not generate randomly on shallow levels; only becomes eligible to spawn at ledger level 3 or deeper, with its relative probability adjusted by depth.",
+      "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": false,
@@ -14104,6 +14141,10 @@
   {
     "name": "aquamarine",
     "description": "green",
+    "effects": [
+      "Color is randomized each game between green (50%) and blue (50%).",
+      "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": false,
@@ -14132,6 +14173,9 @@
   {
     "name": "amber",
     "description": "yellowish brown",
+    "effects": [
+      "Too soft to engrave permanently; using it to engrave writes in the dust."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": false,
@@ -14160,6 +14204,9 @@
   {
     "name": "topaz",
     "description": "yellowish brown",
+    "effects": [
+      "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": false,
@@ -14188,6 +14235,9 @@
   {
     "name": "jet",
     "description": "black",
+    "effects": [
+      "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": false,
@@ -14216,6 +14266,9 @@
   {
     "name": "opal",
     "description": "white",
+    "effects": [
+      "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": false,
@@ -14244,6 +14297,9 @@
   {
     "name": "chrysoberyl",
     "description": "yellow",
+    "effects": [
+      "Too soft to engrave permanently; using it to engrave writes in the dust."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": false,
@@ -14272,6 +14328,9 @@
   {
     "name": "garnet",
     "description": "red",
+    "effects": [
+      "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": false,
@@ -14300,6 +14359,10 @@
   {
     "name": "amethyst",
     "description": "violet",
+    "effects": [
+      "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces.",
+      "Dipping it into a potion of booze neutralizes the potion into a potion of fruit juice (splitting off one if dipped into a stack), resetting its blessed status to unblessed and matching the amethyst's cursed status while leaving dilution unchanged."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": false,
@@ -14328,6 +14391,9 @@
   {
     "name": "jasper",
     "description": "red",
+    "effects": [
+      "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": false,
@@ -14356,6 +14422,10 @@
   {
     "name": "fluorite",
     "description": "violet",
+    "effects": [
+      "Color is randomized each game between violet (25%), blue (25%), white (25%), and green (25%).",
+      "Too soft to engrave permanently; using it to engrave writes in the dust."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": false,
@@ -14384,6 +14454,9 @@
   {
     "name": "obsidian",
     "description": "black",
+    "effects": [
+      "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": false,
@@ -14412,6 +14485,9 @@
   {
     "name": "agate",
     "description": "orange",
+    "effects": [
+      "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": false,
@@ -14440,6 +14516,9 @@
   {
     "name": "jade",
     "description": "green",
+    "effects": [
+      "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": false,
@@ -14468,6 +14547,9 @@
   {
     "name": "worthless piece of white glass",
     "description": "white",
+    "effects": [
+      "Too soft to engrave permanently; using it to engrave writes in the dust."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": false,
@@ -14496,6 +14578,9 @@
   {
     "name": "worthless piece of blue glass",
     "description": "blue",
+    "effects": [
+      "Too soft to engrave permanently; using it to engrave writes in the dust."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": false,
@@ -14524,6 +14609,9 @@
   {
     "name": "worthless piece of red glass",
     "description": "red",
+    "effects": [
+      "Too soft to engrave permanently; using it to engrave writes in the dust."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": false,
@@ -14552,6 +14640,9 @@
   {
     "name": "worthless piece of yellowish brown glass",
     "description": "yellowish brown",
+    "effects": [
+      "Too soft to engrave permanently; using it to engrave writes in the dust."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": false,
@@ -14580,6 +14671,9 @@
   {
     "name": "worthless piece of orange glass",
     "description": "orange",
+    "effects": [
+      "Too soft to engrave permanently; using it to engrave writes in the dust."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": false,
@@ -14608,6 +14702,9 @@
   {
     "name": "worthless piece of yellow glass",
     "description": "yellow",
+    "effects": [
+      "Too soft to engrave permanently; using it to engrave writes in the dust."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": false,
@@ -14636,6 +14733,9 @@
   {
     "name": "worthless piece of black glass",
     "description": "black",
+    "effects": [
+      "Too soft to engrave permanently; using it to engrave writes in the dust."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": false,
@@ -14664,6 +14764,9 @@
   {
     "name": "worthless piece of green glass",
     "description": "green",
+    "effects": [
+      "Too soft to engrave permanently; using it to engrave writes in the dust."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": false,
@@ -14692,6 +14795,9 @@
   {
     "name": "worthless piece of violet glass",
     "description": "violet",
+    "effects": [
+      "Too soft to engrave permanently; using it to engrave writes in the dust."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": false,
@@ -14720,6 +14826,13 @@
   {
     "name": "luckstone",
     "description": "gray",
+    "summary": "A magical gray stone that alters your extra Luck and controls whether good or bad Luck times out while carried.",
+    "effects": [
+      "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces.",
+      "While carried, grants +3 extra Luck if you have more blessed/uncursed luck-conferring items (including luckstones) than cursed ones, or -3 if cursed ones outnumber them (blessed counts as positive, cursed as negative).",
+      "Controls Luck timeout while carried: blessed luckstones prevent good Luck from timing out, cursed luckstones prevent bad Luck from timing out, and uncursed luckstones prevent both from timing out.",
+      "Always generates singly (quantity 1) when randomly created."
+    ],
     "merge": true,
     "magicItem": true,
     "charge": false,
@@ -14748,6 +14861,13 @@
   {
     "name": "loadstone",
     "description": "gray",
+    "summary": "An extremely heavy gray stone that always generates cursed and cannot be dropped or thrown until uncursed.",
+    "effects": [
+      "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces.",
+      "Always generates cursed when randomly created, and weighs 500.",
+      "Can always be picked up regardless of carrying capacity (as long as you have an open inventory slot or can merge with one you already carry).",
+      "While cursed, it cannot be dropped, thrown, or placed into containers until uncursed."
+    ],
     "merge": true,
     "magicItem": true,
     "charge": false,
@@ -14776,6 +14896,13 @@
   {
     "name": "touchstone",
     "description": "gray",
+    "summary": "A magical gray stone used to identify gems and other stones by rubbing them against it.",
+    "effects": [
+      "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces.",
+      "Applying it lets you rub another item on it. Rubbing a gem against a blessed touchstone—or an uncursed touchstone as an Archeologist or Gnome—identifies both the touchstone and the gem.",
+      "Rubbing a non-graystone gem or stone against a cursed touchstone can shatter the rubbed item unless it resists destruction.",
+      "Rubbing a non-identifying touchstone leaves colored streaks (for gems, gemstone/mineral rings, wax, wood, gold, silver, or flimsy items) or scratch marks (for glass, gold, silver, and other hard items on non-touchstones). Gold and silver both scratch and leave streaks; cloth polishes it; liquids wet it."
+    ],
     "merge": true,
     "magicItem": true,
     "charge": false,
@@ -14804,6 +14931,13 @@
   {
     "name": "flint",
     "description": "gray",
+    "summary": "A hard gray stone suited for use as sling ammunition, dealing 1d6/1d6 damage.",
+    "effects": [
+      "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces.",
+      "When known, it can be auto-selected as sling ammo and is half as likely to break when thrown.",
+      "Pre-known to Archeologists at game start.",
+      "Eating an uncursed flint stone (for example, while polymorphed into a lithovore) prints \"Yabba-dabba delicious!\" and exercises Constitution."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": false,
@@ -14832,6 +14966,12 @@
   {
     "name": "rock",
     "description": null,
+    "summary": "A common ordinary stone used primarily as sling ammunition, dealing 1d3/1d3 damage.",
+    "effects": [
+      "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces.",
+      "Generates in stacks of 6 to 11 when randomly created.",
+      "Automatically eligible as sling ammunition when quivered or scanned in inventory."
+    ],
     "merge": true,
     "magicItem": false,
     "charge": false,
