@@ -15000,6 +15000,15 @@
   {
     "name": "boulder",
     "description": null,
+    "summary": "A massive pushable rock obstacle that blocks movement, interacts with traps and pools, and is central to Sokoban.",
+    "effects": [
+      "Too large to engrave with and cannot be wielded normally as a weapon. It blocks normal movement unless you push it, or bypass it while phasing or non-solid outside Sokoban.",
+      "When not riding, you can squeeze onto a boulder's space (without pushing it) if you are in a very small form or carrying extremely little weight, and rock-throwing forms such as giants can step over it instead (provided they are not squeezing diagonally between two obstructions). You can do this intentionally by moving onto it without picking up, or automatically when pushing fails and a small opening allows you to slip through. Doing this inside Sokoban is allowed, but it counts as cheating the puzzle and inflicts a Luck penalty each time.",
+      "Outside Sokoban, rock-throwing forms such as giants can pick boulders up regardless of normal weight limits as long as they have an open inventory slot. Normal-sized forms cannot pick them up at all, and nobody can pick them up inside Sokoban.",
+      "Pushing a boulder into a trap triggers the trap's interaction with it: landmines explode and a surviving boulder fills the resulting pit, pits and spiked pits are filled, and holes and trapdoors are plugged, which destroys the boulder, removes the trap, and buries any items there. Teleport traps relocate the boulder on the same level, while level teleporters usually send it to another level unless the trap happens to pick the current level (which always happens in single-level branches and the endgame). Pushing it onto a rolling boulder trap sends it rolling away in the push direction until it hits a launch spot, wall, or the edge of the level.",
+      "Pushing a boulder into water or lava lets it interact with the pool, such as sinking or filling it in. Smashing a boulder with a pick-axe or wand of digging breaks it into rocks, whereas hitting it with an axe only sends sparks flying and can vibrate the handle.",
+      "Rolling boulder traps hurl boulders as hazards, and any boulder thrown or rolled into a creature deals 1d20 damage. Throwing one exercises Strength, and landing a hit also exercises Dexterity."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": false,
@@ -15028,6 +15037,15 @@
   {
     "name": "heavy iron ball",
     "description": null,
+    "summary": "A heavy iron ball typically chained to you as punishment, capable of dealing heavy damage and breaking iron bars.",
+    "effects": [
+      "Too large to engrave with and cannot be wielded normally as a weapon.",
+      "Most commonly created by punishment, such as reading a cursed scroll of punishment or angering a god, which chains the ball to you until you unlock, break, or otherwise remove it. If you are punished while in an amorphous, whirly, or unsolid form, the ball and chain appear and immediately fall away instead of attaching.",
+      "Getting punished again with a scroll of punishment while already punished makes the ball even heavier, increasing the penalty more if the scroll is cursed. A heavier ball also hits harder, though its total damage cannot exceed 25.",
+      "Bashing or throwing the ball at a creature deals 1d25 damage and exercises Strength, while landing a hit also exercises Dexterity. Higher Strength lets you throw it farther, though its weight shortens the range, an attached ball can never be thrown very far, and being engulfed or grabbed limits you to throwing it to an adjacent square.",
+      "Swinging or throwing a heavy iron ball at iron bars can break them apart. Swinging it in melee gives a better chance than throwing it, and both greater Strength and a heavier ball improve the odds.",
+      "Throwing an attached ball pulls you along with it or stops short if it strikes a boulder. Dropping it down a hole or pit drags you down too, and having it buried nearby can trap you in its immediate vicinity until you dig yourself free."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": false,
@@ -15058,6 +15076,13 @@
   {
     "name": "iron chain",
     "description": null,
+    "summary": "An iron chain that tethers a punished player to a heavy iron ball and can also be found as debris.",
+    "effects": [
+      "Cannot be used to engrave or wielded normally as a weapon.",
+      "While you are punished, the chain links you to your heavy iron ball. It stays on the floor under or next to you rather than in your inventory, restricting how far you can move until you are freed.",
+      "If used to strike a creature, it deals 1d4+1 damage regardless of the target's size.",
+      "Beyond punishment, loose iron chains are left behind when an iron golem is killed or when a drawbridge is destroyed and scatters debris nearby."
+    ],
     "merge": false,
     "magicItem": false,
     "charge": false,
