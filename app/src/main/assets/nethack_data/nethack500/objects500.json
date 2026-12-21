@@ -6496,10 +6496,10 @@
   {
     "name": "amulet of life saving",
     "description": "spherical",
-    "summary": "Enchanted amulet that saves you from fatal death once before crumbling to dust (randomized amulet appearance when unidentified).",
+    "summary": "Enchanted amulet that saves you from death once before crumbling to dust (randomized amulet appearance when unidentified).",
     "effects": [
       "Worn around the neck (amulet slot; one amulet at a time).",
-      "Grants Life Saving while worn: averts death (except genocide, quitting, or trickery), restores HP up to 50 + 5 * Con, resets low nutrition, cures fatal sickness, frees you from grabs/lava, reduces Constitution by 1, and crumbles to dust.",
+      "Grants Life Saving while worn: averts death (except genocide, quitting, brainlessness, or trickery), restores HP up to 50 plus 5 per point of Constitution, resets low nutrition, cures fatal sickness, frees you from grabs/lava, reduces Constitution by 1, and crumbles to dust.",
       "Also saves monsters wearing it when they would otherwise die.",
       "Eating while polymorphed: grants no intrinsic."
     ],
@@ -6570,7 +6570,7 @@
     "summary": "Enchanted amulet that periodically puts you to sleep while worn (randomized amulet appearance when unidentified).",
     "effects": [
       "Worn around the neck (amulet slot; one amulet at a time).",
-      "Grants Sleepy while worn, periodically putting you to sleep for 1d20 turns (unless already unconscious or Sleep Resistant).",
+      "Grants Sleepy while worn, periodically putting you to sleep for 1 to 20 turns (unless already unconscious or Sleep Resistant).",
       "While asleep from Sleepy (in normal form), regenerates 1-2 extra HP per turn.",
       "Generates cursed 90% of the time.",
       "Eating while polymorphed: 1-in-5 chance to grant permanent Sleepy (kept on revert)."
@@ -6748,7 +6748,7 @@
     "effects": [
       "Worn around the neck (amulet slot; one amulet at a time).",
       "Grants Magical Breathing while worn, preventing drowning underwater and protecting against poison gas clouds.",
-      "Boosts energy (Pw) regeneration rate while worn by adding 2 (e.g. 1d3 -> 1d5).",
+      "Boosts energy (Pw) regeneration rate while worn by adding 2 to each regeneration roll.",
       "Removing it while underwater or in poison gas immediately exposes you to drowning or gas.",
       "Eating while polymorphed: 1-in-5 chance to grant permanent Magical Breathing (kept on revert)."
     ],
@@ -6784,7 +6784,7 @@
     "effects": [
       "Worn around the neck (amulet slot; one amulet at a time).",
       "Grants Protection while worn (auto-identifies when put on), improving AC by 2 and increasing worn armor Magic Cancellation by +2 (capped at MC 3).",
-      "Eating while polymorphed: 1-in-5 chance to grant Protection intrinsic and a bounded +2 AC bonus (full below 10, randomized 10-19, 0-1 at 20-39, capped at 40; kept on revert)."
+      "Eating while polymorphed: 1-in-5 chance to grant Protection intrinsic and a +2 AC bonus (full below 10, randomized 10-19, 0-1 at 20-39, capped at 40; kept on revert)."
     ],
     "merge": false,
     "magicItem": true,
@@ -6888,7 +6888,7 @@
     "effects": [
       "Worn around the neck (amulet slot; one amulet at a time).",
       "When worn or wielded, has a 1-in-15 chance per turn to sense nearby magic portals by warmth (\"warm\" within 12 tiles, \"very warm\" within 8, \"hot\" within 3).",
-      "Every turn, 5% chance that carrying it drains 1 extra nutrition, separate from wearing an amulet.",
+      "Every turn, 5% chance that carrying it drains 1 extra nutrition on top of ring or amulet hunger.",
       "Cannot be eaten (even when polymorphed)."
     ],
     "merge": false,
