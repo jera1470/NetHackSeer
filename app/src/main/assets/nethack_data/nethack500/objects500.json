@@ -2168,7 +2168,7 @@
     "summary": "Flexible plastic hose usable as a whip.",
     "effects": [
       "Usable in melee using Whip skill.",
-      "Treated as flimsy when enchantment is below +1, so it avoids pressure and drop triggers and cannot shatter or be shattered by hard hits."
+      "Always treated as flimsy: it cannot be shattered by a two-handed weapon critical hit, cannot cause knockback, leaves colored streaks instead of scratching stones, won't disturb buried zombies when dropped or thrown, and makes a soft noise without waking monsters when hitting iron bars. Unlike leather weapons, because it is plastic, it still deals normal damage to thick-skinned or scaled monsters."
     ],
     "merge": false,
     "magicItem": false,
@@ -2309,7 +2309,8 @@
     "effects": [
       "Usable in melee using Whip skill.",
       "Can be applied (or fired while wielded) to disarm enemies, pull distant items, or free yourself when tied up.",
-      "Hostile monsters wielding a bullwhip have a 1-in-5 chance per turn when adjacent to disarm you."
+      "Hostile monsters wielding a bullwhip have a 1-in-5 chance per turn when adjacent to disarm you.",
+      "Treated as flimsy (leather): it cannot be shattered by a two-handed weapon critical hit, cannot cause knockback, leaves colored streaks instead of scratching stones, won't disturb buried zombies when dropped or thrown, and makes a soft noise without waking monsters when hitting iron bars. Being leather, it also deals no damage to thick-skinned or scaled monsters."
     ],
     "merge": false,
     "magicItem": false,
@@ -2476,7 +2477,7 @@
     "effects": [
       "Fires rocks, flint stones, and gems using Sling skill.",
       "Grants +1 multishot for Cave-dwellers and Rangers.",
-      "Treated as flimsy, so it avoids pressure and drop triggers and cannot shatter or be shattered by hard hits."
+      "Treated as flimsy (leather): it cannot be shattered by a two-handed weapon critical hit, cannot cause knockback, leaves colored streaks instead of scratching stones, won't disturb buried zombies when dropped or thrown, and makes a soft noise without waking monsters when hitting iron bars. Being leather, it also deals no damage to thick-skinned or scaled monsters."
     ],
     "merge": false,
     "magicItem": false,
@@ -2539,11 +2540,11 @@
   {
     "name": "elven leather helm",
     "description": "leather hat",
-    "summary": "Lightweight leather helm crafted by elves, appearing as a leather hat when unidentified.",
+    "summary": "Lightweight leather helm crafted by elves, always appearing as a leather hat when unidentified.",
     "effects": [
       "Worn on the head (helmet slot).",
       "Elven armor: can be safely enchanted up to +7 (vibrates warningly past +5).",
-      "Non-metallic (leather): does not penalize spellcasting, but can burn or rot."
+      "Flimsy leather: can be worn over horns without falling off when polymorphing into a horned form; does not penalize spellcasting, but can burn or rot."
     ],
     "merge": false,
     "magicItem": false,
@@ -2573,7 +2574,7 @@
   {
     "name": "orcish helm",
     "description": "iron skull cap",
-    "summary": "Crude iron helm favored by orcs, appearing as an iron skull cap when unidentified.",
+    "summary": "Crude iron helm favored by orcs, always appearing as an iron skull cap when unidentified.",
     "effects": [
       "Worn on the head (helmet slot).",
       "Metallic (iron): increases spellcasting failure rate while worn and can rust."
@@ -2606,7 +2607,7 @@
   {
     "name": "dwarvish iron helm",
     "description": "hard hat",
-    "summary": "Sturdy iron helm forged by dwarves, appearing as a hard hat when unidentified.",
+    "summary": "Sturdy iron helm forged by dwarves, always appearing as a hard hat when unidentified.",
     "effects": [
       "Worn on the head (helmet slot).",
       "Metallic (iron): increases spellcasting failure rate while worn and can rust."
@@ -2643,7 +2644,7 @@
     "effects": [
       "Worn on the head (helmet slot).",
       "Grants +1 Luck and +1 base Luck while worn by an Archeologist.",
-      "Flimsy cloth: can be worn over horns, resists tearing on polymorph, and does not penalize spellcasting."
+      "Flimsy cloth: can be worn over horns without falling off when polymorphing into a horned form, and does not penalize spellcasting."
     ],
     "merge": false,
     "magicItem": false,
@@ -2673,13 +2674,13 @@
   {
     "name": "cornuthaum",
     "description": "conical hat",
-    "summary": "Pointed wizard's hat, appearing as a conical hat when unidentified.",
+    "summary": "Pointed wizard's hat, always appearing as a conical hat when unidentified.",
     "effects": [
       "Worn on the head (helmet slot).",
       "Grants Clairvoyance and +1 Charisma when worn by a Wizard; blocks Clairvoyance and imposes -1 Charisma for non-Wizards (auto-identifies on wear).",
       "Can be safely enchanted up to +7 by a Wizard (vibrates warningly past +5).",
       "Tourists have a 1/3 chance to read \"WIZZARD\" stitched on it, distinguishing it from a dunce cap.",
-      "Flimsy cloth: can be worn over horns, resists tearing on polymorph, and does not penalize spellcasting."
+      "Flimsy cloth: can be worn over horns without falling off when polymorphing into a horned form, and does not penalize spellcasting."
     ],
     "merge": false,
     "magicItem": true,
@@ -2709,14 +2710,14 @@
   {
     "name": "dunce cap",
     "description": "conical hat",
-    "summary": "Cursed cloth cap that severely lowers Intelligence and Wisdom, appearing as a conical hat when unidentified.",
+    "summary": "Cursed cloth cap that severely lowers Intelligence and Wisdom, always appearing as a conical hat when unidentified.",
     "effects": [
       "Worn on the head (helmet slot).",
       "Auto-curses when put on and reduces Intelligence and Wisdom while worn to 6 each.",
       "Protects against mind flayer brain-eating attacks while worn.",
       "Causes shopkeepers to charge 33% more (4/3 price) while worn.",
       "Tourists have a 1/3 chance to read \"DUNCE\" stitched on it, distinguishing it from a cornuthaum.",
-      "Flimsy cloth: can be worn over horns, resists tearing on polymorph, and does not penalize spellcasting."
+      "Flimsy cloth: can be worn over horns without falling off when polymorphing into a horned form, and does not penalize spellcasting."
     ],
     "merge": false,
     "magicItem": true,
@@ -2954,7 +2955,7 @@
     "effects": [
       "Worn on the torso (body armor slot).",
       "Non-metallic (dragon hide): does not penalize spellcasting and is immune to rust, fire, and corrosion.",
-      "Polymorphing while wearing this armor transforms you into the corresponding dragon (normally doesn't happen in practice).",
+      "Polymorphing while wearing this armor transforms you into the corresponding dragon (normally does not happen in practice since it grants Magic Resistance).",
       "Grants Magic Resistance while worn."
     ],
     "merge": false,
@@ -3306,7 +3307,7 @@
       "Worn on the torso (body armor slot).",
       "Non-metallic (dragon hide): does not penalize spellcasting and is immune to rust, fire, and corrosion.",
       "Enchanting dragon scales with a scroll of enchant armor upgrades them into the corresponding dragon scale mail.",
-      "Polymorphing while wearing these scales transforms you into the corresponding dragon.",
+      "Polymorphing while wearing these scales transforms you into the corresponding dragon (normally does not happen in practice since they grant Magic Resistance).",
       "Grants Magic Resistance while worn.",
       "Dropped by adult gray dragons on death (1/3 chance, or 1/20 if revived), always +0 and uncursed."
     ],
@@ -3937,7 +3938,7 @@
   {
     "name": "orcish chain mail",
     "description": "crude chain mail",
-    "summary": "Roughly forged iron chain mail favored by orcs, appearing as crude chain mail when unidentified.",
+    "summary": "Roughly forged iron chain mail favored by orcs, always appearing as crude chain mail when unidentified.",
     "effects": [
       "Worn on the torso (body armor slot).",
       "Metallic (iron): increases spellcasting failure rate while worn and can rust."
@@ -4069,7 +4070,7 @@
   {
     "name": "orcish ring mail",
     "description": "crude ring mail",
-    "summary": "Roughly forged iron ring mail favored by orcs, appearing as crude ring mail when unidentified.",
+    "summary": "Roughly forged iron ring mail favored by orcs, always appearing as crude ring mail when unidentified.",
     "effects": [
       "Worn on the torso (body armor slot).",
       "Metallic (iron): increases spellcasting failure rate while worn and can rust."
@@ -4240,7 +4241,7 @@
     "description": null,
     "summary": "Tattered cloth bandages worn by mummies.",
     "effects": [
-      "Worn in the cloak slot (always appears as a mummy wrapping).",
+      "Worn in the cloak slot.",
       "Blocks Invisibility while worn, making an invisible wearer visible.",
       "Absorbs invisibility spells and zaps from a wand of make invisible while worn.",
       "Can still be worn in many polymorphed forms that normally cannot wear cloaks.",
