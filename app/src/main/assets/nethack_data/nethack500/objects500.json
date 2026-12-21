@@ -5855,9 +5855,9 @@
     "summary": "Detrimental ring that rapidly drains nutrition while worn (randomized ring appearance when unidentified).",
     "effects": [
       "Worn on a finger (ring slot; up to two rings at once).",
-      "Grants Hunger while worn, draining 1 extra nutrition whenever rn2(20) is even (50% chance per turn).",
+      "Grants Hunger while worn, draining 1 extra nutrition with a 50% chance per turn.",
       "Generates cursed 90% of the time.",
-      "Sink test: Destroys non-resistant objects on the sink square, printing \"Suddenly, <item> vanish(es) from the sink!\" (when blind: destroys silently and prints \"You hear the ring bouncing down the drainpipe.\"; ring is lost\u20145% back-up, 19% buried, 76% destroyed).",
+      "Sink test: Destroys non-resistant objects on the sink square, printing \"Suddenly, <item> vanish(es) from the sink!\" (when blind or no objects are destroyed: prints \"You hear the ring bouncing down the drainpipe.\"; ring is lost\u20145% back-up, 19% buried, 76% destroyed).",
       "Eating while polymorphed: 1-in-3 chance to grant permanent Hunger (kept on revert)."
     ],
     "merge": false,
@@ -5928,7 +5928,7 @@
     "effects": [
       "Worn on a finger (ring slot; up to two rings at once).",
       "Grants Conflict while worn, causing non-resistant monsters (including pets, steeds, shopkeepers, and priests) to fight each other.",
-      "Rapidly increases hunger rate while worn (50% chance per turn, when rn2(20) is even, to drain 1 extra nutrition).",
+      "Rapidly increases hunger rate while worn (50% chance per turn to drain 1 extra nutrition).",
       "Sink test: \"You hear loud noises coming from the drain.\" (ring is lost\u20145% back-up, 19% buried, 76% destroyed).",
       "Eating while polymorphed: 1-in-3 chance to grant permanent Conflict (kept on revert)."
     ],
@@ -6214,7 +6214,7 @@
       "Allows intentional #teleport at XP level 12+ (8+ for Wizards) and emergency teleport attempts when drowning or buried.",
       "With Teleport Control, lets you choose your destination on each trigger.",
       "Generates cursed 90% of the time.",
-      "Sink test: \"The sink vanishes.\" or \"The sink momentarily vanishes.\" (if sink vanishes, ring is lost\u201420% buried, 80% destroyed; otherwise 5% back-up, 19% buried, 76% destroyed).",
+      "Sink test: \"The sink vanishes.\" or \"The sink momentarily vanishes.\" (if sink doesn't vanish, also prints \"You hear the ring bouncing down the drainpipe.\"; if sink vanishes, ring is lost\u201420% buried, 80% destroyed; otherwise 5% back-up, 19% buried, 76% destroyed).",
       "Eating while polymorphed: 1-in-3 chance to grant permanent Teleportitis (kept on revert)."
     ],
     "merge": false,
@@ -6287,7 +6287,7 @@
       "Grants Polymorphitis while worn: 1/100 chance per turn to transform into a random monster unless protected by Unchanging.",
       "With Polymorph Control, lets you choose your new form on each trigger.",
       "Generates cursed 90% of the time.",
-      "Sink test: Polymorphs the sink into another feature (or removes the ring, printing \"You hear the ring bouncing down the drainpipe.\"; ring is lost\u201420% buried, 80% destroyed).",
+      "Sink test: Polymorphs the sink into a fountain, throne, altar, grave, or bare floor (\"The sink transforms into <feature>!\" or \"The sink vanishes.\"; ring is lost\u201420% buried, 80% destroyed).",
       "Eating while polymorphed: 1-in-3 chance to grant permanent Polymorphitis (kept on revert)."
     ],
     "merge": false,
