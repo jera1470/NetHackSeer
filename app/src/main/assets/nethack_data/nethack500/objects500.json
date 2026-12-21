@@ -75,11 +75,11 @@
   {
     "name": "orcish arrow",
     "description": "crude arrow",
-    "summary": "Crude iron arrow favored by orcs.",
+    "summary": "Crude iron arrow favored by orcs, appearing as a crude arrow when unidentified.",
     "effects": [
       "Fired from a bow using Bow skill (benefits from multishot).",
       "Grants +1 multishot for Rangers.",
-      "Grants +1 multishot for Orcs when fired from an orcish bow.",
+      "Grants +1 multishot for Orcs (and orcish monsters) when fired from an orcish bow.",
       "Always generated poisoned when spawned as monster throwing ammunition."
     ],
     "merge": true,
@@ -148,7 +148,7 @@
   {
     "name": "ya",
     "description": "bamboo arrow",
-    "summary": "Bamboo-style arrow traditionally paired with a yumi by Samurai.",
+    "summary": "Bamboo-style arrow traditionally paired with a yumi by Samurai, appearing as a bamboo arrow when unidentified.",
     "effects": [
       "Fired from a bow using Bow skill (benefits from multishot).",
       "Grants +1 multishot for Rangers.",
@@ -257,7 +257,7 @@
   {
     "name": "shuriken",
     "description": "throwing star",
-    "summary": "Concealed throwing star favored by ninjas and Monks.",
+    "summary": "Concealed throwing star favored by ninjas and Monks, appearing as a throwing star when unidentified.",
     "effects": [
       "Thrown (counts as a throwing weapon) using Shuriken skill (benefits from multishot).",
       "Grants +1 multishot for Monks, ninjas, and Rangers."
@@ -401,7 +401,7 @@
   {
     "name": "orcish spear",
     "description": "crude spear",
-    "summary": "Rough iron spear favored by orcs.",
+    "summary": "Rough iron spear favored by orcs, appearing as a crude spear when unidentified.",
     "effects": [
       "Usable in melee or thrown (counts as a throwing weapon) using Spear skill (benefits from multishot when thrown).",
       "Grants +1 multishot for Cave-dwellers and Rangers.",
@@ -510,7 +510,7 @@
   {
     "name": "javelin",
     "description": "throwing spear",
-    "summary": "Light iron throwing spear.",
+    "summary": "Light iron throwing spear, appearing as a throwing spear when unidentified.",
     "effects": [
       "Usable in melee or thrown (counts as a throwing weapon) using Spear skill (benefits from multishot when thrown).",
       "Grants +1 multishot for Cave-dwellers and Rangers.",
@@ -549,8 +549,8 @@
     "summary": "Three-pronged iron pole weapon especially effective against aquatic foes.",
     "effects": [
       "Usable in melee using Trident skill.",
-      "Grants +4 to-hit against swimming monsters (M1_SWIM) in water, or +2 to-hit against swimming sea monsters (;) and snakes (S) when out of water.",
-      "Eating an uncursed trident exercises Wisdom."
+      "Grants +4 to-hit against swimming monsters in water, or +2 to-hit against sea monsters and snakes when out of water.",
+      "Eating an uncursed trident prints \"That was pure chewing satisfaction!\" (or \"Four out of five dentists agree.\" while hallucinating) and exercises Wisdom."
     ],
     "merge": false,
     "magicItem": false,
@@ -654,7 +654,7 @@
   {
     "name": "orcish dagger",
     "description": "crude dagger",
-    "summary": "Crude iron dagger favored by orcs.",
+    "summary": "Crude iron dagger favored by orcs, appearing as a crude dagger when unidentified.",
     "effects": [
       "Usable in melee or thrown (counts as a throwing weapon) using Dagger skill (benefits from multishot when thrown).",
       "Grants +1 multishot for Rogues.",
@@ -801,7 +801,7 @@
     "description": null,
     "summary": "Simple iron utility blade.",
     "effects": [
-      "Usable in melee or thrown using Knife skill (benefits from multishot when thrown).",
+      "Usable in melee or thrown (counts as a throwing weapon) using Knife skill (benefits from multishot when thrown).",
       "Grants +1 multishot for Rangers; Healers are exempt from the weak-multishot penalty.",
       "Can be used to open tins (3 turns)."
     ],
@@ -838,7 +838,7 @@
     "description": null,
     "summary": "Slender iron thrusting knife.",
     "effects": [
-      "Usable in melee or thrown using Knife skill (benefits from multishot when thrown).",
+      "Usable in melee or thrown (counts as a throwing weapon) using Knife skill (benefits from multishot when thrown).",
       "Grants +1 multishot for Rangers; Healers are exempt from the weak-multishot penalty.",
       "Can be used to open tins (3 turns)."
     ],
@@ -983,12 +983,12 @@
   {
     "name": "battle-axe",
     "description": "double-headed axe",
-    "summary": "Heavy two-handed iron axe.",
+    "summary": "Heavy two-handed iron axe, appearing as a double-headed axe when unidentified.",
     "effects": [
       "Two-handed weapon (cannot be wielded while wearing a shield); uses Axe skill.",
-      "Deals +1d4 bonus damage against wood golems",
+      "Deals +1d4 bonus damage against wood golems.",
       "Can be applied to chop down trees and closed wooden doors.",
-      "At Skilled or higher skill, has a 2.5% chance (reduced by rust) to shatter an enemy's weapon on a critical hit (dieroll 2)."
+      "At Skilled or higher skill, has a 2.5% chance (reduced if more eroded than the target's weapon) to shatter an enemy's weapon on a critical hit."
     ],
     "merge": false,
     "magicItem": false,
@@ -1088,7 +1088,7 @@
   {
     "name": "orcish short sword",
     "description": "crude short sword",
-    "summary": "Crude iron short sword favored by orcs.",
+    "summary": "Crude iron short sword favored by orcs, appearing as a crude short sword when unidentified.",
     "effects": [
       "Usable in melee using Short Sword skill."
     ],
@@ -1156,7 +1156,7 @@
   {
     "name": "scimitar",
     "description": "curved sword",
-    "summary": "Curved iron slashing sword.",
+    "summary": "Curved iron slashing sword, appearing as a curved sword when unidentified.",
     "effects": [
       "Usable in melee using Saber skill."
     ],
@@ -1332,7 +1332,7 @@
     "summary": "Massive iron blade requiring both hands to wield.",
     "effects": [
       "Two-handed weapon (cannot be wielded while wearing a shield); uses Two-Handed Sword skill.",
-      "At Skilled or higher skill, has a 2.5% chance (reduced by rust) to shatter an enemy's weapon on a critical hit (dieroll 2)."
+      "At Skilled or higher skill, has a 2.5% chance (reduced if more eroded than the target's weapon) to shatter an enemy's weapon on a critical hit."
     ],
     "merge": false,
     "magicItem": false,
@@ -1364,10 +1364,10 @@
   {
     "name": "katana",
     "description": "samurai sword",
-    "summary": "Curved, razor-sharp iron sword favored by Samurai.",
+    "summary": "Curved, razor-sharp iron sword favored by Samurai, appearing as a samurai sword when unidentified.",
     "effects": [
       "Usable in melee using Long Sword skill.",
-      "For Samurai at Skilled or higher skill without a shield, has a 2.5% chance (reduced by rust) to shatter an enemy's weapon on a critical hit (dieroll 2)."
+      "For Samurai at Skilled or higher skill without a shield, has a 2.5% chance (reduced if more eroded than the target's weapon) to shatter an enemy's weapon on a critical hit."
     ],
     "merge": false,
     "magicItem": false,
@@ -1399,10 +1399,10 @@
   {
     "name": "tsurugi",
     "description": "long samurai sword",
-    "summary": "Double-edged eastern greatsword of legendary sharpness.",
+    "summary": "Double-edged eastern greatsword of legendary sharpness, appearing as a long samurai sword when unidentified.",
     "effects": [
       "Two-handed weapon (cannot be wielded while wearing a shield); uses Two-Handed Sword skill.",
-      "At Skilled or higher skill, has a 2.5% chance (reduced by rust) to shatter an enemy's weapon on a critical hit (dieroll 2)."
+      "At Skilled or higher skill, has a 2.5% chance (reduced if more eroded than the target's weapon) to shatter an enemy's weapon on a critical hit."
     ],
     "merge": false,
     "magicItem": false,
@@ -1434,7 +1434,7 @@
   {
     "name": "runesword",
     "description": "runed broadsword",
-    "summary": "Cursed-looking broadsword inscribed with dark runes.",
+    "summary": "Iron broadsword inscribed with runes, appearing as a runed broadsword when unidentified.",
     "effects": [
       "Usable in melee using Broadsword skill."
     ],
@@ -1468,12 +1468,12 @@
   {
     "name": "partisan",
     "description": "vulgar polearm",
-    "summary": "Broad-bladed iron spear-type polearm.",
+    "summary": "Broad-bladed iron spear-type polearm, appearing as a vulgar polearm when unidentified.",
     "effects": [
       "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
       "Can be applied while wielded to attack monsters 2 squares away (orthogonal at Unskilled/Basic, knight's-move at Skilled, diagonal at Expert).",
       "Suffers a to-hit penalty in adjacent melee when not mounted.",
-      "At Skilled or higher skill, has a 2.5% chance (reduced by rust) to shatter an enemy's weapon on a critical hit (dieroll 2)."
+      "At Skilled or higher skill, has a 2.5% chance (reduced if more eroded than the target's weapon) to shatter an enemy's weapon on a critical hit."
     ],
     "merge": false,
     "magicItem": false,
@@ -1505,12 +1505,12 @@
   {
     "name": "ranseur",
     "description": "hilted polearm",
-    "summary": "Three-pronged iron polearm with side hooks.",
+    "summary": "Three-pronged iron polearm with side hooks, appearing as a hilted polearm when unidentified.",
     "effects": [
       "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
       "Can be applied while wielded to attack monsters 2 squares away (orthogonal at Unskilled/Basic, knight's-move at Skilled, diagonal at Expert).",
       "Suffers a to-hit penalty in adjacent melee when not mounted.",
-      "At Skilled or higher skill, has a 2.5% chance (reduced by rust) to shatter an enemy's weapon on a critical hit (dieroll 2)."
+      "At Skilled or higher skill, has a 2.5% chance (reduced if more eroded than the target's weapon) to shatter an enemy's weapon on a critical hit."
     ],
     "merge": false,
     "magicItem": false,
@@ -1542,12 +1542,12 @@
   {
     "name": "spetum",
     "description": "forked polearm",
-    "summary": "Winged iron thrusting polearm.",
+    "summary": "Winged iron thrusting polearm, appearing as a forked polearm when unidentified.",
     "effects": [
       "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
       "Can be applied while wielded to attack monsters 2 squares away (orthogonal at Unskilled/Basic, knight's-move at Skilled, diagonal at Expert).",
       "Suffers a to-hit penalty in adjacent melee when not mounted.",
-      "At Skilled or higher skill, has a 2.5% chance (reduced by rust) to shatter an enemy's weapon on a critical hit (dieroll 2)."
+      "At Skilled or higher skill, has a 2.5% chance (reduced if more eroded than the target's weapon) to shatter an enemy's weapon on a critical hit."
     ],
     "merge": false,
     "magicItem": false,
@@ -1579,12 +1579,12 @@
   {
     "name": "glaive",
     "description": "single-edged polearm",
-    "summary": "Single-edged slashing blade mounted on a long pole.",
+    "summary": "Single-edged slashing blade mounted on a long pole, appearing as a single-edged polearm when unidentified.",
     "effects": [
       "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
       "Can be applied while wielded to attack monsters 2 squares away (orthogonal at Unskilled/Basic, knight's-move at Skilled, diagonal at Expert).",
       "Suffers a to-hit penalty in adjacent melee when not mounted.",
-      "At Skilled or higher skill, has a 2.5% chance (reduced by rust) to shatter an enemy's weapon on a critical hit (dieroll 2)."
+      "At Skilled or higher skill, has a 2.5% chance (reduced if more eroded than the target's weapon) to shatter an enemy's weapon on a critical hit."
     ],
     "merge": false,
     "magicItem": false,
@@ -1616,12 +1616,12 @@
   {
     "name": "halberd",
     "description": "angled poleaxe",
-    "summary": "Axe-bladed polearm topped with a spear point.",
+    "summary": "Axe-bladed polearm topped with a spear point, appearing as an angled poleaxe when unidentified.",
     "effects": [
       "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
       "Can be applied while wielded to attack monsters 2 squares away (orthogonal at Unskilled/Basic, knight's-move at Skilled, diagonal at Expert).",
       "Suffers a to-hit penalty in adjacent melee when not mounted.",
-      "At Skilled or higher skill, has a 2.5% chance (reduced by rust) to shatter an enemy's weapon on a critical hit (dieroll 2)."
+      "At Skilled or higher skill, has a 2.5% chance (reduced if more eroded than the target's weapon) to shatter an enemy's weapon on a critical hit."
     ],
     "merge": false,
     "magicItem": false,
@@ -1654,12 +1654,12 @@
   {
     "name": "bardiche",
     "description": "long poleaxe",
-    "summary": "Long, cleaver-bladed polearm.",
+    "summary": "Long, cleaver-bladed polearm, appearing as a long poleaxe when unidentified.",
     "effects": [
       "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
       "Can be applied while wielded to attack monsters 2 squares away (orthogonal at Unskilled/Basic, knight's-move at Skilled, diagonal at Expert).",
       "Suffers a to-hit penalty in adjacent melee when not mounted.",
-      "At Skilled or higher skill, has a 2.5% chance (reduced by rust) to shatter an enemy's weapon on a critical hit (dieroll 2)."
+      "At Skilled or higher skill, has a 2.5% chance (reduced if more eroded than the target's weapon) to shatter an enemy's weapon on a critical hit."
     ],
     "merge": false,
     "magicItem": false,
@@ -1691,12 +1691,12 @@
   {
     "name": "voulge",
     "description": "pole cleaver",
-    "summary": "Heavy cleaver-like iron polearm.",
+    "summary": "Heavy cleaver-like iron polearm, appearing as a pole cleaver when unidentified.",
     "effects": [
       "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
       "Can be applied while wielded to attack monsters 2 squares away (orthogonal at Unskilled/Basic, knight's-move at Skilled, diagonal at Expert).",
       "Suffers a to-hit penalty in adjacent melee when not mounted.",
-      "At Skilled or higher skill, has a 2.5% chance (reduced by rust) to shatter an enemy's weapon on a critical hit (dieroll 2)."
+      "At Skilled or higher skill, has a 2.5% chance (reduced if more eroded than the target's weapon) to shatter an enemy's weapon on a critical hit."
     ],
     "merge": false,
     "magicItem": false,
@@ -1728,12 +1728,12 @@
   {
     "name": "fauchard",
     "description": "pole sickle",
-    "summary": "Curved, scythe-like slashing polearm.",
+    "summary": "Curved, scythe-like slashing polearm, appearing as a pole sickle when unidentified.",
     "effects": [
       "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
       "Can be applied while wielded to attack monsters 2 squares away (orthogonal at Unskilled/Basic, knight's-move at Skilled, diagonal at Expert).",
       "Suffers a to-hit penalty in adjacent melee when not mounted.",
-      "At Skilled or higher skill, has a 2.5% chance (reduced by rust) to shatter an enemy's weapon on a critical hit (dieroll 2)."
+      "At Skilled or higher skill, has a 2.5% chance (reduced if more eroded than the target's weapon) to shatter an enemy's weapon on a critical hit."
     ],
     "merge": false,
     "magicItem": false,
@@ -1766,12 +1766,12 @@
   {
     "name": "guisarme",
     "description": "pruning hook",
-    "summary": "Hooked pruning-bill polearm.",
+    "summary": "Hooked pruning-bill polearm, appearing as a pruning hook when unidentified.",
     "effects": [
       "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
       "Can be applied while wielded to attack monsters 2 squares away (orthogonal at Unskilled/Basic, knight's-move at Skilled, diagonal at Expert).",
       "Suffers a to-hit penalty in adjacent melee when not mounted.",
-      "At Skilled or higher skill, has a 2.5% chance (reduced by rust) to shatter an enemy's weapon on a critical hit (dieroll 2)."
+      "At Skilled or higher skill, has a 2.5% chance (reduced if more eroded than the target's weapon) to shatter an enemy's weapon on a critical hit."
     ],
     "merge": false,
     "magicItem": false,
@@ -1803,12 +1803,12 @@
   {
     "name": "bill-guisarme",
     "description": "hooked polearm",
-    "summary": "Combined spear-and-hook iron polearm.",
+    "summary": "Combined spear-and-hook iron polearm, appearing as a hooked polearm when unidentified.",
     "effects": [
       "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
       "Can be applied while wielded to attack monsters 2 squares away (orthogonal at Unskilled/Basic, knight's-move at Skilled, diagonal at Expert).",
       "Suffers a to-hit penalty in adjacent melee when not mounted.",
-      "At Skilled or higher skill, has a 2.5% chance (reduced by rust) to shatter an enemy's weapon on a critical hit (dieroll 2)."
+      "At Skilled or higher skill, has a 2.5% chance (reduced if more eroded than the target's weapon) to shatter an enemy's weapon on a critical hit."
     ],
     "merge": false,
     "magicItem": false,
@@ -1841,12 +1841,12 @@
   {
     "name": "lucern hammer",
     "description": "pronged polearm",
-    "summary": "Long-shafted hammer-and-spike polearm.",
+    "summary": "Long-shafted hammer-and-spike polearm, appearing as a pronged polearm when unidentified.",
     "effects": [
       "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
       "Can be applied while wielded to attack monsters 2 squares away (orthogonal at Unskilled/Basic, knight's-move at Skilled, diagonal at Expert).",
       "Suffers a to-hit penalty in adjacent melee when not mounted.",
-      "At Skilled or higher skill, has a 2.5% chance (reduced by rust) to shatter an enemy's weapon on a critical hit (dieroll 2)."
+      "At Skilled or higher skill, has a 2.5% chance (reduced if more eroded than the target's weapon) to shatter an enemy's weapon on a critical hit."
     ],
     "merge": false,
     "magicItem": false,
@@ -1879,12 +1879,12 @@
   {
     "name": "bec de corbin",
     "description": "beaked polearm",
-    "summary": "Crow-beak war hammer mounted on a long pole.",
+    "summary": "Crow-beak war hammer mounted on a long pole, appearing as a beaked polearm when unidentified.",
     "effects": [
       "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
       "Can be applied while wielded to attack monsters 2 squares away (orthogonal at Unskilled/Basic, knight's-move at Skilled, diagonal at Expert).",
       "Suffers a to-hit penalty in adjacent melee when not mounted.",
-      "At Skilled or higher skill, has a 2.5% chance (reduced by rust) to shatter an enemy's weapon on a critical hit (dieroll 2).",
+      "At Skilled or higher skill, has a 2.5% chance (reduced if more eroded than the target's weapon) to shatter an enemy's weapon on a critical hit.",
       "Newly generated ravens spawn peaceful while wielded."
     ],
     "merge": false,
@@ -1924,7 +1924,7 @@
       "Grants +2 to-hit against xorns and earth elementals.",
       "Can be applied to dig through walls, floors, and boulders.",
       "Shopkeepers treat it as a digging tool and may warn or block you while carrying it.",
-      "At Skilled or higher skill, has a 2.5% chance (reduced by rust) to shatter an enemy's weapon on a critical hit (dieroll 2)."
+      "At Skilled or higher skill, has a 2.5% chance (reduced if more eroded than the target's weapon) to shatter an enemy's weapon on a critical hit."
     ],
     "merge": false,
     "magicItem": false,
@@ -2098,7 +2098,8 @@
     "description": null,
     "summary": "Heavy iron combat hammer.",
     "effects": [
-      "Usable in melee or thrown (counts as a throwing weapon) using Hammer skill."
+      "Usable in melee or thrown (counts as a throwing weapon) using Hammer skill.",
+      "Swinging or throwing a war hammer at iron bars can break them apart, with higher Strength and enchantment improving the odds (swinging in melee has a better chance than throwing)."
     ],
     "merge": false,
     "magicItem": false,
@@ -2167,7 +2168,7 @@
     "summary": "Flexible plastic hose usable as a whip.",
     "effects": [
       "Usable in melee using Whip skill.",
-      "Treated as flimsy when enchantment is below +1 (cannot be shattered by two-handed critical hits, cannot shatter hard/icy targets, and avoids pressure/drop triggers)."
+      "Treated as flimsy when enchantment is below +1, so it avoids pressure and drop triggers and cannot shatter or be shattered by hard hits."
     ],
     "merge": false,
     "magicItem": false,
@@ -2199,11 +2200,11 @@
   {
     "name": "quarterstaff",
     "description": "staff",
-    "summary": "Long wooden staff favored by spellcasters and Monks.",
+    "summary": "Long wooden staff favored by spellcasters and Monks, appearing as a staff when unidentified.",
     "effects": [
       "Two-handed weapon (cannot be wielded while wearing a shield); uses Quarterstaff skill.",
       "Allows spellcasting while wielded even without a free hand or cursed, and grants a small spellcasting success bonus.",
-      "At Skilled or higher skill, has a 2.5% chance (reduced by rust) to shatter an enemy's weapon on a critical hit (dieroll 2)."
+      "At Skilled or higher skill, has a 2.5% chance (reduced if more eroded than the target's weapon) to shatter an enemy's weapon on a critical hit."
     ],
     "merge": false,
     "magicItem": false,
@@ -2235,7 +2236,7 @@
   {
     "name": "aklys",
     "description": "thonged club",
-    "summary": "Iron throwing club attached to a leather thong.",
+    "summary": "Iron throwing club attached to a leather thong, appearing as a thonged club when unidentified.",
     "effects": [
       "Usable in melee or thrown (counts as a throwing weapon) using Club skill.",
       "Tethered: automatically returns to your hand when thrown while wielded (with a limited throwing range of four tiles)."
@@ -2404,7 +2405,7 @@
   {
     "name": "orcish bow",
     "description": "crude bow",
-    "summary": "Crude wooden bow favored by orcs.",
+    "summary": "Crude wooden bow favored by orcs, appearing as a crude bow when unidentified.",
     "effects": [
       "Fires arrows using Bow skill.",
       "Grants +1 multishot for Orcs (and orcish monsters) firing orcish arrows."
@@ -2437,7 +2438,7 @@
   {
     "name": "yumi",
     "description": "long bow",
-    "summary": "Asymmetrical Japanese longbow favored by Samurai.",
+    "summary": "Asymmetrical Japanese longbow favored by Samurai, appearing as a long bow when unidentified.",
     "effects": [
       "Fires arrows using Bow skill.",
       "Grants +1 multishot when firing ya.",
@@ -2475,7 +2476,7 @@
     "effects": [
       "Fires rocks, flint stones, and gems using Sling skill.",
       "Grants +1 multishot for Cave-dwellers and Rangers.",
-      "Treated as flimsy (cannot be shattered by two-handed critical hits, cannot shatter hard/icy targets, and avoids pressure/drop triggers)."
+      "Treated as flimsy, so it avoids pressure and drop triggers and cannot shatter or be shattered by hard hits."
     ],
     "merge": false,
     "magicItem": false,
@@ -7397,7 +7398,7 @@
     "effects": [
       "Apply to light/extinguish; burns forever (radius 3) without consuming fuel (unless wished-for/empty with 0 charges).",
       "Rubbing (#rub) has a 1-in-3 chance per turn (if charged) to release the djinni and convert the lamp into an oil lamp (otherwise 1-in-3 puff of smoke, 1-in-3 nothing).",
-      "Djinni outcome by BUC — Blessed: 80% wish, 5% tame, 5% peaceful, 5% vanishes, 5% hostile; Uncursed: 20% each; Cursed: 5% each except 80% hostile.",
+      "Djinni outcome by BUC \u2014 Blessed: 80% wish, 5% tame, 5% peaceful, 5% vanishes, 5% hostile; Uncursed: 20% each; Cursed: 5% each except 80% hostile.",
       "If cursed, has a 1-in-2 chance to fail to light (1-in-3 of those spills oil for 2d10 turns of slippery hands/gloves)."
     ],
     "merge": false,
@@ -7846,7 +7847,7 @@
     "summary": "Magical mineral figurine that transforms into a living monster when applied.",
     "effects": [
       "Apply in an adjacent direction (cannot use while swallowed) to summon that monster (shatters if genocided or spot is occupied).",
-      "Disposition by BUC — Blessed: 80% tame, 10% peaceful, 10% hostile; Uncursed: 10% tame, 80% peaceful, 10% hostile; Cursed: 10% tame, 10% peaceful, 80% hostile.",
+      "Disposition by BUC \u2014 Blessed: 80% tame, 10% peaceful, 10% hostile; Uncursed: 10% tame, 80% peaceful, 10% hostile; Cursed: 10% tame, 10% peaceful, 80% hostile.",
       "A cursed figurine can spontaneously transform while carried (uncurse/bless to stop the timer)."
     ],
     "merge": false,
@@ -8621,7 +8622,7 @@
     "effects": [
       "Unique invocation relic (cannot be wished for); generates with 3 charges.",
       "Invocation ritual: must be uncursed or blessed and rung (consuming 1 charge) on the vibrating square within 5 turns before reading the Book of the Dead.",
-      "Apply elsewhere (charged) — Blessed: unpunishes you (removes iron ball/chain) and unlocks/opens adjacent doors, containers, and drawbridges; Uncursed: reveals nearby secret doors and traps; Cursed: summons undead around you (all wake nearby monsters).",
+      "Apply elsewhere (charged) \u2014 Blessed: unpunishes you (removes iron ball/chain) and unlocks/opens adjacent doors, containers, and drawbridges; Uncursed: reveals nearby secret doors and traps; Cursed: summons undead around you (all wake nearby monsters).",
       "If swallowed: uncursed/blessed opens your engulfer; if empty (0 charges): acts as a mundane bell and cannot perform the Invocation.",
       "Recharging via scroll of charging: cursed zeroes charges; uncursed adds 1; blessed adds 1d3, capped at 5."
     ],
@@ -8829,7 +8830,7 @@
       "Created by zapping stone to flesh at any ring; breaks vegetarian and vegan conduct when eaten.",
       "Can be worn on a finger (ring slot) with no magical effect, no ring hunger penalty, and without breaking vegan conduct.",
       "Preferred treat (DOGFOOD) for carnivorous pets (restores nutrition, increases tameness, boosts apport; refused by ghouls) and instantly digested by animal engulfers.",
-      "Sink test: \"Several flies buzz around the sink.\" (ring is lost—5% back-up, 19% buried, 76% destroyed)."
+      "Sink test: \"Several flies buzz around the sink.\" (ring is lost\u20145% back-up, 19% buried, 76% destroyed)."
     ],
     "merge": false,
     "magicItem": false,
@@ -10104,7 +10105,7 @@
       "Quaffing heals 8+6d4 HP if blessed, 8+4d4 HP if uncursed, or 8+2d4 HP if cursed, and exercises Constitution. If healed past max HP, max HP rises by 1 (unless cursed).",
       "Quaffing an uncursed or blessed potion also cures blindness and deafness; a blessed potion also cures fatal food poisoning (Sick) and vomiting.",
       "Inhaling its vapors (or pouring it down a sink) restores 1 HP, exercises Constitution, and cures non-physical blindness and deafness if blessed.",
-      "Throwing it at a monster fully heals it without angering it (and cures its blindness if blessed) — except against Pestilence, whose HP it halves instead.",
+      "Throwing it at a monster fully heals it without angering it (and cures its blindness if blessed) \u2014 except against Pestilence, whose HP it halves instead.",
       "Dipping a temporarily poisoned weapon or ammo into it washes off the poison.",
       "Mixing with potions of speed, gain level, or gain energy produces potions of extra healing.",
       "Monsters (except Pestilence) will drink it defensively when wounded."
@@ -10142,7 +10143,7 @@
       "Quaffing heals 16+6d8 HP if blessed, 16+4d8 HP if uncursed, or 16+2d8 HP if cursed, cures blindness, deafness, and hallucination, and exercises Constitution and Strength. If healed past max HP, max HP rises by 5 (blessed) or 2 (uncursed).",
       "Quaffing an uncursed or blessed potion also cures fatal food poisoning (Sick) and vomiting; a blessed potion also heals wounded legs (if unmounted).",
       "Inhaling its vapors (or pouring it down a sink) restores 2 HP, exercises Constitution, and cures non-physical blindness and deafness if uncursed or blessed.",
-      "Throwing it at a monster fully heals it without angering it (and cures its blindness unless cursed) — except against Pestilence, whose HP it halves instead.",
+      "Throwing it at a monster fully heals it without angering it (and cures its blindness unless cursed) \u2014 except against Pestilence, whose HP it halves instead.",
       "Dipping a temporarily poisoned weapon or ammo into it washes off the poison.",
       "Mixing with potions of gain level or gain energy produces potions of full healing. Created by mixing potions of healing with speed, gain level, or gain energy.",
       "Monsters (except Pestilence) will drink it defensively when wounded."
@@ -10386,7 +10387,7 @@
       "Quaffing heals up to 400 HP, cures blindness, deafness, and hallucination regardless of beatitude, and exercises Strength and Constitution. If healed past max HP, max HP increases by 8 (blessed) or 4 (uncursed).",
       "Quaffing an uncursed or blessed potion also cures fatal food poisoning (Sick) and vomiting, and heals wounded legs (blessed also heals a steed's legs when mounted). A blessed potion also restores 1 lost experience level (while lowering your max-reached level by 1).",
       "Inhaling its vapors (or pouring it down a sink) restores 3 HP, cures non-physical blindness and deafness, and exercises Constitution.",
-      "Throwing it at a monster fully heals it and cures its blindness without angering it — except against Pestilence, whose HP it halves instead.",
+      "Throwing it at a monster fully heals it and cures its blindness without angering it \u2014 except against Pestilence, whose HP it halves instead.",
       "Dipping a temporarily poisoned weapon or ammo into it washes off the poison.",
       "Mixing with a potion of gain level or gain energy produces a potion of gain ability. Created by mixing extra healing with gain level or gain energy.",
       "Monsters (except Pestilence) will drink it defensively when wounded."
@@ -10495,7 +10496,7 @@
     "effects": [
       "Quaffing cures hallucination immediately. If blessed, deals 1 HP damage (unless you are a Healer). If uncursed or cursed (unless you are a Healer, who is immune), lowers a random attribute by 3 to 6 points (1 if poison resistant; blocked by fixed ability), deals 1d10 damage (+5 if cursed, or 1 to 2 if poison resistant), and abuses Constitution.",
       "Inhaling its vapors (or pouring it down a sink) deals 5 non-lethal HP damage (down to 1 HP) and abuses Constitution unless you are a Healer.",
-      "Throwing it at a monster halves its HP (if above 2) unless it resists poison or has a disease/pestilence attack — except against Pestilence, whom it fully heals without angering.",
+      "Throwing it at a monster halves its HP (if above 2) unless it resists poison or has a disease/pestilence attack \u2014 except against Pestilence, whom it fully heals without angering.",
       "Dipping an unpoisoned weapon or ammo into it coats it with poison. Cancellation turns it into a potion of fruit juice instead of water.",
       "Dipping a unicorn horn into it turns it into a potion of fruit juice; mixing it with fruit juice turns the fruit juice into sickness.",
       "Pestilence will drink it defensively to heal to full HP and gain +4 max HP (+8 if blessed)."
@@ -11660,7 +11661,7 @@
     "summary": "An Attack spellbook that teaches a lethal death ray identical to a wand of death (randomized spellbook cover when unidentified).",
     "effects": [
       "Takes 82 turns to read; writing with a magic marker has a base ink cost of 70, consuming 35 to 69 charges.",
-      "Casting fires a bouncing death ray 7 to 13 squares like a wand of death, instantly killing living monsters with no saving throw, bouncing off walls and reflection, and having no effect on nonliving monsters, demons, vampiric shifters, or magic-resistant monsters—except hitting Death heals him instead (boosting max HP by 50% and current HP by 150%).",
+      "Casting fires a bouncing death ray 7 to 13 squares like a wand of death, instantly killing living monsters with no saving throw, bouncing off walls and reflection, and having no effect on nonliving monsters, demons, vampiric shifters, or magic-resistant monsters\u2014except hitting Death heals him instead (boosting max HP by 50% and current HP by 150%).",
       "Casting while swallowed kills a susceptible engulfer from the inside; aiming at yourself kills you instantly (triggering life saving if worn) unless you are in a nonliving or demon form."
     ],
     "merge": false,
@@ -11929,7 +11930,7 @@
     "summary": "An Attack spellbook that teaches a life-draining beam (randomized spellbook cover when unidentified).",
     "effects": [
       "Takes 4 turns to read; writing with a magic marker has a base ink cost of 20, consuming 10 to 19 charges.",
-      "Casting fires a beam that drains 1 experience level and one level's worth of current and max HP (adjusted by Intelligence) from hit monsters—killing level 0 monsters or those reduced to 0 HP—unless blocked by drain resistance or magic saving throw.",
+      "Casting fires a beam that drains 1 experience level and one level's worth of current and max HP (adjusted by Intelligence) from hit monsters\u2014killing level 0 monsters or those reduced to 0 HP\u2014unless blocked by drain resistance or magic saving throw.",
       "Drains charges or enchantment from positively charged or enchanted items on the floor along the beam (angering or billing shopkeepers for shop items). Aiming at yourself drains 1 experience level unless you have drain resistance; aiming down hits your steed."
     ],
     "merge": false,
@@ -12771,7 +12772,7 @@
     "summary": "An Escape spellbook that teaches a magical jumping spell (randomized spellbook cover when unidentified).",
     "effects": [
       "Takes 5 turns to read; writing with a magic marker has a base ink cost of 10, consuming 5 to 9 charges.",
-      "Casting lets you jump to a visible, unobstructed tile within squared distance 6 + 3 * skill_level (9 at Unskilled, 12 at Basic, 15 at Skilled, 18 at Expert — up to 4 squares orthogonally or 3 diagonally at Expert); also triggered automatically by #jump if you lack innate jumping.",
+      "Casting lets you jump to a visible, unobstructed tile within squared distance 6 + 3 * skill_level (9 at Unskilled, 12 at Basic, 15 at Skilled, 18 at Expert \u2014 up to 4 squares orthogonally or 3 diagonally at Expert); also triggered automatically by #jump if you lack innate jumping.",
       "Unlike physical jumping, ignores encumbrance, hunger/strength limits, wounded legs, and Knight move restrictions, and can pull you out of pits, webs, lava, or (with consequence) bear traps (taking 1d10 damage and wounding legs)."
     ],
     "merge": false,
@@ -14899,7 +14900,7 @@
     "summary": "A magical gray stone used to identify gems and other stones by rubbing them against it.",
     "effects": [
       "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces.",
-      "Applying it lets you rub another item on it. Rubbing a gem against a blessed touchstone—or an uncursed touchstone as an Archeologist or Gnome—identifies both the touchstone and the gem.",
+      "Applying it lets you rub another item on it. Rubbing a gem against a blessed touchstone\u2014or an uncursed touchstone as an Archeologist or Gnome\u2014identifies both the touchstone and the gem.",
       "Rubbing a non-graystone gem or stone against a cursed touchstone can shatter the rubbed item unless it resists destruction.",
       "Rubbing a non-identifying touchstone leaves colored streaks (for gems, gemstone/mineral rings, wax, wood, gold, silver, or flimsy items) or scratch marks (for glass, gold, silver, and other hard items on non-touchstones). Gold and silver both scratch and leave streaks; cloth polishes it; liquids wet it."
     ],
