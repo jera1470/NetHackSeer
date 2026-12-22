@@ -9,11 +9,13 @@ data class ObjectTable(
     val title: String,
     val headers: List<String>,
     val rows: List<List<String>>,
-    val note: String? = null
+    val note: String? = null,
+    val matchEffect: String? = null
 )
 
 data class ObjectFormula(
     val label: String,
     val expression: String,
-    val note: String? = null
+    val note: String? = null,
+    val matchEffect: String? = null
 )

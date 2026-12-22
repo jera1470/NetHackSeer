@@ -5,6 +5,7 @@
       "tables": [
         {
           "title": "Djinni Outcome by Beatitude",
+          "matchEffect": "djinni",
           "headers": ["Outcome", "Message", "Blessed", "Uncursed", "Cursed"],
           "rows": [
             ["Grants one wish", "I am in your debt. I will grant one wish!", "80%", "20%", "5%"],

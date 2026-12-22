@@ -88,7 +88,8 @@ object ObjectReferenceLoader {
             rows = obj.getJSONArray("rows").let { rowsArr ->
                 List(rowsArr.length()) { i -> rowsArr.getJSONArray(i).toStringList() }
             },
-            note = obj.optNullableString("note")
+            note = obj.optNullableString("note"),
+            matchEffect = obj.optNullableString("matchEffect")
         )
     }
 
@@ -96,7 +97,8 @@ object ObjectReferenceLoader {
         return ObjectFormula(
             label = obj.getString("label"),
             expression = obj.getString("expression"),
-            note = obj.optNullableString("note")
+            note = obj.optNullableString("note"),
+            matchEffect = obj.optNullableString("matchEffect")
         )
     }
 

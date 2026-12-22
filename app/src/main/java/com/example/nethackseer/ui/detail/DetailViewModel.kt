@@ -7,6 +7,7 @@ import androidx.lifecycle.createSavedStateHandle
 import androidx.lifecycle.viewModelScope
 import androidx.lifecycle.viewmodel.CreationExtras
 import com.example.nethackseer.data.NetHackRepository
+import com.example.nethackseer.data.local.ObjectReferenceLoader
 import com.example.nethackseer.data.local.entity.ArtifactEntity
 import com.example.nethackseer.data.local.entity.DungeonFeatureEntity
 import com.example.nethackseer.data.local.entity.ItemEntity
@@ -14,6 +15,7 @@ import com.example.nethackseer.data.local.entity.MonsterEntity
 import com.example.nethackseer.data.local.entity.PropertyEntity
 import com.example.nethackseer.data.local.entity.RoleEntity
 import com.example.nethackseer.data.local.extensions.*
+import com.example.nethackseer.data.model.ObjectReferenceData
 import com.example.nethackseer.ui.utils.formatArtifactProperty
 import com.example.nethackseer.ui.utils.formatItemProperty
 import com.example.nethackseer.ui.utils.getSymbolDisplayName
@@ -78,7 +80,10 @@ data class ItemDetails(
     val spellLevel: Int? = null,
     val zapDirectionText: String? = null,
     val conferredProperties: List<String> = emptyList(),
-    val capabilities: List<String> = emptyList()
+    val capabilities: List<String> = emptyList(),
+    val summary: String = "",
+    val effects: List<String> = emptyList(),
+    val referenceData: ObjectReferenceData? = null
 )
 
 data class ArtifactDetails(
@@ -142,6 +147,7 @@ sealed class EntityUiState {
 class DetailViewModel(
     savedStateHandle: SavedStateHandle,
     private val repository: NetHackRepository,
+    private val referenceDataProvider: (String) -> ObjectReferenceData? = { null }
 ) : ViewModel() {
 
     private val entityId: String = savedStateHandle.get<String>("entityId") ?: "Unknown"
@@ -498,7 +504,14 @@ class DetailViewModel(
             spellLevel = if (item.spellLevel > 0) item.spellLevel else null,
             zapDirectionText = zapDirectionText,
             conferredProperties = conferredProperties,
-            capabilities = capabilities
+            capabilities = capabilities,
+            summary = item.summary.orEmpty(),
+            effects = if (item.effects.isNotBlank()) {
+                item.effects.split("|").map { it.trim() }.filter { it.isNotEmpty() }
+            } else {
+                emptyList()
+            },
+            referenceData = referenceDataProvider(item.name)
         )
     }
 
@@ -697,7 +710,11 @@ class DetailViewModel(
                     extras: CreationExtras
                 ): T {
                     val savedStateHandle = extras.createSavedStateHandle()
-                    return DetailViewModel(savedStateHandle, repository) as T
+                    val app = extras[ViewModelProvider.AndroidViewModelFactory.APPLICATION_KEY]
+                    val provider: (String) -> ObjectReferenceData? = { name ->
+                        app?.let { ObjectReferenceLoader.getForItem(it, name) }
+                    }
+                    return DetailViewModel(savedStateHandle, repository, provider) as T
                 }
             }
     }
