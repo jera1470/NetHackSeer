@@ -13855,7 +13855,7 @@
     "name": "dilithium crystal",
     "description": "white",
     "effects": [
-      "Does not generate randomly on shallow levels; only becomes eligible to spawn at ledger level 27 or deeper, with its relative probability adjusted by depth.",
+      "Does not generate randomly on shallow levels; only becomes eligible to spawn at dungeon level 27 or deeper, with its relative probability adjusted by depth.",
       "Too soft to engrave permanently; using it to engrave writes in the dust."
     ],
     "merge": true,
@@ -13887,7 +13887,7 @@
     "name": "diamond",
     "description": "white",
     "effects": [
-      "Does not generate randomly on shallow levels; only becomes eligible to spawn at ledger level 24 or deeper, with its relative probability adjusted by depth.",
+      "Does not generate randomly on shallow levels; only becomes eligible to spawn at dungeon level 24 or deeper, with its relative probability adjusted by depth.",
       "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces."
     ],
     "merge": true,
@@ -13919,7 +13919,7 @@
     "name": "ruby",
     "description": "red",
     "effects": [
-      "Does not generate randomly on shallow levels; only becomes eligible to spawn at ledger level 21 or deeper, with its relative probability adjusted by depth.",
+      "Does not generate randomly on shallow levels; only becomes eligible to spawn at dungeon level 21 or deeper, with its relative probability adjusted by depth.",
       "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces."
     ],
     "merge": true,
@@ -13951,7 +13951,7 @@
     "name": "jacinth",
     "description": "orange",
     "effects": [
-      "Does not generate randomly on shallow levels; only becomes eligible to spawn at ledger level 18 or deeper, with its relative probability adjusted by depth.",
+      "Does not generate randomly on shallow levels; only becomes eligible to spawn at dungeon level 18 or deeper, with its relative probability adjusted by depth.",
       "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces."
     ],
     "merge": true,
@@ -13983,7 +13983,7 @@
     "name": "sapphire",
     "description": "blue",
     "effects": [
-      "Does not generate randomly on shallow levels; only becomes eligible to spawn at ledger level 15 or deeper, with its relative probability adjusted by depth.",
+      "Does not generate randomly on shallow levels; only becomes eligible to spawn at dungeon level 15 or deeper, with its relative probability adjusted by depth.",
       "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces."
     ],
     "merge": true,
@@ -14015,7 +14015,7 @@
     "name": "black opal",
     "description": "black",
     "effects": [
-      "Does not generate randomly on shallow levels; only becomes eligible to spawn at ledger level 12 or deeper, with its relative probability adjusted by depth.",
+      "Does not generate randomly on shallow levels; only becomes eligible to spawn at dungeon level 12 or deeper, with its relative probability adjusted by depth.",
       "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces."
     ],
     "merge": true,
@@ -14047,7 +14047,7 @@
     "name": "emerald",
     "description": "green",
     "effects": [
-      "Does not generate randomly on shallow levels; only becomes eligible to spawn at ledger level 9 or deeper, with its relative probability adjusted by depth.",
+      "Does not generate randomly on shallow levels; only becomes eligible to spawn at dungeon level 9 or deeper, with its relative probability adjusted by depth.",
       "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces."
     ],
     "merge": true,
@@ -14079,7 +14079,7 @@
     "name": "turquoise",
     "description": "green",
     "effects": [
-      "Does not generate randomly on shallow levels; only becomes eligible to spawn at ledger level 6 or deeper, with its relative probability adjusted by depth.",
+      "Does not generate randomly on shallow levels; only becomes eligible to spawn at dungeon level 6 or deeper, with its relative probability adjusted by depth.",
       "Color is randomized each game between green (50%) and blue (50%).",
       "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces."
     ],
@@ -14112,7 +14112,7 @@
     "name": "citrine",
     "description": "yellow",
     "effects": [
-      "Does not generate randomly on shallow levels; only becomes eligible to spawn at ledger level 3 or deeper, with its relative probability adjusted by depth.",
+      "Does not generate randomly on shallow levels; only becomes eligible to spawn at dungeon level 3 or deeper, with its relative probability adjusted by depth.",
       "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces."
     ],
     "merge": true,
@@ -14363,7 +14363,7 @@
     "description": "violet",
     "effects": [
       "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces.",
-      "Dipping it into a potion of booze neutralizes the potion into a potion of fruit juice (splitting off one if dipped into a stack), resetting its blessed status to unblessed and matching the amethyst's cursed status while leaving dilution unchanged."
+      "Dipping it into a potion of booze neutralizes the potion into a potion of fruit juice (splitting off one if dipped into a stack), resetting its blessed status to uncursed and matching the amethyst's cursed status while leaving dilution unchanged."
     ],
     "merge": true,
     "magicItem": false,
@@ -14828,7 +14828,7 @@
   {
     "name": "luckstone",
     "description": "gray",
-    "summary": "A magical gray stone that alters your extra Luck and controls whether good or bad Luck times out while carried.",
+    "summary": "Magical gray stone that alters your extra Luck and controls whether good or bad Luck times out while carried.",
     "effects": [
       "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces.",
       "While carried, grants +3 extra Luck if you have more blessed/uncursed luck-conferring items (including luckstones) than cursed ones, or -3 if cursed ones outnumber them (blessed counts as positive, cursed as negative).",
@@ -14863,7 +14863,7 @@
   {
     "name": "loadstone",
     "description": "gray",
-    "summary": "An extremely heavy gray stone that always generates cursed and cannot be dropped or thrown until uncursed.",
+    "summary": "Extremely heavy gray stone that always generates cursed and cannot be dropped or thrown until uncursed.",
     "effects": [
       "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces.",
       "Always generates cursed when randomly created, and weighs 500.",
@@ -14898,7 +14898,7 @@
   {
     "name": "touchstone",
     "description": "gray",
-    "summary": "A magical gray stone used to identify gems and other stones by rubbing them against it.",
+    "summary": "Magical gray stone used to identify gems and other stones by rubbing them against it.",
     "effects": [
       "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces.",
       "Applying it lets you rub another item on it. Rubbing a gem against a blessed touchstone\u2014or an uncursed touchstone as an Archeologist or Gnome\u2014identifies both the touchstone and the gem.",
@@ -14933,7 +14933,7 @@
   {
     "name": "flint",
     "description": "gray",
-    "summary": "A hard gray stone suited for use as sling ammunition, dealing 1d6/1d6 damage.",
+    "summary": "Hard gray stone suited for use as sling ammunition, dealing 1d6/1d6 damage.",
     "effects": [
       "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces.",
       "When known, it can be auto-selected as sling ammo and is half as likely to break when thrown.",
@@ -14968,7 +14968,7 @@
   {
     "name": "rock",
     "description": null,
-    "summary": "A common ordinary stone used primarily as sling ammunition, dealing 1d3/1d3 damage.",
+    "summary": "Common stone used primarily as sling ammunition, dealing 1d3/1d3 damage.",
     "effects": [
       "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces.",
       "Generates in stacks of 6 to 11 when randomly created.",
@@ -15002,7 +15002,7 @@
   {
     "name": "boulder",
     "description": null,
-    "summary": "A massive pushable rock obstacle that blocks movement, interacts with traps and pools, and is central to Sokoban.",
+    "summary": "Massive pushable rock obstacle that blocks movement, interacts with traps and pools, and is central to Sokoban.",
     "effects": [
       "Too large to engrave with and cannot be wielded normally as a weapon. It blocks normal movement unless you push it, or bypass it while phasing or non-solid outside Sokoban.",
       "When not riding, you can squeeze onto a boulder's space (without pushing it) if you are in a very small form or carrying extremely little weight, and rock-throwing forms such as giants can step over it instead (provided they are not squeezing diagonally between two obstructions). You can do this intentionally by moving onto it without picking up, or automatically when pushing fails and a small opening allows you to slip through. Doing this inside Sokoban is allowed, but it counts as cheating the puzzle and inflicts a Luck penalty each time.",
@@ -15039,10 +15039,10 @@
   {
     "name": "heavy iron ball",
     "description": null,
-    "summary": "A heavy iron ball typically chained to you as punishment, capable of dealing heavy damage and breaking iron bars.",
+    "summary": "Heavy iron ball typically chained to you as punishment, capable of dealing heavy damage and breaking iron bars.",
     "effects": [
       "Too large to engrave with and cannot be wielded normally as a weapon.",
-      "Most commonly created by punishment, such as reading a cursed scroll of punishment or angering a god, which chains the ball to you until you unlock, break, or otherwise remove it. If you are punished while in an amorphous, whirly, or unsolid form, the ball and chain appear and immediately fall away instead of attaching.",
+      "Most commonly created by punishment, such as reading a scroll of punishment or angering a god, which chains the ball to you until you unlock, break, or otherwise remove it. If you are punished while in an amorphous, whirly, or unsolid form, the ball and chain appear and immediately fall away instead of attaching.",
       "Getting punished again with a scroll of punishment while already punished makes the ball even heavier, increasing the penalty more if the scroll is cursed. A heavier ball also hits harder, though its total damage cannot exceed 25.",
       "Bashing or throwing the ball at a creature deals 1d25 damage and exercises Strength, while landing a hit also exercises Dexterity. Higher Strength lets you throw it farther, though its weight shortens the range, an attached ball can never be thrown very far, and being engulfed or grabbed limits you to throwing it to an adjacent square.",
       "Swinging or throwing a heavy iron ball at iron bars can break them apart. Swinging it in melee gives a better chance than throwing it, and both greater Strength and a heavier ball improve the odds.",
@@ -15078,7 +15078,7 @@
   {
     "name": "iron chain",
     "description": null,
-    "summary": "An iron chain that tethers a punished player to a heavy iron ball and can also be found as debris.",
+    "summary": "Iron chain that tethers a punished player to a heavy iron ball and can also be found as debris.",
     "effects": [
       "Cannot be used to engrave or wielded normally as a weapon.",
       "While you are punished, the chain links you to your heavy iron ball. It stays on the floor under or next to you rather than in your inventory, restricting how far you can move until you are freed.",
