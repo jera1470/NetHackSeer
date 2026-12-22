@@ -11,6 +11,8 @@ data class ItemEntity(
     @PrimaryKey
     val name: String,
     val description: String? = null, // unidentified name of the object
+    val summary: String? = null, // verbose description of the item
+    val effects: String = "", // pipe-delimited item effects, uses, and hardcoded behaviors
 
     val merge: Boolean, // can be stacked together if entirely the same
     val magicItem: Boolean, // important for polypiling
@@ -29,9 +31,8 @@ data class ItemEntity(
     val delay: Int, // turns to put on or off armor, or turns to read a spellbook
     val weight: Int,
     val value: Int,
-    // TODO: any damage bonuses are located in weapon.c for specific weapons, need to implement
-    val smallDamage: Int, // 1d(smallDamage)
-    val largeDamage: Int, // 1d(largeDamage)
+    val smallDamage: String, // dice expression vs small monsters (e.g. "1d8", "1d4+1")
+    val largeDamage: String, // dice expression vs large monsters (e.g. "1d12", "3d4")
 
     val ac: Int,
     val hitBonus: Int,

@@ -59,7 +59,6 @@ data class SearchResultItem(
  * @param placeholderText Placeholder text shown when query is empty
  * @param content Slot for rendering live search results inside expanded overlay
  */
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun HackneySearchBar(
     query: String,

@@ -64,8 +64,8 @@ class DetailViewModelTest {
             subCategory = "P_BROAD_SWORD",
             weight = 40,
             value = 15,
-            smallDamage = 8,
-            largeDamage = 12,
+            smallDamage = "1d8",
+            largeDamage = "1d12",
             property = "SEARCHING",
             magicItem = false,
             charge = false

@@ -33,7 +33,7 @@ import java.io.IOException
         DungeonFeatureEntity::class,
         RoleEntity::class
     ],
-    version = 12,
+    version = 14,
     exportSchema = true
 )
 @TypeConverters(Converters::class)
@@ -192,9 +192,19 @@ abstract class AppDatabase : RoomDatabase() {
             for (i in 0 until jsonArray.length()) {
                 val jsonObject = jsonArray.getJSONObject(i)
 
+                val effectsArray = jsonObject.optJSONArray("effects")
+                val effectsList = mutableListOf<String>()
+                if (effectsArray != null) {
+                    for (j in 0 until effectsArray.length()) {
+                        effectsList.add(effectsArray.getString(j))
+                    }
+                }
+
                 val itemEntity = ItemEntity(
                     name = jsonObject.getString("name"),
                     description = if (jsonObject.isNull("description")) null else jsonObject.optString("description"),
+                    summary = if (!jsonObject.has("summary") || jsonObject.isNull("summary")) null else jsonObject.getString("summary"),
+                    effects = effectsList.joinToString("|"),
                     merge = jsonObject.getBoolean("merge"),
                     magicItem = jsonObject.getBoolean("magicItem"),
                     charge = jsonObject.getBoolean("charge"),
@@ -211,8 +221,8 @@ abstract class AppDatabase : RoomDatabase() {
                     delay = jsonObject.getInt("delay"),
                     weight = jsonObject.getInt("weight"),
                     value = jsonObject.getInt("value"),
-                    smallDamage = jsonObject.getInt("smallDamage"),
-                    largeDamage = jsonObject.getInt("largeDamage"),
+                    smallDamage = jsonObject.getString("smallDamage"),
+                    largeDamage = jsonObject.getString("largeDamage"),
                     ac = jsonObject.getInt("ac"),
                     hitBonus = jsonObject.getInt("hitBonus"),
                     magicCancellation = jsonObject.getInt("magicCancellation"),

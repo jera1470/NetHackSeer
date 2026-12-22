@@ -74,6 +74,17 @@ class AssetJsonValidationTest {
             assertTrue("Item entry should have name", obj.has("name") && !obj["name"].asString.isNullOrBlank())
             assertTrue("Item entry should have symbol", obj.has("symbol"))
             assertTrue("Item entry should have description", obj.has("description"))
+            assertTrue("Item entry should have smallDamage", obj.has("smallDamage") && !obj["smallDamage"].asString.isNullOrBlank())
+            assertTrue("Item entry should have largeDamage", obj.has("largeDamage") && !obj["largeDamage"].asString.isNullOrBlank())
+            if (obj.has("summary") && !obj["summary"].isJsonNull) {
+                assertTrue("Item summary should not be blank", !obj["summary"].asString.isNullOrBlank())
+            }
+            if (obj.has("effects") && !obj["effects"].isJsonNull) {
+                assertTrue("Item effects should be a JSON array", obj["effects"].isJsonArray)
+                for (effect in obj["effects"].asJsonArray) {
+                    assertTrue("Item effect entry should not be blank", !effect.asString.isNullOrBlank())
+                }
+            }
         }
     }
 
