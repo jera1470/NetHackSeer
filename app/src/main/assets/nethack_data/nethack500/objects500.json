@@ -7021,7 +7021,7 @@
   {
     "name": "sack",
     "description": "bag",
-    "summary": "Lightweight cloth container for carrying items (appears as a bag until identified).",
+    "summary": "Lightweight cloth container for carrying items, appearing as a bag when unidentified.",
     "effects": [
       "Container (apply or #loot to open; cannot hold boxes, chests, ice boxes, boulders, or large statues).",
       "Not waterproof and can burn in fire."
@@ -7054,7 +7054,7 @@
   {
     "name": "oilskin sack",
     "description": "bag",
-    "summary": "Waterproof cloth container that keeps contents dry unless cursed (appears as a bag until identified).",
+    "summary": "Waterproof cloth container that keeps contents dry unless cursed, appearing as a bag when unidentified.",
     "effects": [
       "Container (apply or #loot to open; cannot hold boxes, chests, ice boxes, boulders, or large statues).",
       "Waterproof unless cursed (1-in-3 chance water leaks in when cursed); auto-identifies when it blocks water.",
@@ -7088,7 +7088,7 @@
   {
     "name": "bag of holding",
     "description": "bag",
-    "summary": "Magical container that reduces the weight of carried contents (appears as a bag until identified).",
+    "summary": "Magical container that reduces the weight of carried contents, appearing as a bag when unidentified.",
     "effects": [
       "Container (apply or #loot to open; cannot hold boxes, chests, ice boxes, boulders, or large statues).",
       "Modifies contents' weight: 1/4 when blessed (rounded up), 1/2 when uncursed (rounded up), or 2x when cursed.",
@@ -7124,11 +7124,11 @@
   {
     "name": "bag of tricks",
     "description": "bag",
-    "summary": "Magical bag that summons hostile monsters when applied or looted (appears as a bag until identified).",
+    "summary": "Magical bag that summons hostile monsters when applied or looted, appearing as a bag when unidentified.",
     "effects": [
       "Generates with 3-20 charges.",
       "Applying or looting it consumes 1 charge and summons a random monster (1-in-23 chance to summon 2-8 monsters); auto-identifies if a summoned monster is seen or sensed.",
-      "Recharging via scroll of charging: cursed empties charges; uncursed adds 2-6; blessed adds 6-15 (if <= 10 charges) or 6-10 (if > 10), capped at 50.",
+      "Recharging via scroll of charging: cursed zeroes charges; uncursed adds 2-6; blessed adds 6-15 (if <= 10 charges) or 6-10 (if > 10), capped at 50.",
       "Causes a magical explosion if placed inside a bag of holding while it has charges."
     ],
     "merge": false,
@@ -7159,10 +7159,10 @@
   {
     "name": "skeleton key",
     "description": "key",
-    "summary": "Iron key used to lock or unlock doors, boxes, and chests (appears as a key until identified).",
+    "summary": "Iron key used to lock or unlock doors, boxes, and chests, appearing as a key when unidentified.",
     "effects": [
       "Apply to lock or unlock adjacent doors and containers.",
-      "Success chance per turn: (70 + Dex)% on doors; (75 + Dex)% on boxes/chests (halved if the container is cursed)."
+      "Success chance per turn: 70% plus Dexterity on doors; 75% plus Dexterity on boxes/chests (halved if the container is cursed)."
     ],
     "merge": false,
     "magicItem": false,
@@ -7195,7 +7195,7 @@
     "summary": "Thieving tool used to pick locks on doors, boxes, and chests.",
     "effects": [
       "Apply to lock or unlock adjacent doors and containers.",
-      "Success chance per turn: (3 * Dex)% on doors (+30% for Rogues); (4 * Dex)% on boxes/chests (+25% for Rogues, halved if the container is cursed)."
+      "Success chance per turn: 3% per point of Dexterity on doors (+30% for Rogues); 4% per point of Dexterity on boxes/chests (+25% for Rogues, halved if the container is cursed)."
     ],
     "merge": false,
     "magicItem": false,
@@ -7228,7 +7228,7 @@
     "summary": "Plastic card that can slip open simple locks on doors, boxes, and chests.",
     "effects": [
       "Apply to unlock (cannot lock) adjacent doors and containers; can also be read for bank flavor text.",
-      "Success chance per turn: (2 * Dex)% on doors (+20% for Rogues); (Dex)% on boxes/chests (+20% for Rogues, halved if the container is cursed)."
+      "Success chance per turn: 2% per point of Dexterity on doors (+20% for Rogues); 1% per point of Dexterity on boxes/chests (+20% for Rogues, halved if the container is cursed)."
     ],
     "merge": false,
     "magicItem": false,
@@ -7258,7 +7258,7 @@
   {
     "name": "tallow candle",
     "description": "candle",
-    "summary": "Short-burning candle that provides light and can fuel the Candelabrum of Invocation (appears as a candle until identified).",
+    "summary": "Short-burning candle that provides light and can fuel the Candelabrum of Invocation, appearing as a candle when unidentified.",
     "effects": [
       "Apply to light or extinguish; burns for 200 turns (warns at 75 turns remaining).",
       "Light radius scales with stack size: 1-3 candles = radius 2, 4-8 = radius 3, 9-15 = radius 4.",
@@ -7292,7 +7292,7 @@
   {
     "name": "wax candle",
     "description": "candle",
-    "summary": "Long-burning candle that provides light and can fuel the Candelabrum of Invocation (appears as a candle until identified).",
+    "summary": "Long-burning candle that provides light and can fuel the Candelabrum of Invocation, appearing as a candle when unidentified.",
     "effects": [
       "Apply to light or extinguish; burns for 400 turns (warns at 75 turns remaining).",
       "Light radius scales with stack size: 1-3 candles = radius 2, 4-8 = radius 3, 9-15 = radius 4.",
@@ -7360,7 +7360,7 @@
   {
     "name": "oil lamp",
     "description": "lamp",
-    "summary": "Refillable light source that illuminates a 3-tile radius (appears as a lamp until identified).",
+    "summary": "Refillable light source that illuminates a 3-tile radius, appearing as a lamp when unidentified.",
     "effects": [
       "Apply to light/extinguish; generates with 1000-1499 turns of oil (radius 3; warns at 150, 100, 50, and 25 turns).",
       "Can be refilled with a potion of oil; cannot be used underwater.",
@@ -7395,7 +7395,7 @@
   {
     "name": "magic lamp",
     "description": "lamp",
-    "summary": "Infinite-burning lamp containing a djinni that may grant a wish when rubbed (appears as a lamp until identified).",
+    "summary": "Infinite-burning lamp containing a djinni that may grant a wish when rubbed, appearing as a lamp when unidentified.",
     "effects": [
       "Apply to light/extinguish; burns forever (radius 3) without consuming fuel (unless wished-for/empty with 0 charges).",
       "Rubbing (#rub) has a 1-in-3 chance per turn (if charged) to release the djinni and convert the lamp into an oil lamp (otherwise 1-in-3 puff of smoke, 1-in-3 nothing).",
@@ -7434,7 +7434,7 @@
     "effects": [
       "Generates with 30-99 charges; cannot be used underwater.",
       "Apply in a direction to fire a blinding flash (aiming at yourself or firing while cursed with 1-in-2 odds flashes you instead).",
-      "Recharging via scroll of charging: cursed empties charges; uncursed adds 10-20 (min 50); blessed adds 15-30 (min 50/75), capped at 127.",
+      "Recharging via scroll of charging: cursed zeroes charges; uncursed adds 10-20 (min 50); blessed adds 15-30 (min 50/75), capped at 127.",
       "Fragile: can break if thrown or kicked."
     ],
     "merge": false,
@@ -7465,7 +7465,7 @@
   {
     "name": "mirror",
     "description": "looking glass",
-    "summary": "Fragile glass mirror that frightens animals and reflects gaze attacks back at monsters (appears as a looking glass until identified).",
+    "summary": "Fragile glass mirror that frightens animals and reflects gaze attacks back at monsters, appearing as a looking glass when unidentified.",
     "effects": [
       "Apply at a monster: petrifies Medusa, paralyzes floating eyes, confuses umber hulks, is stolen by nymphs/incubi/succubi, and frightens non-humanoid animals (80% chance).",
       "Apply at yourself: paralyzes you if polymorphed into a floating eye (unless Free Action) or confuses you as an umber hulk.",
@@ -7499,10 +7499,10 @@
   {
     "name": "crystal ball",
     "description": "glass orb",
-    "summary": "Magical scrying orb that locates objects, monsters, or dungeon features by symbol (appears as a glass orb until identified).",
+    "summary": "Magical scrying orb that locates objects, monsters, or dungeon features by symbol, appearing as a glass orb when unidentified.",
     "effects": [
       "Generates with 3-7 charges; cannot be used while Blind.",
-      "Backfire check when charged: if cursed or rnd(oops) > Int (oops = 16 blessed, 20 uncursed, 8 quest artifact), consumes 1 charge and triggers a random mishap (1-in-4 if blessed/artifact, 1-in-5 otherwise): comprehension failure, confusion, blindness (unless blind-resistant), hallucination (each for rnd(100 - 3 * Int) turns), or explosion (unblessed non-artifacts only: destroys ball for 1d30 physical damage).",
+      "Backfire check when charged: if cursed, or on a failed Intelligence check (harder when uncursed, easier when blessed, easiest for a quest artifact), consumes 1 charge and triggers a random mishap (1-in-4 if blessed/artifact, 1-in-5 otherwise): comprehension failure, confusion, blindness (unless blind-resistant), hallucination (duration decreases with higher Intelligence), or explosion (unblessed non-artifacts only: destroys ball for up to 30 physical damage).",
       "Scrying: consumes 1 charge, immobilizes you for 1d10 turns, and prompts for a symbol to detect matching dungeon furniture, object class (or boulders), monster class (including mimics), or traps (^).",
       "If no matching targets exist, prints \"The vision is unclear.\" (1-in-100 chance to see the Wizard of Yendor gazing back); unrecognized symbols show a random level rumor.",
       "When hallucinating: consumes 1 charge and immobilizes you for 1d4 turns with psychedelic visions without scrying.",
@@ -7814,7 +7814,7 @@
     "effects": [
       "Generates with 5-25 charges.",
       "Apply to grease an item (except coins) or coat your hands/gloves (5-15 turns of slippery fingers); greased items resist water/rust and aid escaping grabs when applied to specific armor.",
-      "If already slippery, or 1-in-2 when cursed/Fumbling, applying drops the can; cursing an item application also coats hands/gloves for 10-15 turns.",
+      "If already slippery, or 1-in-2 when cursed/Fumbling, applying drops the can; applying it to an item while cursed also coats hands/gloves for 10-15 turns.",
       "Recharging via scroll of charging: cursed zeroes charges; uncursed adds 2-6; blessed adds 6-15 (<= 10) or 6-10 (> 10), capped at 50."
     ],
     "merge": false,
@@ -7918,7 +7918,7 @@
     "summary": "Explosive iron mine that can be armed as a trap to blast targets and create a pit.",
     "effects": [
       "Apply on a clear floor square to arm it (2-5 turns based on Dex, doubled if Blind; unskilled riders risk setting it off immediately).",
-      "When triggered: deals 1d16 physical damage (quartered to (dmg + 3)/4 if wearing iron shoes), wounds both legs for 41-75 turns, and blasts open a pit.",
+      "When triggered: deals up to 16 physical damage (quartered, rounded up, if wearing iron shoes), wounds both legs for 41-75 turns, and blasts open a pit.",
       "Levitating or Flying creatures can still accidentally trigger it via air currents (1-in-3 if unseen, 1-in-3 if seen)."
     ],
     "merge": false,
@@ -7984,11 +7984,11 @@
   {
     "name": "tin whistle",
     "description": "whistle",
-    "summary": "Mundane whistle that wakes nearby monsters and calls tame pets toward you (appears as a whistle until identified).",
+    "summary": "Mundane whistle that wakes nearby monsters and calls tame pets toward you, appearing as a whistle when unidentified.",
     "effects": [
       "Requires ability to blow (blocked if Strangled, Breathless, or headless); underwater it only blows bubbles.",
-      "Apply to wake sleeping/meditating monsters (without angering them; leaves frozen/paralyzed monsters asleep) within squared distance < XP level * 20.",
-      "Also calls tame pets within squared distance < XP level * 20 toward you and clears their fleeing state.",
+      "Apply to wake sleeping/meditating monsters (without angering them; leaves frozen/paralyzed monsters asleep) within a radius that grows with XP level.",
+      "Also calls tame pets within a radius that grows with XP level toward you and clears their fleeing state.",
       "If cursed, immediately summons the Vault Guard if you are inside a vault with no active guard."
     ],
     "merge": false,
@@ -8019,11 +8019,11 @@
   {
     "name": "magic whistle",
     "description": "whistle",
-    "summary": "Magical whistle that teleports all your tame pets on the level to you (appears as a whistle until identified).",
+    "summary": "Magical whistle that teleports all your tame pets on the level to you, appearing as a whistle when unidentified.",
     "effects": [
       "Requires ability to blow (works underwater at a higher pitch; blocked by level stasis).",
       "Apply to teleport all tame pets on the level (except your steed) to adjacent squares, freeing them from pits, webs, and bear traps and revealing hidden/mimicking pets (auto-identifies).",
-      "If cursed, 1-in-2 chance to fail and instead emit a hum that wakes nearby monsters/calls pets within squared distance < XP level * 20, with a 1-in-2 chance of teleporting you to a random pet (if teleport is allowed)."
+      "If cursed, 1-in-2 chance to fail and instead emit a hum that wakes nearby monsters/calls pets within a radius that grows with XP level, with a 1-in-2 chance of teleporting you to a random pet (if teleport is allowed)."
     ],
     "merge": false,
     "magicItem": true,
@@ -8053,10 +8053,10 @@
   {
     "name": "wooden flute",
     "description": "flute",
-    "summary": "Wooden wind instrument that can pacify nearby snakes and play tunes (appears as a flute until identified).",
+    "summary": "Wooden wind instrument that can pacify nearby snakes and play tunes, appearing as a flute when unidentified.",
     "effects": [
       "Requires ability to blow; cannot be played underwater.",
-      "Apply to improvise (2 turns): if not Stunned or Confused and rn2(Dex) + XP level > 25, trills and pacifies snakes within squared distance < XP level * 3.",
+      "Apply to improvise (2 turns): if not Stunned or Confused and a Dexterity/level check succeeds, trills and pacifies nearby snakes (range grows with XP level).",
       "Can play a 5-note tune (A-G) to open the Castle drawbridge."
     ],
     "merge": false,
@@ -8087,10 +8087,10 @@
   {
     "name": "magic flute",
     "description": "flute",
-    "summary": "Magical flute that puts nearby monsters to sleep when improvised (appears as a flute until identified).",
+    "summary": "Magical flute that puts nearby monsters to sleep when improvised, appearing as a flute when unidentified.",
     "effects": [
       "Generates with 4-8 charges; requires ability to blow and cannot be played underwater.",
-      "Apply to improvise (2 turns): if charged and not Stunned/Confused, consumes 1 charge and puts monsters within squared distance < XP level * 5 to sleep for 10d10 turns (subject to sleep resistance).",
+      "Apply to improvise (2 turns): if charged and not Stunned/Confused, consumes 1 charge and puts monsters within a radius that grows with XP level to sleep for 10 to 100 turns (subject to sleep resistance).",
       "When empty (0 charges) or while Stunned/Confused, plays as a mundane wooden flute instead.",
       "Can play a 5-note tune (A-G) to open the Castle drawbridge.",
       "Recharging via scroll of charging: cursed zeroes charges; uncursed adds 1d4; blessed adds 2d4, capped at 20."
@@ -8123,10 +8123,10 @@
   {
     "name": "tooled horn",
     "description": "horn",
-    "summary": "Loud bone horn that wakes and frightens nearby monsters (appears as a horn until identified).",
+    "summary": "Loud bone horn that wakes and frightens nearby monsters, appearing as a horn when unidentified.",
     "effects": [
       "Requires ability to blow; cannot be played underwater.",
-      "Apply to improvise (2 turns): if not Stunned or Confused, wakes monsters within squared distance < XP level * 30 and frightens those within < XP level * 10.",
+      "Apply to improvise (2 turns): if not Stunned or Confused, wakes monsters within a wide radius and frightens those within a closer radius (both grow with XP level).",
       "Can play a 5-note tune (A-G) to open the Castle drawbridge."
     ],
     "merge": false,
@@ -8157,7 +8157,7 @@
   {
     "name": "frost horn",
     "description": "horn",
-    "summary": "Magical horn that blasts a ray of cold when improvised (appears as a horn until identified).",
+    "summary": "Magical horn that blasts a ray of cold when improvised, appearing as a horn when unidentified.",
     "effects": [
       "Generates with 4-8 charges; requires ability to blow and cannot be played underwater.",
       "Apply to improvise (2 turns): if charged and not Stunned/Confused, consumes 1 charge, fires a cold ray (6d6 base, range 6-11) in the chosen direction, and auto-identifies (aiming at yourself deals 12d6 cold damage unless Cold Resistant).",
@@ -8193,7 +8193,7 @@
   {
     "name": "fire horn",
     "description": "horn",
-    "summary": "Magical horn that blasts a ray of fire when improvised (appears as a horn until identified).",
+    "summary": "Magical horn that blasts a ray of fire when improvised, appearing as a horn when unidentified.",
     "effects": [
       "Generates with 4-8 charges; requires ability to blow and cannot be played underwater.",
       "Apply to improvise (2 turns): if charged and not Stunned/Confused, consumes 1 charge, fires a fire ray (6d6 base, range 6-11) in the chosen direction, and auto-identifies (aiming at yourself deals 12d6 fire damage unless Fire Resistant and can burn items).",
@@ -8229,7 +8229,7 @@
   {
     "name": "horn of plenty",
     "description": "horn",
-    "summary": "Magical cornucopia that produces food or non-magical potions when applied (appears as a horn until identified).",
+    "summary": "Magical cornucopia that produces food or non-magical potions when applied, appearing as a horn when unidentified.",
     "effects": [
       "Generates with 3-20 charges; not a musical instrument (cannot play tunes).",
       "Apply (or #tip into a container) to consume 1 charge and produce food (12-in-13 chance; food rations have a 1-in-7 chance to become royal jelly) or a non-magical potion (1-in-13 chance, never sickness).",
@@ -8264,10 +8264,10 @@
   {
     "name": "wooden harp",
     "description": "harp",
-    "summary": "Wooden stringed instrument that can pacify nearby nymphs (appears as a harp until identified).",
+    "summary": "Wooden stringed instrument that can pacify nearby nymphs, appearing as a harp when unidentified.",
     "effects": [
       "Cannot be played underwater.",
-      "Apply to improvise (2 turns): if not Stunned/Confused and rn2(Dex) + XP level > 25, plays a lilting melody that pacifies nymphs within squared distance < XP level * 3.",
+      "Apply to improvise (2 turns): if not Stunned/Confused and a Dexterity-and-level check succeeds, plays a lilting melody that pacifies nearby nymphs (range grows with XP level).",
       "Can play a 5-note tune (A-G) to open the Castle drawbridge."
     ],
     "merge": false,
@@ -8298,10 +8298,10 @@
   {
     "name": "magic harp",
     "description": "harp",
-    "summary": "Magical stringed instrument that charms nearby monsters into tame pets (appears as a harp until identified).",
+    "summary": "Magical stringed instrument that charms nearby monsters into tame pets, appearing as a harp when unidentified.",
     "effects": [
       "Generates with 4-8 charges; cannot be played underwater.",
-      "Apply to improvise (2 turns): if charged and not Stunned/Confused, consumes 1 charge and charms monsters within squared distance <= (XP level - 1)/3 + 1 (subject to magic resistance; pacifies angry shopkeepers; affects only your engulfer if swallowed).",
+      "Apply to improvise (2 turns): if charged and not Stunned/Confused, consumes 1 charge and charms monsters within a short radius that grows with XP level (subject to magic resistance; pacifies angry shopkeepers; affects only your engulfer if swallowed).",
       "When empty (0 charges) or Stunned/Confused, plays as a mundane wooden harp instead.",
       "Can play a 5-note tune (A-G) to open the Castle drawbridge.",
       "Recharging via scroll of charging: cursed zeroes charges; uncursed adds 1d4; blessed adds 2d4, capped at 20."
@@ -8371,7 +8371,7 @@
     "effects": [
       "Requires ability to blow; cannot be played underwater.",
       "Apply to improvise (2 turns): if not Stunned or Confused, wakes all mercenaries/soldiers on the level (except town guards; non-tame mercs turn hostile and ready for battle).",
-      "Wakes other monsters within squared distance < XP level * 30 (freeing frozen/paralyzed ones and rousing non-unique waiting monsters) and scares non-mindless, non-resistant monsters within < XP level * 10 (making them flee).",
+      "Wakes other monsters within a wide radius (freeing frozen/paralyzed ones and rousing non-unique waiting monsters) and scares non-mindless, non-resistant monsters within a closer radius (making them flee; both grow with XP level).",
       "When Stunned or Confused, fails to trigger the military/waking effect; can play a 5-note tune (A-G) to open the Castle drawbridge."
     ],
     "merge": false,
@@ -8402,11 +8402,11 @@
   {
     "name": "leather drum",
     "description": "drum",
-    "summary": "Loud percussion instrument that wakes and scares nearby monsters and deafens you (appears as a drum until identified).",
+    "summary": "Loud percussion instrument that wakes and scares nearby monsters and deafens you, appearing as a drum when unidentified.",
     "effects": [
       "Cannot be played underwater.",
-      "Apply to beat (2 turns, no tune prompt): wakes monsters within squared distance < XP level * 40 (freeing frozen/paralyzed ones and rousing non-unique waiting monsters) and scares non-mindless, non-resistant monsters within < (XP level * 40) / 3.",
-      "If Stunned or Confused, range shrinks to < XP level * 5 (scares within < (XP level * 5) / 3).",
+      "Apply to beat (2 turns, no tune prompt): wakes monsters within a wide radius (freeing frozen/paralyzed ones and rousing non-unique waiting monsters) and scares non-mindless, non-resistant monsters within a closer radius (both grow with XP level).",
+      "If Stunned or Confused, both the waking and scaring ranges shrink sharply.",
       "Deafens you for 30-49 turns unless already Deaf, Stunned, or Confused."
     ],
     "merge": false,
@@ -8437,10 +8437,10 @@
   {
     "name": "drum of earthquake",
     "description": "drum",
-    "summary": "Magical drum that triggers an earthquake, opens pits, wakes unique waiting monsters, and scares monsters (appears as a drum until identified).",
+    "summary": "Magical drum that triggers an earthquake, opens pits, wakes unique waiting monsters, and scares monsters, appearing as a drum when unidentified.",
     "effects": [
       "Generates with 4-8 charges; cannot be played underwater.",
-      "Apply to beat (2 turns): if charged and not Stunned/Confused, consumes 1 charge, triggers an earthquake in radius 2 * ((XP level - 1)/3 + 1), wakes all monsters on the level (scaring non-mindless, non-resistant ones within < (rows * cols) / 3), and auto-identifies without deafening you.",
+      "Apply to beat (2 turns): if charged and not Stunned/Confused, consumes 1 charge, triggers an earthquake in a radius that grows with XP level, wakes all monsters on the level (scaring non-mindless, non-resistant ones across a wide area), and auto-identifies without deafening you.",
       "Earthquake effects: wakes and angers monsters in the quake zone (including unique monsters waiting for you), shakes loose ceiling/hidden monsters, reveals mimics and secret corridors, and can collapse fountains, sinks, graves, thrones, and non-high altars into pits.",
       "When empty (0 charges) or Stunned/Confused, acts like a leather drum without causing deafness.",
       "Recharging via scroll of charging: cursed zeroes charges; uncursed adds 1d4; blessed adds 2d4, capped at 20."
@@ -8515,7 +8515,7 @@
       "Apply (must be wielded; cannot use while swallowed) to cast at a visible tile within squared distance <= 4 (<= 5 at Skilled, <= 8 at Expert).",
       "Can snag objects, strike monsters (or pull in very small ones, 1-in-4), or yank you 1 tile toward solid ground (scuffing floor engravings at your feet).",
       "At < Skilled skill, targets randomly and has a 1-in-5 chance to hook yourself for 10-19 physical damage; Skilled+ lets you choose target (50% accurate at Skilled, 95% at Expert+).",
-      "Counts as a weapon tool, using the Flail skill."
+      "Counts as a weapon-tool, using the Flail skill."
     ],
     "merge": false,
     "magicItem": false,
@@ -8549,7 +8549,7 @@
     "description": null,
     "summary": "Magical horn that cures status afflictions when applied, purifies potions, and serves as a strong piercing weapon.",
     "effects": [
-      "Apply (unblessed/blessed) to cure timed afflictions (Sickness, Blindness except cream/engulfed, Hallucination, Vomiting, Confusion, Stun, Deafness): Blessed attempts rn2(2d4) cures (0-7; 22.7% chance of 0); Uncursed attempts rn2(2d2) cures (0-3; 35.4% chance of 0).",
+      "Apply (uncursed/blessed) to cure timed afflictions (Sickness, Blindness except cream/engulfed, Hallucination, Vomiting, Confusion, Stun, Deafness): blessed attempts 0 to 7 cures (22.7% chance of 0); uncursed attempts 0 to 3 cures (35.4% chance of 0).",
       "Apply (cursed): inflicts a random affliction (Sickness, Blindness, Confusion, Stun, Vomiting, Hallucination, or Deafness) for 10-99 turns.",
       "Dip into potions (1 at a time): turns sickness into fruit juice (inheriting horn's cursedness), and hallucination, blindness, or confusion into uncursed, undiluted water.",
       "Counts as a weapon-tool, using the Unicorn Horn skill."
@@ -8584,7 +8584,7 @@
   {
     "name": "Candelabrum of Invocation",
     "description": "candelabrum",
-    "summary": "Unique gold candelabrum required for the Invocation ritual on the vibrating square (appears as a candelabrum until identified).",
+    "summary": "Unique gold candelabrum required for the Invocation ritual on the vibrating square, appearing as a candelabrum when unidentified.",
     "effects": [
       "Unique invocation relic (cannot be wished for); holds up to 7 tallow or wax candles (apply candles to attach them).",
       "Apply to light or extinguish (cannot be used underwater; if cursed, fails to light); burn time equals the shortest-burning attached candle.",
@@ -8619,7 +8619,7 @@
   {
     "name": "Bell of Opening",
     "description": "silver bell",
-    "summary": "Unique silver bell required for the Invocation ritual that also opens locks, reveals traps, or summons undead (appears as a silver bell until identified).",
+    "summary": "Unique silver bell required for the Invocation ritual that also opens locks, reveals traps, or summons undead, appearing as a silver bell when unidentified.",
     "effects": [
       "Unique invocation relic (cannot be wished for); generates with 3 charges.",
       "Invocation ritual: must be uncursed or blessed and rung (consuming 1 charge) on the vibrating square within 5 turns before reading the Book of the Dead.",
