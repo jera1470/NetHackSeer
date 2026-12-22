@@ -8658,7 +8658,7 @@
     "summary": "Meat ration favored by carnivorous pets that usually sickens non-orcish heroes.",
     "effects": [
       "Breaks vegetarian and vegan conduct.",
-      "Preferred treat (DOGFOOD) for carnivorous pets (dogs, cats, etc.; refused by ghouls): feeding/throwing it restores pet nutrition, increases tameness by 1 (up to 20), and boosts apport (item-fetching) when dropped/thrown by you; carrying it makes carnivorous pets follow more closely.",
+      "Preferred treat for carnivorous pets (dogs, cats, etc.; refused by ghouls): feeding/throwing it restores pet nutrition, increases tameness by 1 (up to 20), and boosts apport (item-fetching) when dropped/thrown by you; carrying it makes carnivorous pets follow more closely.",
       "Orcs and non-humanoid carnivores eat it happily (Orcs start with tripe rations); all other heroes get +1 XP and have a 50% chance to vomit for 14-15 turns (unless cannibalism is allowed)."
     ],
     "merge": true,
@@ -8691,8 +8691,8 @@
     "description": null,
     "summary": "Fragile egg that may hatch into a monster or petrify/explode depending on species.",
     "effects": [
-      "Breaks vegan conduct (vegetarian-safe).",
-      "Laid via #sit when polymorphed into a female egg-laying monster (costs 80 nutrition); eggs you lay can hatch into tame pets, and breaking one -1 Luck (-5 Luck max per turn).",
+      "Vegetarian-safe, but breaks vegan conduct.",
+      "Laid via #sit when polymorphed into a female egg-laying monster (costs 80 nutrition); eggs you lay can hatch into tame pets, and breaking one reduces Luck by 1 (up to 5 per turn).",
       "Cockatrice/chickatrice eggs petrify you in 5 turns if eaten (without Stone Resistance) and instantly petrify monsters when thrown or wielded in melee.",
       "Pyrolisk eggs explode for 3d6 fire damage if eaten, thrown, or broken; stale eggs cause 10d4 turns of vomiting."
     ],
@@ -8728,7 +8728,7 @@
     "effects": [
       "Breaks vegetarian and vegan conduct.",
       "Created by zapping stone to flesh at rocks, gems, or vegetarian statues/figurines.",
-      "Preferred treat (DOGFOOD) for carnivorous pets (restores nutrition, increases tameness, and boosts apport; refused by ghouls), and instantly digested if dropped while swallowed by an animal engulfer."
+      "Preferred treat for carnivorous pets (restores nutrition, increases tameness, and boosts apport; refused by ghouls), and instantly digested if dropped while swallowed by an animal engulfer."
     ],
     "merge": true,
     "magicItem": false,
@@ -8762,7 +8762,7 @@
     "effects": [
       "Breaks vegetarian and vegan conduct.",
       "Created by zapping stone to flesh at a marble wand.",
-      "Preferred treat (DOGFOOD) for carnivorous pets (restores nutrition, increases tameness, and boosts apport; refused by ghouls), and instantly digested if dropped while swallowed by an animal engulfer."
+      "Preferred treat for carnivorous pets (restores nutrition, increases tameness, and boosts apport; refused by ghouls), and instantly digested if dropped while swallowed by an animal engulfer."
     ],
     "merge": true,
     "magicItem": false,
@@ -8796,7 +8796,7 @@
     "effects": [
       "Breaks vegetarian and vegan conduct (high choking risk if eaten while Satiated).",
       "Created by zapping stone to flesh at a boulder.",
-      "Preferred treat (DOGFOOD) for carnivorous pets (restores nutrition, increases tameness, and boosts apport; refused by ghouls), and instantly digested if dropped while swallowed by an animal engulfer."
+      "Preferred treat for carnivorous pets (restores nutrition, increases tameness, and boosts apport; refused by ghouls), and instantly digested if dropped while swallowed by an animal engulfer."
     ],
     "merge": true,
     "magicItem": false,
@@ -8830,7 +8830,7 @@
     "effects": [
       "Created by zapping stone to flesh at any ring; breaks vegetarian and vegan conduct when eaten.",
       "Can be worn on a finger (ring slot) with no magical effect, no ring hunger penalty, and without breaking vegan conduct.",
-      "Preferred treat (DOGFOOD) for carnivorous pets (restores nutrition, increases tameness, boosts apport; refused by ghouls) and instantly digested by animal engulfers.",
+      "Preferred treat for carnivorous pets (restores nutrition, increases tameness, boosts apport; refused by ghouls) and instantly digested by animal engulfers.",
       "Sink test: \"Several flies buzz around the sink.\" (ring is lost\u20145% back-up, 19% buried, 76% destroyed)."
     ],
     "merge": false,
@@ -8865,7 +8865,7 @@
     "effects": [
       "Dropped instead of a corpse when a gray ooze dies; nutrition equals current weight (20 per fresh glob, +20 per merged glob, shrinks by 1 every ~25 turns until gone; 1/3 rate on ice, paused in an ice box).",
       "Same-type globs merge into a heavier glob; eating time scales with weight (3 + weight / 64 turns).",
-      "Does not rot with age; breaks vegan conduct (vegetarian-safe).",
+      "Does not rot with age; vegetarian-safe, but breaks vegan conduct.",
       "Eating it confers the same resistances as a gray ooze: ~6.7% (1-in-15) chance each for permanent Fire Resistance, Cold Resistance, or Poison Resistance.",
       "Instantly digested if dropped while swallowed by an animal engulfer."
     ],
@@ -8901,7 +8901,7 @@
     "effects": [
       "Dropped instead of a corpse when a brown pudding dies; nutrition equals current weight (20 per fresh glob, +20 per merged glob, shrinks by 1 every ~25 turns until gone; 1/3 rate on ice, paused in an ice box).",
       "Same-type globs merge into a heavier glob; eating time scales with weight (3 + weight / 64 turns).",
-      "Does not rot with age; breaks vegan conduct (vegetarian-safe).",
+      "Does not rot with age; vegetarian-safe, but breaks vegan conduct.",
       "Eating it confers the same resistances as a brown pudding: ~11.1% (1-in-9) chance each for permanent Cold Resistance, Shock Resistance, or Poison Resistance.",
       "Instantly digested if dropped while swallowed by an animal engulfer."
     ],
@@ -8937,8 +8937,8 @@
     "effects": [
       "Dropped instead of a corpse when a green slime dies; nutrition equals current weight (20 per fresh glob, +20 per merged glob, shrinks by 1 every ~25 turns until gone; 1/3 rate on ice, paused in an ice box).",
       "Same-type globs merge into a heavier glob; eating time scales with weight (3 + weight / 64 turns).",
-      "Eating it turns you into a green slime after 10 turns unless Unchanging or slimeproof (e.g., being a Fiery monster); also confers the same resistances as a green slime: 50% chance for temporary Acid Resistance (3d6 turns) or 50% chance for temporary Stone Resistance (3d6 turns).",
-      "Does not rot with age; breaks vegan conduct (vegetarian-safe).",
+      "Eating it turns you into a green slime after 10 turns unless Unchanging or slimeproof (e.g., being a fiery monster); also confers the same resistances as a green slime: 50% chance for temporary Acid Resistance (3d6 turns) or 50% chance for temporary Stone Resistance (3d6 turns).",
+      "Does not rot with age; vegetarian-safe, but breaks vegan conduct.",
       "Boils and explodes for (weight + 19) / 20 damage when hit by fire; turns an animal engulfer into a green slime if dropped while swallowed.",
       "Pets refuse it unless starving or slimeproof."
     ],
@@ -8974,7 +8974,7 @@
     "effects": [
       "Dropped instead of a corpse when a black pudding dies; nutrition equals current weight (20 per fresh glob, +20 per merged glob, shrinks by 1 every ~25 turns until gone; 1/3 rate on ice, paused in an ice box).",
       "Same-type globs merge into a heavier glob; eating time scales with weight (3 + weight / 64 turns).",
-      "Does not rot with age; breaks BOTH vegetarian and vegan conduct.",
+      "Does not rot with age; breaks vegetarian and vegan conduct.",
       "Eating it confers the same resistances as a black pudding: ~22.2% (2-in-9) chance each for permanent Cold Resistance, Shock Resistance, or Poison Resistance.",
       "Instantly digested if dropped while swallowed by an animal engulfer."
     ],
@@ -9006,12 +9006,12 @@
   {
     "name": "kelp frond",
     "description": null,
-    "summary": "A lightweight, vegan-safe water plant found in pools and moats.",
+    "summary": "Lightweight, vegan-safe water plant found in pools and moats.",
     "effects": [
       "Vegan- and vegetarian-safe.",
       "Spawns naturally in water pools and moats (excluding the Plane of Water and endgame levels) in stacks of 1 to 2.",
       "Deals no damage when thrown (harmless missile).",
-      "Accepted by herbivorous pets if hungry, or as a backup food."
+      "Accepted by herbivorous pets if hungry, or by any pet if starving."
     ],
     "merge": true,
     "magicItem": false,
@@ -9041,14 +9041,14 @@
   {
     "name": "eucalyptus leaf",
     "description": null,
-    "summary": "A medicinal leaf that cures sickness when eaten and whistles when applied.",
+    "summary": "Medicinal leaf that cures sickness when eaten and whistles when applied.",
     "effects": [
       "Vegan- and vegetarian-safe.",
-      "Eating an uncursed or blessed leaf cures fatal food poisoning (Sick) and Vomiting.",
+      "Eating an uncursed or blessed leaf cures fatal food poisoning (Sickness) and Vomiting.",
       "Applying an uncursed or cursed leaf acts as a tin whistle; applying a blessed leaf acts as a magic whistle (with a 1-in-49 chance per use to lose its blessing).",
       "Can drop when kicking trees.",
       "Deals no damage when thrown (harmless missile).",
-      "Accepted by herbivorous pets if hungry, or as a backup food."
+      "Accepted by herbivorous pets if hungry, or by any pet if starving."
     ],
     "merge": true,
     "magicItem": false,
@@ -9078,7 +9078,7 @@
   {
     "name": "apple",
     "description": null,
-    "summary": "A vegan-safe fruit and preferred treat for herbivorous pets that induces sleep if cursed.",
+    "summary": "Vegan-safe fruit and preferred treat for herbivorous pets that induces sleep if cursed.",
     "effects": [
       "Vegan- and vegetarian-safe.",
       "Eating a cursed apple puts you to sleep for 20 to 30 turns unless you have sleep resistance.",
@@ -9113,11 +9113,11 @@
   {
     "name": "orange",
     "description": null,
-    "summary": "A common, vegan-safe citrus fruit that can drop from trees.",
+    "summary": "Common, vegan-safe citrus fruit that can drop from trees.",
     "effects": [
       "Vegan- and vegetarian-safe.",
       "Can drop when kicking trees.",
-      "Accepted by herbivorous pets if hungry, or as a backup food."
+      "Accepted by herbivorous pets if hungry, or by any pet if starving."
     ],
     "merge": true,
     "magicItem": false,
@@ -9147,11 +9147,11 @@
   {
     "name": "pear",
     "description": null,
-    "summary": "A common, vegan-safe fruit that can drop from trees.",
+    "summary": "Common, vegan-safe fruit that can drop from trees.",
     "effects": [
       "Vegan- and vegetarian-safe.",
       "Can drop when kicking trees.",
-      "Accepted by herbivorous pets if hungry, or as a backup food."
+      "Accepted by herbivorous pets if hungry, or by any pet if starving."
     ],
     "merge": true,
     "magicItem": false,
@@ -9181,11 +9181,11 @@
   {
     "name": "melon",
     "description": null,
-    "summary": "A heavy, vegan-safe fruit that splatters when thrown.",
+    "summary": "Heavy, vegan-safe fruit that splatters when thrown.",
     "effects": [
       "Vegan- and vegetarian-safe.",
       "Breaks (\"Splat!\") when thrown.",
-      "Accepted by herbivorous pets if hungry, or as a backup food."
+      "Accepted by herbivorous pets if hungry, or by any pet if starving."
     ],
     "merge": true,
     "magicItem": false,
@@ -9215,7 +9215,7 @@
   {
     "name": "banana",
     "description": null,
-    "summary": "A vegan-safe fruit that tames wild monkeys and apes and serves as a treat for herbivorous apelike pets.",
+    "summary": "Vegan-safe fruit that tames wild monkeys and apes and serves as a treat for herbivorous apelike pets.",
     "effects": [
       "Vegan- and vegetarian-safe.",
       "Throwing a banana at a wild monkey or ape tames it as a pet.",
@@ -9252,7 +9252,7 @@
   {
     "name": "carrot",
     "description": null,
-    "summary": "A vegan-safe vegetable that cures physical blindness in you and monsters.",
+    "summary": "Vegan-safe vegetable that cures physical blindness in you and monsters.",
     "effects": [
       "Vegan- and vegetarian-safe.",
       "Eating cures non-magical blindness (such as cream pies or blinding venom), unless you are swallowed by a blinding engulfer.",
@@ -9287,12 +9287,12 @@
   {
     "name": "sprig of wolfsbane",
     "description": null,
-    "summary": "A vegan-safe herb that cures lycanthropy when eaten.",
+    "summary": "Vegan-safe herb that cures lycanthropy when eaten.",
     "effects": [
       "Vegan- and vegetarian-safe.",
       "Eating cures lycanthropy.",
       "Deals no damage when thrown (harmless missile).",
-      "Accepted by herbivorous pets if hungry, or as a backup food."
+      "Accepted by herbivorous pets if hungry, or by any pet if starving."
     ],
     "merge": true,
     "magicItem": false,
@@ -9322,7 +9322,7 @@
   {
     "name": "clove of garlic",
     "description": null,
-    "summary": "A pungent vegan-safe bulb that repels undead, shades, and monsters with a sense of smell.",
+    "summary": "Pungent vegan-safe bulb that repels undead, shades, and monsters with a sense of smell.",
     "effects": [
       "Vegan- and vegetarian-safe.",
       "Eating while polymorphed into an undead monster causes vomiting.",
@@ -9359,7 +9359,7 @@
   {
     "name": "slime mold",
     "description": null,
-    "summary": "A nutritious, vegan-safe fungus named after your current fruit option.",
+    "summary": "Nutritious, vegan-safe fungus named after your current fruit option.",
     "effects": [
       "Vegan- and vegetarian-safe.",
       "Named after your current fruit option when generated (defaults to \"slime mold\").",
@@ -9393,13 +9393,13 @@
   {
     "name": "lump of royal jelly",
     "description": null,
-    "summary": "A rare bee delicacy that boosts strength and heals when eaten, or nurtures eggs when rubbed on them.",
+    "summary": "Rare bee delicacy that boosts strength and heals when eaten, or nurtures eggs when rubbed on them.",
     "effects": [
       "Vegetarian-safe, but breaks vegan conduct.",
       "Can be found in beehives or produced by a horn of plenty.",
       "Eating while polymorphed into a killer bee (without Unchanging) polymorphs you into a queen bee.",
       "Eating otherwise exercises and raises Strength and heals 1d20 HP (with a 1-in-17 chance to gain +1 max HP if healed past max). Uncursed or blessed also heals wounded legs; cursed deals 1d20 damage instead.",
-      "Applying or #rub-bing onto an egg starts a hatch timer and turns killer bee eggs into queen bee eggs; if blessed, the hatched creature will be tame (unless you laid the egg). Cursed royal jelly kills the egg.",
+      "Applying or rubbing (#rub) onto an egg starts a hatch timer and turns killer bee eggs into queen bee eggs; if blessed, the hatched creature will be tame (unless you laid the egg). Cursed royal jelly kills the egg.",
       "Killer bees that eat it turn into queen bees unless a queen bee is already on the level (refused by tame killer bees if a queen bee is present).",
       "Accepted by carnivorous pets if hungry, or by any pet if starving."
     ],
@@ -9431,7 +9431,7 @@
   {
     "name": "cream pie",
     "description": null,
-    "summary": "A messy pastry that blinds targets when thrown or applied.",
+    "summary": "Messy pastry that blinds targets when thrown or applied.",
     "effects": [
       "Vegetarian-safe, but breaks vegan conduct (contains milk).",
       "Throwing or hitting a monster with it splatters and blinds sighted targets for 21 to 45 turns, angers them, and consumes the pie.",
@@ -9468,7 +9468,7 @@
   {
     "name": "candy bar",
     "description": null,
-    "summary": "A sweet snack with a readable wrapper.",
+    "summary": "Sweet snack with a readable wrapper.",
     "effects": [
       "Vegetarian-safe, but breaks vegan conduct (contains milk).",
       "Generates with a random wrapper text that can be read; reading a non-blank wrapper while not blind breaks illiterate conduct.",
@@ -9502,7 +9502,7 @@
   {
     "name": "fortune cookie",
     "description": null,
-    "summary": "A crisp cookie containing a rumor whose accuracy depends on its beatitude.",
+    "summary": "Crisp cookie containing a rumor whose accuracy depends on its beatitude.",
     "effects": [
       "Vegetarian-safe, but breaks vegan conduct (contains eggs).",
       "Eating or reading reveals a rumor (true if blessed, random if uncursed, false if cursed); reading destroys the cookie.",
@@ -9539,7 +9539,7 @@
   {
     "name": "pancake",
     "description": null,
-    "summary": "A vegetarian breakfast food that breaks vegan conduct and deals no damage when thrown.",
+    "summary": "Vegetarian breakfast food that breaks vegan conduct and deals no damage when thrown.",
     "effects": [
       "Vegetarian-safe, but breaks vegan conduct (contains eggs).",
       "Deals no damage when thrown (harmless missile).",
@@ -9573,7 +9573,7 @@
   {
     "name": "lembas wafer",
     "description": null,
-    "summary": "A lightweight, non-spoiling elven travel cake with bonus nutrition for elves.",
+    "summary": "Lightweight, non-spoiling elven travel cake with bonus nutrition for elves.",
     "effects": [
       "Vegan- and vegetarian-safe.",
       "Never spoils with age, though a cursed wafer still acts as rotten food when eaten.",
@@ -9608,7 +9608,7 @@
   {
     "name": "cram ration",
     "description": null,
-    "summary": "A dense, non-spoiling dwarven travel ration with bonus nutrition for dwarves.",
+    "summary": "Dense, non-spoiling dwarven travel ration with bonus nutrition for dwarves.",
     "effects": [
       "Vegan- and vegetarian-safe.",
       "Never spoils with age, though a cursed ration still acts as rotten food when eaten.",
@@ -9643,7 +9643,7 @@
   {
     "name": "food ration",
     "description": null,
-    "summary": "The standard, vegan-safe dungeon meal.",
+    "summary": "Standard, vegan-safe dungeon meal.",
     "effects": [
       "Vegan- and vegetarian-safe.",
       "Can spoil with age or if cursed when eaten.",
@@ -9677,7 +9677,7 @@
   {
     "name": "K-ration",
     "description": null,
-    "summary": "A vegan-safe military ration carried by soldiers and officers.",
+    "summary": "Vegan-safe military ration carried by soldiers and officers.",
     "effects": [
       "Vegan- and vegetarian-safe.",
       "Carried by soldiers, sergeants, lieutenants, and captains (1-in-3 chance on spawn).",
@@ -9711,7 +9711,7 @@
   {
     "name": "C-ration",
     "description": null,
-    "summary": "A vegan-safe military ration carried by soldiers and officers.",
+    "summary": "Vegan-safe military ration carried by soldiers and officers.",
     "effects": [
       "Vegan- and vegetarian-safe.",
       "Carried by soldiers, sergeants, lieutenants, and captains (1-in-2 chance on spawn).",
