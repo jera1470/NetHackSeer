@@ -1,0 +1,21 @@
+{
+  "templates": {},
+  "items": {
+    "magic lamp": {
+      "tables": [
+        {
+          "title": "Djinni Outcome by Beatitude",
+          "headers": ["Outcome", "Message", "Blessed", "Uncursed", "Cursed"],
+          "rows": [
+            ["Grants one wish", "I am in your debt. I will grant one wish!", "80%", "20%", "5%"],
+            ["Becomes tame pet", "Thank you for freeing me!", "5%", "20%", "5%"],
+            ["Becomes peaceful", "You freed me!", "5%", "20%", "5%"],
+            ["Vanishes", "It is about time!", "5%", "20%", "5%"],
+            ["Becomes hostile", "You disturbed me, fool!", "5%", "20%", "80%"]
+          ],
+          "note": "Each rub of a charged magic lamp has a 1-in-3 chance to release the djinni (otherwise 1-in-3 puff of smoke, 1-in-3 nothing). Once freed, the lamp converts to an oil lamp of the same beatitude."
+        }
+      ]
+    }
+  }
+}
