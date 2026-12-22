@@ -605,6 +605,33 @@ fun DetailScreenContent(
                             }
                         }
                     }
+
+                    if (details.summary.isNotBlank()) {
+                        Spacer(modifier = Modifier.height(16.dp))
+                        Card(
+                            modifier = Modifier.fillMaxWidth(),
+                            colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant),
+                            border = BorderStroke(1.dp, MaterialTheme.colorScheme.outline)
+                        ) {
+                            Column(modifier = Modifier.padding(12.dp)) {
+                                Text(
+                                    text = "Summary",
+                                    style = Typography.labelLarge,
+                                    color = MaterialTheme.colorScheme.secondary,
+                                    modifier = Modifier.padding(bottom = 4.dp)
+                                )
+                                Text(
+                                    text = details.summary,
+                                    style = Typography.bodyLarge
+                                )
+                            }
+                        }
+                    }
+
+                    ObjectEffectsSection(
+                        effects = details.effects,
+                        referenceData = details.referenceData
+                    )
                 }
             }
 
