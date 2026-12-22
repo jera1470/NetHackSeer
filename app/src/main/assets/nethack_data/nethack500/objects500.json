@@ -9745,7 +9745,7 @@
   {
     "name": "potion of gain ability",
     "description": "ruby",
-    "summary": "A potent potion that permanently increases your attributes, or heals monsters when thrown (randomized potion appearance when unidentified).",
+    "summary": "Potent potion that permanently increases your attributes, or heals monsters when thrown (randomized potion appearance when unidentified).",
     "effects": [
       "Quaffing an uncursed potion increases one random attribute (below its maximum) by 1; quaffing a blessed potion increases all 6 attributes by 1 (up to their maximums). Has no effect if cursed or if your attributes are fixed.",
       "Inhaling its vapors (or pouring it down a sink) restores 1 point to one drained attribute if uncursed, or 1 point to all drained attributes if blessed (does not raise maximums); cursed vapors just smell terrible.",
@@ -9780,7 +9780,7 @@
   {
     "name": "potion of restore ability",
     "description": "pink",
-    "summary": "A restorative potion that recovers drained attributes and lost experience levels (randomized potion appearance when unidentified).",
+    "summary": "Restorative potion that recovers drained attributes and lost experience levels (randomized potion appearance when unidentified).",
     "effects": [
       "Quaffing an uncursed potion restores one drained attribute to its peak and restores 1 lost experience level; quaffing a blessed potion restores all drained attributes and all lost experience levels. Has no effect if cursed.",
       "Overrides fixed ability protection, though it does not cure temporary Strength loss from hunger or Dexterity loss from wounded legs.",
@@ -9815,11 +9815,11 @@
   {
     "name": "potion of confusion",
     "description": "orange",
-    "summary": "A disorienting potion that induces confusion when drunk, inhaled, or thrown (randomized potion appearance when unidentified).",
+    "summary": "Disorienting potion that induces confusion when drunk, inhaled, or thrown (randomized potion appearance when unidentified).",
     "effects": [
       "Quaffing confuses you for 8 to 14 turns if blessed, 16 to 22 turns if uncursed, or 24 to 30 turns if cursed (stacking with existing confusion).",
       "Inhaling its vapors (or pouring it down a sink) confuses you for 1d5 turns.",
-      "Throwing it at a monster confuses the target unless it resists against its MR.",
+      "Throwing it at a monster confuses the target unless it resists.",
       "Dipping a unicorn horn into it turns it into a potion of water; mixing it with a potion of gain level or gain energy yields a potion of booze (2/3) or enlightenment (1/3).",
       "Created by mixing potions of enlightenment with potions of booze.",
       "Monsters may throw it offensively at you."
@@ -9852,7 +9852,7 @@
   {
     "name": "potion of blindness",
     "description": "yellow",
-    "summary": "A debilitating potion that blinds the target when drunk, inhaled, or thrown (randomized potion appearance when unidentified).",
+    "summary": "Debilitating potion that blinds the target when drunk, inhaled, or thrown (randomized potion appearance when unidentified).",
     "effects": [
       "Quaffing blinds you for 125 to 324 turns if blessed, 250 to 449 turns if uncursed, or 375 to 574 turns if cursed (stacking with existing timed blindness).",
       "Inhaling its vapors (or pouring it down a sink) blinds you for 1d5 turns.",
@@ -9888,7 +9888,7 @@
   {
     "name": "potion of paralysis",
     "description": "emerald",
-    "summary": "A hazardous potion that immobilizes the drinker or target monster (randomized potion appearance when unidentified).",
+    "summary": "Hazardous potion that immobilizes the drinker or target monster (randomized potion appearance when unidentified).",
     "effects": [
       "Quaffing paralyzes you for 13 to 22 turns if blessed, 25 to 34 turns if uncursed, or 37 to 46 turns if cursed, unless you have free action (which reduces it to stiffening momentarily).",
       "Inhaling its vapors (or pouring it down a sink) paralyzes you for 1d5 turns unless you have free action.",
@@ -9923,7 +9923,7 @@
   {
     "name": "potion of speed",
     "description": "dark green",
-    "summary": "A haste potion that grants temporary very fast speed and permanent intrinsic speed (randomized potion appearance when unidentified).",
+    "summary": "Haste potion that grants temporary very fast speed and permanent intrinsic speed (randomized potion appearance when unidentified).",
     "effects": [
       "Quaffing an uncursed or blessed potion while unmounted with wounded legs heals your legs instead of granting speed. Otherwise, quaffing grants temporary very fast speed (160 to 169 turns blessed, 100 to 109 uncursed, 40 to 49 cursed), and an uncursed or blessed potion also permanently grants intrinsic Fast speed.",
       "Inhaling its vapors (or pouring it down a sink) grants 1d5 turns of temporary very fast speed and exercises Dexterity.",
@@ -9959,7 +9959,7 @@
   {
     "name": "potion of levitation",
     "description": "cyan",
-    "summary": "A buoyant potion that makes you float above the floor, or sends you crashing upward if cursed (randomized potion appearance when unidentified).",
+    "summary": "Buoyant potion that makes you float above the floor, or sends you crashing upward if cursed (randomized potion appearance when unidentified).",
     "effects": [
       "Quaffing an uncursed potion grants levitation for 10 to 149 turns; quaffing a blessed potion grants 250 to 299 turns and lets you end levitation at will with '>' (unless another source keeps you floating).",
       "Quaffing a cursed potion removes voluntary descent and rockets you upward: if standing on an up-staircase or ladder you ascend a level; otherwise you hit the ceiling for 1d10 damage (1d6 with a soft helmet, 1d3 with a hard helmet), then float back down next turn.",
@@ -9994,7 +9994,7 @@
   {
     "name": "potion of hallucination",
     "description": "sky blue",
-    "summary": "A psychedelic potion that induces prolonged hallucinations and occasional self-enlightenment (randomized potion appearance when unidentified).",
+    "summary": "Psychedelic potion that induces prolonged hallucinations and occasional self-enlightenment (randomized potion appearance when unidentified).",
     "effects": [
       "Quaffing induces hallucination for 300 to 499 turns if blessed, 600 to 799 turns if uncursed, or 900 to 1099 turns if cursed (blocked by hallucination resistance).",
       "When quaffed without hallucination resistance, a blessed potion has a 1-in-3 chance (1-in-6 if uncursed) to also grant brief magical enlightenment and exercise Wisdom.",
@@ -10029,7 +10029,7 @@
   {
     "name": "potion of invisibility",
     "description": "brilliant blue",
-    "summary": "A concealing potion that turns the drinker or target monster invisible (randomized potion appearance when unidentified).",
+    "summary": "Concealing potion that turns the drinker or target monster invisible (randomized potion appearance when unidentified).",
     "effects": [
       "Quaffing an uncursed potion grants temporary invisibility for 6d100 + 100 turns. A blessed potion has a 1-in-30 chance (1-in-15 if already timed/intrinsically invisible) to grant permanent intrinsic invisibility, or otherwise grants 3d100 + 100 turns.",
       "Quaffing a cursed potion grants 9d100 + 100 turns of temporary invisibility, aggravates all monsters on the level, and strips any permanent intrinsic invisibility you had.",
@@ -10065,7 +10065,7 @@
   {
     "name": "potion of see invisible",
     "description": "magenta",
-    "summary": "A fruit-flavored potion that lets you see invisible creatures and cures blindness (randomized potion appearance when unidentified).",
+    "summary": "Fruit-flavored potion that lets you see invisible creatures and cures blindness (randomized potion appearance when unidentified).",
     "effects": [
       "Quaffing grants timed see invisible for 750 to 849 turns (stacking), and if uncursed or blessed, immediately cures all blindness.",
       "Quaffing a blessed potion has a 1-in-10 chance to grant permanent intrinsic see invisible instead (1-in-7 if invisible, 1-in-4 if you already have see invisible, or guaranteed if you have both).",
@@ -10101,10 +10101,10 @@
   {
     "name": "potion of healing",
     "description": "purple-red",
-    "summary": "A restorative potion that heals wounds and cures blindness, deafness, and sickness (randomized potion appearance when unidentified).",
+    "summary": "Restorative potion that heals wounds and cures blindness, deafness, and sickness (randomized potion appearance when unidentified).",
     "effects": [
       "Quaffing heals 8+6d4 HP if blessed, 8+4d4 HP if uncursed, or 8+2d4 HP if cursed, and exercises Constitution. If healed past max HP, max HP rises by 1 (unless cursed).",
-      "Quaffing an uncursed or blessed potion also cures blindness and deafness; a blessed potion also cures fatal food poisoning (Sick) and vomiting.",
+      "Quaffing an uncursed or blessed potion also cures blindness and deafness; a blessed potion also cures fatal food poisoning (Sickness) and vomiting.",
       "Inhaling its vapors (or pouring it down a sink) restores 1 HP, exercises Constitution, and cures non-physical blindness and deafness if blessed.",
       "Throwing it at a monster fully heals it without angering it (and cures its blindness if blessed) \u2014 except against Pestilence, whose HP it halves instead.",
       "Dipping a temporarily poisoned weapon or ammo into it washes off the poison.",
@@ -10139,10 +10139,10 @@
   {
     "name": "potion of extra healing",
     "description": "puce",
-    "summary": "A strong restorative potion that heals major wounds, raises max HP, and cures blindness and hallucination (randomized potion appearance when unidentified).",
+    "summary": "Strong restorative potion that heals major wounds, raises max HP, and cures blindness and hallucination (randomized potion appearance when unidentified).",
     "effects": [
       "Quaffing heals 16+6d8 HP if blessed, 16+4d8 HP if uncursed, or 16+2d8 HP if cursed, cures blindness, deafness, and hallucination, and exercises Constitution and Strength. If healed past max HP, max HP rises by 5 (blessed) or 2 (uncursed).",
-      "Quaffing an uncursed or blessed potion also cures fatal food poisoning (Sick) and vomiting; a blessed potion also heals wounded legs (if unmounted).",
+      "Quaffing an uncursed or blessed potion also cures fatal food poisoning (Sickness) and vomiting; a blessed potion also heals wounded legs (if unmounted).",
       "Inhaling its vapors (or pouring it down a sink) restores 2 HP, exercises Constitution, and cures non-physical blindness and deafness if uncursed or blessed.",
       "Throwing it at a monster fully heals it without angering it (and cures its blindness unless cursed) \u2014 except against Pestilence, whose HP it halves instead.",
       "Dipping a temporarily poisoned weapon or ammo into it washes off the poison.",
@@ -10177,7 +10177,7 @@
   {
     "name": "potion of gain level",
     "description": "milky",
-    "summary": "A potent potion that raises your experience level, or rockets you up a dungeon level if cursed (randomized potion appearance when unidentified).",
+    "summary": "Potent potion that raises your experience level, or rockets you up a dungeon level if cursed (randomized potion appearance when unidentified).",
     "effects": [
       "Quaffing an uncursed potion increases your experience level by 1; a blessed potion also places your XP at a random point in the middle of the new experience level.",
       "Quaffing a cursed potion teleports you up one dungeon level through the ceiling (if allowed, or to the Plane of Earth from dungeon level 1 with the Amulet of Yendor).",
@@ -10212,7 +10212,7 @@
   {
     "name": "potion of enlightenment",
     "description": "swirly",
-    "summary": "A revealing potion that lists your attributes, intrinsics, and resistances (randomized potion appearance when unidentified).",
+    "summary": "Revealing potion that lists your attributes, intrinsics, and resistances (randomized potion appearance when unidentified).",
     "effects": [
       "Quaffing an uncursed potion displays your current intrinsics, resistances, conducts, and attributes; a blessed potion also increases Intelligence and Wisdom by 1 each.",
       "Quaffing a cursed potion only gives an uneasy feeling and abuses Wisdom.",
@@ -10246,7 +10246,7 @@
   {
     "name": "potion of monster detection",
     "description": "bubbly",
-    "summary": "A divination potion that reveals all monsters on the level (randomized potion appearance when unidentified).",
+    "summary": "Divination potion that reveals all monsters on the level (randomized potion appearance when unidentified).",
     "effects": [
       "Quaffing an uncursed potion reveals every monster on the current level and exercises Wisdom (or prints \"You feel threatened.\" without identifying if none are present).",
       "Quaffing a blessed potion grants 100 to 199 turns of timed monster detection (reduced to +1 turn if your timer is already 300 or more), or one-shot detection if swallowed or underwater.",
@@ -10280,7 +10280,7 @@
   {
     "name": "potion of object detection",
     "description": "smoky",
-    "summary": "A divination potion that reveals all items on the level (randomized potion appearance when unidentified).",
+    "summary": "Divination potion that reveals all items on the level (randomized potion appearance when unidentified).",
     "effects": [
       "Quaffing an uncursed potion reveals all objects on the level (on the floor, buried, and carried by monsters) and exercises Wisdom.",
       "Quaffing a blessed potion also records the visual appearance of every item in your inventory and across the level.",
@@ -10315,7 +10315,7 @@
   {
     "name": "potion of gain energy",
     "description": "cloudy",
-    "summary": "A magical potion that boosts your maximum and current spellcasting energy (randomized potion appearance when unidentified).",
+    "summary": "Magical potion that boosts your maximum and current spellcasting energy (randomized potion appearance when unidentified).",
     "effects": [
       "Quaffing a blessed potion increases max energy (Pw) by 3d6 and current energy by 3x that amount (9 to 54, capped at max); uncursed increases max energy by 2d6 and current by 6 to 36; cursed reduces max energy by 1d6 and current by 3 to 18 (down to 0). Always exercises Wisdom.",
       "Mixing with healing produces extra healing; extra healing produces full healing; full healing produces gain ability; fruit juice produces see invisible; booze produces hallucination; confusion produces booze (2/3) or enlightenment (1/3)."
@@ -10348,7 +10348,7 @@
   {
     "name": "potion of sleeping",
     "description": "effervescent",
-    "summary": "A soporific potion that puts the drinker or target monster to sleep (randomized potion appearance when unidentified).",
+    "summary": "Soporific potion that puts the drinker or target monster to sleep (randomized potion appearance when unidentified).",
     "effects": [
       "Quaffing puts you to sleep for 13 to 22 turns if blessed, 25 to 34 turns if uncursed, or 37 to 46 turns if cursed, unless you have sleep resistance or free action (which makes you yawn and reveals your resistance to watching monsters).",
       "Inhaling its vapors (or pouring it down a sink) puts you to sleep for 1d5 turns unless you have sleep resistance or free action.",
@@ -10383,10 +10383,10 @@
   {
     "name": "potion of full healing",
     "description": "black",
-    "summary": "A supreme healing potion that restores up to 400 HP, cures ailments, and boosts max HP (randomized potion appearance when unidentified).",
+    "summary": "Supreme healing potion that restores up to 400 HP, cures ailments, and boosts max HP (randomized potion appearance when unidentified).",
     "effects": [
       "Quaffing heals up to 400 HP, cures blindness, deafness, and hallucination regardless of beatitude, and exercises Strength and Constitution. If healed past max HP, max HP increases by 8 (blessed) or 4 (uncursed).",
-      "Quaffing an uncursed or blessed potion also cures fatal food poisoning (Sick) and vomiting, and heals wounded legs (blessed also heals a steed's legs when mounted). A blessed potion also restores 1 lost experience level (while lowering your max-reached level by 1).",
+      "Quaffing an uncursed or blessed potion also cures fatal food poisoning (Sickness) and vomiting, and heals wounded legs (blessed also heals a steed's legs when mounted). A blessed potion also restores 1 lost experience level (while lowering your max-reached level by 1).",
       "Inhaling its vapors (or pouring it down a sink) restores 3 HP, cures non-physical blindness and deafness, and exercises Constitution.",
       "Throwing it at a monster fully heals it and cures its blindness without angering it \u2014 except against Pestilence, whose HP it halves instead.",
       "Dipping a temporarily poisoned weapon or ammo into it washes off the poison.",
@@ -10421,11 +10421,11 @@
   {
     "name": "potion of polymorph",
     "description": "golden",
-    "summary": "A transformative potion that polymorphs creatures or dipped items (randomized potion appearance when unidentified).",
+    "summary": "Transformative potion that polymorphs creatures or dipped items (randomized potion appearance when unidentified).",
     "effects": [
       "Quaffing polymorphs you into a random monster (blocked by Unchanging); if blessed and you are in your natural form, it lets you choose your new form for 10 to 24 turns.",
-      "Inhaling its vapors abuses Constitution; pouring it down a sink polymorphs the sink into a fountain, throne, altar, or bare floor.",
-      "Throwing it at a monster polymorphs it (1-in-25 chance to kill non-shapechangers via system shock, leaving no corpse) unless it has magic resistance or resists. Splashing yourself polymorphs you unless blocked by Unchanging or Magic Resistance.",
+      "Inhaling its vapors abuses Constitution; pouring it down a sink polymorphs the sink into a fountain, throne, altar, grave, or bare floor.",
+      "Throwing it at a monster polymorphs it (1-in-25 chance to kill non-shapechangers via system shock, leaving no corpse) unless it resists. Splashing yourself polymorphs you unless blocked by Unchanging or Magic Resistance.",
       "Dipping an eligible item into it (or dipping it into another potion) polymorphs the item into another item of the same class, breaking polypile conduct.",
       "Non-shapechanger monsters below difficulty 6 may drink it to transform."
     ],
@@ -10457,7 +10457,7 @@
   {
     "name": "potion of booze",
     "description": "brown",
-    "summary": "An intoxicating potion that confuses the drinker or target monster (randomized potion appearance when unidentified).",
+    "summary": "Intoxicating potion that confuses the drinker or target monster (randomized potion appearance when unidentified).",
     "effects": [
       "Quaffing an uncursed or cursed potion confuses you for (2 + hunger state)d8 turns (worse on an empty stomach); cursed also makes you pass out for 1d15 turns. Blessed does not confuse.",
       "Quaffing restores 1 HP (if undiluted), adds extra nutrition (30 blessed, 20 uncursed, 10 cursed), and abuses Wisdom.",
@@ -10493,7 +10493,7 @@
   {
     "name": "potion of sickness",
     "description": "fizzy",
-    "summary": "A toxic potion that drains attributes and HP, or coats weapons with poison (randomized potion appearance when unidentified).",
+    "summary": "Toxic potion that drains attributes and HP, or coats weapons with poison (randomized potion appearance when unidentified).",
     "effects": [
       "Quaffing cures hallucination immediately. If blessed, deals 1 HP damage (unless you are a Healer). If uncursed or cursed (unless you are a Healer, who is immune), lowers a random attribute by 3 to 6 points (1 if poison resistant; blocked by fixed ability), deals 1d10 damage (+5 if cursed, or 1 to 2 if poison resistant), and abuses Constitution.",
       "Inhaling its vapors (or pouring it down a sink) deals 5 non-lethal HP damage (down to 1 HP) and abuses Constitution unless you are a Healer.",
@@ -10530,11 +10530,11 @@
   {
     "name": "potion of fruit juice",
     "description": "dark",
-    "summary": "A harmless, nourishing beverage used as a base for alchemy (randomized potion appearance when unidentified).",
+    "summary": "Harmless, nourishing beverage used as a base for alchemy (randomized potion appearance when unidentified).",
     "effects": [
       "Quaffing grants extra nutrition beyond its base 10: +30 if blessed, +20 if uncursed, or +10 if cursed (halved to +15/+10/+5 if diluted).",
       "Mixing with gain level or gain energy produces see invisible; mixing with speed or enlightenment produces booze; mixing with sickness turns it into sickness.",
-      "Created by dipping a unicorn horn into sickness, dipping an amethyst into booze, or cancelling sickness or see invisible."
+      "Created by dipping a unicorn horn into sickness, dipping an amethyst into booze, or canceling sickness or see invisible."
     ],
     "merge": true,
     "magicItem": false,
@@ -10564,7 +10564,7 @@
   {
     "name": "potion of acid",
     "description": "white",
-    "summary": "A caustic potion that burns enemies, corrodes gear, and cures petrification (randomized potion appearance when unidentified).",
+    "summary": "Caustic potion that burns enemies, corrodes gear, and cures petrification (randomized potion appearance when unidentified).",
     "effects": [
       "Quaffing immediately cures petrification (Stoned). Unless you have acid resistance, it deals 1d4 (blessed), 1d8 (uncursed), or 2d8 (cursed) damage and abuses Constitution.",
       "Inhaling its vapors abuses Constitution; pouring it down a sink cleans the drain.",
@@ -10600,7 +10600,7 @@
   {
     "name": "potion of oil",
     "description": "murky",
-    "summary": "A flammable potion used as lamp fuel, a throwing explosive, or rust remover (randomized potion appearance when unidentified).",
+    "summary": "Flammable potion used as lamp fuel, a throwing explosive, or rust remover (randomized potion appearance when unidentified).",
     "effects": [
       "Quaffing an unlit potion tastes smooth (or like castor oil if cursed) and abuses Wisdom. Quaffing a lit potion refreshes fire-loving forms and exercises Wisdom, or burns your face for 2d4 fire damage (4d4 if not fire-resistant or if only cold-resistant) and burns away green slime.",
       "Applying lights it as a burning Molotov cocktail; throwing a lit potion creates a fiery 3x3 explosion for 4d4 fire damage (3d4 if diluted).",
@@ -10636,10 +10636,10 @@
   {
     "name": "potion of water",
     "description": "clear",
-    "summary": "A clear potion whose blessed (holy) and cursed (unholy) forms bless, curse, heal, or harm by alignment.",
+    "summary": "Clear potion whose blessed (holy) and cursed (unholy) forms bless, curse, heal, or harm by alignment.",
     "effects": [
       "Always appears as a clear potion (never randomized). Uncursed water tastes plain and grants 1d10 extra nutrition.",
-      "Quaffing holy water (blessed) cures fatal food poisoning (Sick) and lycanthropy and exercises Wisdom and Constitution for lawful and neutral living heroes; for chaotic, undead, or demon heroes it burns for 2d6 damage, permanently strips lycanthropy, and abuses Constitution.",
+      "Quaffing holy water (blessed) cures fatal food poisoning (Sickness) and lycanthropy and exercises Wisdom and Constitution for lawful and neutral living heroes; for chaotic, undead, or demon heroes it burns for 2d6 damage, permanently strips lycanthropy, and abuses Constitution.",
       "Quaffing unholy water (cursed) heals chaotic, undead, or demon heroes for 2d6 HP and exercises Constitution; for lawful heroes it burns for 2d6 damage (and induces dread for neutrals). For all lycanthropes, it triggers beast form.",
       "Inhaling its vapors splits you if polymorphed into a gremlin, and shifts lycanthropes between human (blessed) and beast (cursed) form without curing lycanthropy.",
       "Throwing holy water deals 2d6 damage to undead, demons, lycanthropes, and vampire-shifters (reverting beast-form lycanthropes to human); unholy water heals them by 2d6 HP without angering them and shifts human-form lycanthropes to beasts. Any water splits gremlins and rusts iron golems for 1d6 damage.",
