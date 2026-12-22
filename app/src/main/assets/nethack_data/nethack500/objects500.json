@@ -1296,7 +1296,7 @@
     "summary": "Versatile iron blade favored by knights and adventurers.",
     "effects": [
       "Usable in melee using Long Sword skill.",
-      "Dipping a single non-artifact long sword in a fountain at XL 5+ as Lawful can transform it into Excalibur (1/6 chance for Knights, 1/30 for other lawfuls) if Excalibur does not already exist.",
+      "Dipping (#dip) a single non-artifact long sword in a fountain at XL 5+ as Lawful can transform it into Excalibur (1/6 chance for Knights, 1/30 for other lawfuls) if Excalibur does not already exist.",
       "If a non-Lawful hero triggers the fountain check at XL 5+, the sword is cursed, loses erodeproofing, disenchant -1 (1/3 chance), and the fountain dries up."
     ],
     "merge": false,
@@ -6211,7 +6211,7 @@
     "effects": [
       "Worn on a finger (ring slot; up to two rings at once).",
       "Grants Teleportitis while worn: 1/85 chance per turn to randomly teleport across the level.",
-      "Allows intentional #teleport at XP level 12+ (8+ for Wizards) and emergency teleport attempts when drowning or buried.",
+      "Allows intentional teleporting (#teleport) at XP level 12+ (8+ for Wizards) and emergency teleport attempts when drowning or buried.",
       "With Teleport Control, lets you choose your destination on each trigger.",
       "Generates cursed 90% of the time.",
       "Sink test: \"The sink vanishes.\" or \"The sink momentarily vanishes.\" (if sink doesn't vanish, also prints \"You hear the ring bouncing down the drainpipe.\"; if sink vanishes, ring is lost\u201420% buried, 80% destroyed; otherwise 5% back-up, 19% buried, 76% destroyed).",
@@ -6921,7 +6921,7 @@
     "description": null,
     "summary": "Wooden lockable container that protects items from water unless cursed.",
     "effects": [
-      "Container (apply or #loot to open; cannot be placed inside another container).",
+      "Container (apply or loot (#loot) to open; cannot be placed inside another container).",
       "Generates locked 80% of the time and trapped 10% of the time (some special boxes contain Schrodinger's cat from quantum mechanics).",
       "Waterproof unless cursed (1-in-3 chance water leaks in when cursed); can burn in fire, dumping its contents."
     ],
@@ -6955,7 +6955,7 @@
     "description": null,
     "summary": "Heavy wooden lockable container that protects items from water unless cursed.",
     "effects": [
-      "Container (apply or #loot to open; cannot be placed inside another container).",
+      "Container (apply or loot (#loot) to open; cannot be placed inside another container).",
       "Generates locked 80% of the time and trapped 10% of the time.",
       "Waterproof unless cursed (1-in-3 chance water leaks in when cursed); can burn in fire, dumping its contents."
     ],
@@ -6989,7 +6989,7 @@
     "description": null,
     "summary": "Heavy insulated container that preserves corpses and stops decay timers.",
     "effects": [
-      "Container (apply or #loot to open; cannot be placed inside another container).",
+      "Container (apply or loot (#loot) to open; cannot be placed inside another container).",
       "Stops corpse rot, monster revival, and glob-shrinking timers for items stored inside (and uncancels ice troll corpses).",
       "Immune to fire; waterproof unless cursed (1-in-3 chance water leaks in when cursed)."
     ],
@@ -7023,7 +7023,7 @@
     "description": "bag",
     "summary": "Lightweight cloth container for carrying items, appearing as a bag when unidentified.",
     "effects": [
-      "Container (apply or #loot to open; cannot hold boxes, chests, ice boxes, boulders, or large statues).",
+      "Container (apply or loot (#loot) to open; cannot hold boxes, chests, ice boxes, boulders, or large statues).",
       "Not waterproof and can burn in fire."
     ],
     "merge": false,
@@ -7056,7 +7056,7 @@
     "description": "bag",
     "summary": "Waterproof cloth container that keeps contents dry unless cursed, appearing as a bag when unidentified.",
     "effects": [
-      "Container (apply or #loot to open; cannot hold boxes, chests, ice boxes, boulders, or large statues).",
+      "Container (apply or loot (#loot) to open; cannot hold boxes, chests, ice boxes, boulders, or large statues).",
       "Waterproof unless cursed (1-in-3 chance water leaks in when cursed); auto-identifies when it blocks water.",
       "Can burn in fire."
     ],
@@ -7090,7 +7090,7 @@
     "description": "bag",
     "summary": "Magical container that reduces the weight of carried contents, appearing as a bag when unidentified.",
     "effects": [
-      "Container (apply or #loot to open; cannot hold boxes, chests, ice boxes, boulders, or large statues).",
+      "Container (apply or loot (#loot) to open; cannot hold boxes, chests, ice boxes, boulders, or large statues).",
       "Modifies contents' weight: 1/4 when blessed (rounded up), 1/2 when uncursed (rounded up), or 2x when cursed.",
       "When cursed, each item inside has a 1-in-13 chance to vanish whenever you loot or insert into it.",
       "Explodes if a bag of holding, charged bag of tricks, or charged wand of cancellation is placed inside (even nested), destroying the bag and triggering item and scattering contents (1-in-13 lost per item).",
@@ -7127,7 +7127,7 @@
     "summary": "Magical bag that summons hostile monsters when applied or looted, appearing as a bag when unidentified.",
     "effects": [
       "Generates with 3-20 charges.",
-      "Applying or looting it consumes 1 charge and summons a random monster (1-in-23 chance to summon 2-8 monsters); auto-identifies if a summoned monster is seen or sensed.",
+      "Applying or looting (#loot) it consumes 1 charge and summons a random monster (1-in-23 chance to summon 2-8 monsters); auto-identifies if a summoned monster is seen or sensed.",
       "Recharging via scroll of charging: cursed zeroes charges; uncursed adds 2-6; blessed adds 6-15 (if <= 10 charges) or 6-10 (if > 10), capped at 50.",
       "Causes a magical explosion if placed inside a bag of holding while it has charges."
     ],
@@ -7642,7 +7642,7 @@
     "description": null,
     "summary": "Leather riding saddle used to mount and ride tame steeds.",
     "effects": [
-      "Apply to an adjacent tame steed-capable monster to saddle it, allowing you to #ride it.",
+      "Apply to an adjacent tame steed-capable monster to saddle it, allowing you to ride (#ride) it.",
       "A cursed saddle cannot be removed from a steed until uncursed."
     ],
     "merge": false,
@@ -8232,7 +8232,7 @@
     "summary": "Magical cornucopia that produces food or non-magical potions when applied, appearing as a horn when unidentified.",
     "effects": [
       "Generates with 3-20 charges; not a musical instrument (cannot play tunes).",
-      "Apply (or #tip into a container) to consume 1 charge and produce food (12-in-13 chance; food rations have a 1-in-7 chance to become royal jelly) or a non-magical potion (1-in-13 chance, never sickness).",
+      "Apply (or tip (#tip) into a container) to consume 1 charge and produce food (12-in-13 chance; food rations have a 1-in-7 chance to become royal jelly) or a non-magical potion (1-in-13 chance, never sickness).",
       "Created items inherit the horn's BUC status and auto-identify the horn (unpaid shop horns bill you for generated items).",
       "Recharging via scroll of charging: cursed zeroes charges; uncursed adds 2-6; blessed adds 6-15 (<= 10) or 6-10 (> 10), capped at 50."
     ],
@@ -8692,7 +8692,7 @@
     "summary": "Fragile egg that may hatch into a monster or petrify/explode depending on species.",
     "effects": [
       "Vegetarian-safe, but breaks vegan conduct.",
-      "Laid via #sit when polymorphed into a female egg-laying monster (costs 80 nutrition); eggs you lay can hatch into tame pets, and breaking one reduces Luck by 1 (up to 5 per turn).",
+      "Laid by sitting (#sit) when polymorphed into a female egg-laying monster (costs 80 nutrition); eggs you lay can hatch into tame pets, and breaking one reduces Luck by 1 (up to 5 per turn).",
       "Cockatrice/chickatrice eggs petrify you in 5 turns if eaten (without Stone Resistance) and instantly petrify monsters when thrown or wielded in melee.",
       "Pyrolisk eggs explode for 3d6 fire damage if eaten, thrown, or broken; stale eggs cause 10d4 turns of vomiting."
     ],
@@ -9436,7 +9436,7 @@
       "Vegetarian-safe, but breaks vegan conduct (contains milk).",
       "Throwing or hitting a monster with it splatters and blinds sighted targets for 21 to 45 turns, angers them, and consumes the pie.",
       "Applying it (or throwing it straight up onto yourself) blinds you for 1d25 turns with sticky goop.",
-      "Sitting on it destroys it (\"Squelch!\").",
+      "Sitting (#sit) on it destroys it (\"Squelch!\").",
       "Keystone Kops may spawn carrying cream pies to throw.",
       "Accepted by carnivorous pets if hungry, or by any pet if starving."
     ],
@@ -9820,7 +9820,7 @@
       "Quaffing confuses you for 8 to 14 turns if blessed, 16 to 22 turns if uncursed, or 24 to 30 turns if cursed (stacking with existing confusion).",
       "Inhaling its vapors (or pouring it down a sink) confuses you for 1d5 turns.",
       "Throwing it at a monster confuses the target unless it resists.",
-      "Dipping a unicorn horn into it turns it into a potion of water; mixing it with a potion of gain level or gain energy yields a potion of booze (2/3) or enlightenment (1/3).",
+      "Dipping (#dip) a unicorn horn into it turns it into a potion of water; mixing it with a potion of gain level or gain energy yields a potion of booze (2/3) or enlightenment (1/3).",
       "Created by mixing potions of enlightenment with potions of booze.",
       "Monsters may throw it offensively at you."
     ],
@@ -9857,7 +9857,7 @@
       "Quaffing blinds you for 125 to 324 turns if blessed, 250 to 449 turns if uncursed, or 375 to 574 turns if cursed (stacking with existing timed blindness).",
       "Inhaling its vapors (or pouring it down a sink) blinds you for 1d5 turns.",
       "Throwing it at a monster with eyes blinds it for 64 to 95 turns (or 64 to 126 turns if it fails to resist), capped at 127 turns total.",
-      "Dipping a unicorn horn into it turns it into a potion of water.",
+      "Dipping (#dip) a unicorn horn into it turns it into a potion of water.",
       "Monsters without gaze attacks may throw it offensively at you, bypassing blindfolds and lenses."
     ],
     "merge": true,
@@ -9999,7 +9999,7 @@
       "Quaffing induces hallucination for 300 to 499 turns if blessed, 600 to 799 turns if uncursed, or 900 to 1099 turns if cursed (blocked by hallucination resistance).",
       "When quaffed without hallucination resistance, a blessed potion has a 1-in-3 chance (1-in-6 if uncursed) to also grant brief magical enlightenment and exercise Wisdom.",
       "Inhaling its vapors (or pouring it down a sink) only gives a harmless momentary vision.",
-      "Dipping a unicorn horn into it turns it into a potion of water. Created by mixing a potion of booze with a potion of gain level or gain energy."
+      "Dipping (#dip) a unicorn horn into it turns it into a potion of water. Created by mixing a potion of booze with a potion of gain level or gain energy."
     ],
     "merge": true,
     "magicItem": true,
@@ -10107,7 +10107,7 @@
       "Quaffing an uncursed or blessed potion also cures blindness and deafness; a blessed potion also cures fatal food poisoning (Sickness) and vomiting.",
       "Inhaling its vapors (or pouring it down a sink) restores 1 HP, exercises Constitution, and cures non-physical blindness and deafness if blessed.",
       "Throwing it at a monster fully heals it without angering it (and cures its blindness if blessed) \u2014 except against Pestilence, whose HP it halves instead.",
-      "Dipping a temporarily poisoned weapon or ammo into it washes off the poison.",
+      "Dipping (#dip) a temporarily poisoned weapon or ammo into it washes off the poison.",
       "Mixing with potions of speed, gain level, or gain energy produces potions of extra healing.",
       "Monsters (except Pestilence) will drink it defensively when wounded."
     ],
@@ -10145,7 +10145,7 @@
       "Quaffing an uncursed or blessed potion also cures fatal food poisoning (Sickness) and vomiting; a blessed potion also heals wounded legs (if unmounted).",
       "Inhaling its vapors (or pouring it down a sink) restores 2 HP, exercises Constitution, and cures non-physical blindness and deafness if uncursed or blessed.",
       "Throwing it at a monster fully heals it without angering it (and cures its blindness unless cursed) \u2014 except against Pestilence, whose HP it halves instead.",
-      "Dipping a temporarily poisoned weapon or ammo into it washes off the poison.",
+      "Dipping (#dip) a temporarily poisoned weapon or ammo into it washes off the poison.",
       "Mixing with potions of gain level or gain energy produces potions of full healing. Created by mixing potions of healing with speed, gain level, or gain energy.",
       "Monsters (except Pestilence) will drink it defensively when wounded."
     ],
@@ -10389,7 +10389,7 @@
       "Quaffing an uncursed or blessed potion also cures fatal food poisoning (Sickness) and vomiting, and heals wounded legs (blessed also heals a steed's legs when mounted). A blessed potion also restores 1 lost experience level (while lowering your max-reached level by 1).",
       "Inhaling its vapors (or pouring it down a sink) restores 3 HP, cures non-physical blindness and deafness, and exercises Constitution.",
       "Throwing it at a monster fully heals it and cures its blindness without angering it \u2014 except against Pestilence, whose HP it halves instead.",
-      "Dipping a temporarily poisoned weapon or ammo into it washes off the poison.",
+      "Dipping (#dip) a temporarily poisoned weapon or ammo into it washes off the poison.",
       "Mixing with a potion of gain level or gain energy produces a potion of gain ability. Created by mixing extra healing with gain level or gain energy.",
       "Monsters (except Pestilence) will drink it defensively when wounded."
     ],
@@ -10426,7 +10426,7 @@
       "Quaffing polymorphs you into a random monster (blocked by Unchanging); if blessed and you are in your natural form, it lets you choose your new form for 10 to 24 turns.",
       "Inhaling its vapors abuses Constitution; pouring it down a sink polymorphs the sink into a fountain, throne, altar, grave, or bare floor.",
       "Throwing it at a monster polymorphs it (1-in-25 chance to kill non-shapechangers via system shock, leaving no corpse) unless it resists. Splashing yourself polymorphs you unless blocked by Unchanging or Magic Resistance.",
-      "Dipping an eligible item into it (or dipping it into another potion) polymorphs the item into another item of the same class, breaking polypile conduct.",
+      "Dipping (#dip) an eligible item into it (or dipping it into another potion) polymorphs the item into another item of the same class, breaking polypile conduct.",
       "Non-shapechanger monsters below difficulty 6 may drink it to transform."
     ],
     "merge": true,
@@ -10463,7 +10463,7 @@
       "Quaffing restores 1 HP (if undiluted), adds extra nutrition (30 blessed, 20 uncursed, 10 cursed), and abuses Wisdom.",
       "Inhaling its vapors (or pouring it down a sink) confuses you for 1d5 turns.",
       "Throwing it at a monster confuses the target unless it resists.",
-      "Dipping an amethyst into it turns it into a potion of fruit juice; mixing with potions of gain level or gain energy produces potions of hallucination; mixing with enlightenment produces confusion. Created by mixing fruit juice with speed or enlightenment, or (2/3) confusion with gain level or gain energy."
+      "Dipping (#dip) an amethyst into it turns it into a potion of fruit juice; mixing with potions of gain level or gain energy produces potions of hallucination; mixing with enlightenment produces confusion. Created by mixing fruit juice with speed or enlightenment, or (2/3) confusion with gain level or gain energy."
     ],
     "merge": true,
     "magicItem": false,
@@ -10498,7 +10498,7 @@
       "Quaffing cures hallucination immediately. If blessed, deals 1 HP damage (unless you are a Healer). If uncursed or cursed (unless you are a Healer, who is immune), lowers a random attribute by 3 to 6 points (1 if poison resistant; blocked by fixed ability), deals 1d10 damage (+5 if cursed, or 1 to 2 if poison resistant), and abuses Constitution.",
       "Inhaling its vapors (or pouring it down a sink) deals 5 non-lethal HP damage (down to 1 HP) and abuses Constitution unless you are a Healer.",
       "Throwing it at a monster halves its HP (if above 2) unless it resists poison or has a disease/pestilence attack \u2014 except against Pestilence, whom it fully heals without angering.",
-      "Dipping an unpoisoned weapon or ammo into it coats it with poison. Cancellation turns it into a potion of fruit juice instead of water.",
+      "Dipping (#dip) an unpoisoned weapon or ammo into it coats it with poison. Cancellation turns it into a potion of fruit juice instead of water.",
       "Dipping a unicorn horn into it turns it into a potion of fruit juice; mixing it with fruit juice turns the fruit juice into sickness.",
       "Pestilence will drink it defensively to heal to full HP and gain +4 max HP (+8 if blessed)."
     ],
@@ -10534,7 +10534,7 @@
     "effects": [
       "Quaffing grants extra nutrition beyond its base 10: +30 if blessed, +20 if uncursed, or +10 if cursed (halved to +15/+10/+5 if diluted).",
       "Mixing with gain level or gain energy produces see invisible; mixing with speed or enlightenment produces booze; mixing with sickness turns it into sickness.",
-      "Created by dipping a unicorn horn into sickness, dipping an amethyst into booze, or canceling sickness or see invisible."
+      "Created by dipping (#dip) a unicorn horn into sickness, dipping an amethyst into booze, or canceling sickness or see invisible."
     ],
     "merge": true,
     "magicItem": false,
@@ -10569,7 +10569,7 @@
       "Quaffing immediately cures petrification (Stoned). Unless you have acid resistance, it deals 1d4 (blessed), 1d8 (uncursed), or 2d8 (cursed) damage and abuses Constitution.",
       "Inhaling its vapors abuses Constitution; pouring it down a sink cleans the drain.",
       "Throwing it at a monster deals 1d4 (blessed), 1d8 (uncursed), or 2d8 (cursed) damage unless the target has acid resistance or resists (splashing yourself deals the same damage unless acid resistant).",
-      "Dipping a lichen corpse into it performs a litmus test (turning its edges red, or orange if diluted) without consuming the potion. Dipping corrodeable items corrodes them. Mixing with any other potion always explodes, and ungreased bottles are destroyed by water rather than diluting.",
+      "Dipping (#dip) a lichen corpse into it performs a litmus test (turning its edges red, or orange if diluted) without consuming the potion. Dipping corrodeable items corrodes them. Mixing with any other potion always explodes, and ungreased bottles are destroyed by water rather than diluting.",
       "Monsters may throw it offensively at you unless they have seen you resist acid."
     ],
     "merge": true,
@@ -10604,7 +10604,7 @@
     "effects": [
       "Quaffing an unlit potion tastes smooth (or like castor oil if cursed) and abuses Wisdom. Quaffing a lit potion refreshes fire-loving forms and exercises Wisdom, or burns your face for 2d4 fire damage (4d4 if not fire-resistant or if only cold-resistant) and burns away green slime.",
       "Applying lights it as a burning Molotov cocktail; throwing a lit potion creates a fiery 3x3 explosion for 4d4 fire damage (3d4 if diluted).",
-      "Dipping an oil lamp or empty magic lamp into an unlit potion refills it (turning an empty magic lamp into an oil lamp; explodes for 6d6 fire damage if either is lit).",
+      "Dipping (#dip) an oil lamp or empty magic lamp into an unlit potion refills it (turning an empty magic lamp into an oil lamp; explodes for 6d6 fire damage if either is lit).",
       "Dipping a rusty or corroded weapon into an unlit, non-cursed potion reduces its rust and corrosion by 1 level each. Cursed oil spills on your hands/gloves, making them slippery for 2d10 turns; lit oil burns the dipped item.",
       "Pouring it down a sink leaves an oily film on the basin. Unlike other potions, oil does not boil away on hot ground."
     ],
@@ -10643,8 +10643,8 @@
       "Quaffing unholy water (cursed) heals chaotic, undead, or demon heroes for 2d6 HP and exercises Constitution; for lawful heroes it burns for 2d6 damage (and induces dread for neutrals). For all lycanthropes, it triggers beast form.",
       "Inhaling its vapors splits you if polymorphed into a gremlin, and shifts lycanthropes between human (blessed) and beast (cursed) form without curing lycanthropy.",
       "Throwing holy water deals 2d6 damage to undead, demons, lycanthropes, and vampire-shifters (reverting beast-form lycanthropes to human); unholy water heals them by 2d6 HP without angering them and shifts human-form lycanthropes to beasts. Any water splits gremlins and rusts iron golems for 1d6 damage.",
-      "Dipping an item into holy water uncurses it or blesses it; unholy water unblesses or curses it; uncursed water applies water damage (diluting potions, blanking scrolls, rusting iron, or wetting towels).",
-      "Dropping water on an altar and praying blesses it into holy water (co-aligned) or curses it into unholy water (cross-aligned). Created by dipping a unicorn horn into hallucination, blindness, or confusion or diluting potions that are not acid or oil."
+      "Dipping (#dip) an item into holy water uncurses it or blesses it; unholy water unblesses or curses it; uncursed water applies water damage (diluting potions, blanking scrolls, rusting iron, or wetting towels).",
+      "Dropping water on an altar and praying (#pray) blesses it into holy water (co-aligned) or curses it into unholy water (cross-aligned). Created by dipping a unicorn horn into hallucination, blindness, or confusion or diluting potions that are not acid or oil."
     ],
     "merge": true,
     "magicItem": false,
@@ -12773,7 +12773,7 @@
     "summary": "Escape spellbook that teaches a magical jumping spell (randomized spellbook cover when unidentified).",
     "effects": [
       "Takes 5 turns to read; writing with a magic marker has a base ink cost of 10, consuming 5 to 9 charges.",
-      "Casting lets you jump to a visible, unobstructed tile within squared distance 6 + 3 * skill level (9 at Unskilled, 12 at Basic, 15 at Skilled, 18 at Expert \u2014 up to 4 squares orthogonally or 3 diagonally at Expert); also triggered automatically by #jump if you lack innate jumping.",
+      "Casting lets you jump to a visible, unobstructed tile within squared distance 6 + 3 * skill level (9 at Unskilled, 12 at Basic, 15 at Skilled, 18 at Expert \u2014 up to 4 squares orthogonally or 3 diagonally at Expert); also triggered automatically by jumping (#jump) if you lack innate jumping.",
       "Unlike physical jumping, ignores encumbrance, hunger/strength limits, wounded legs, and Knight move restrictions, and can pull you out of pits, webs, lava, or bear traps (taking 1d10 damage and wounding your legs)."
     ],
     "merge": false,
@@ -14363,7 +14363,7 @@
     "description": "violet",
     "effects": [
       "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces.",
-      "Dipping it into a potion of booze neutralizes the potion into a potion of fruit juice (splitting off one if dipped into a stack), resetting its blessed status to uncursed and matching the amethyst's cursed status while leaving dilution unchanged."
+      "Dipping (#dip) it into a potion of booze neutralizes the potion into a potion of fruit juice (splitting off one if dipped into a stack), resetting its blessed status to uncursed and matching the amethyst's cursed status while leaving dilution unchanged."
     ],
     "merge": true,
     "magicItem": false,
@@ -14901,7 +14901,7 @@
     "summary": "Magical gray stone used to identify gems and other stones by rubbing them against it.",
     "effects": [
       "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces.",
-      "Applying it lets you rub another item on it. Rubbing a gem against a blessed touchstone\u2014or an uncursed touchstone as an Archeologist or Gnome\u2014identifies both the touchstone and the gem.",
+      "Applying it lets you rub another item on it. Rubbing (#rub) a gem against a blessed touchstone\u2014or an uncursed touchstone as an Archeologist or Gnome\u2014identifies both the touchstone and the gem.",
       "Rubbing a non-graystone gem or stone against a cursed touchstone can shatter the rubbed item unless it resists destruction.",
       "Rubbing a non-identifying touchstone leaves colored streaks (for gems, gemstone/mineral rings, wax, wood, gold, silver, or flimsy items) or scratch marks (for glass, gold, silver, and other hard items on non-touchstones). Gold and silver both scratch and leave streaks; cloth polishes it; liquids wet it."
     ],
