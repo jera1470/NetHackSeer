@@ -11488,7 +11488,7 @@
   {
     "name": "spellbook of dig",
     "description": "parchment",
-    "summary": "A Matter spellbook that teaches a digging beam identical to a wand of digging (randomized spellbook cover when unidentified).",
+    "summary": "Matter spellbook that teaches a digging beam identical to a wand of digging (randomized spellbook cover when unidentified).",
     "effects": [
       "Caveman's specialty spell (takes 32 turns to read; writing with a magic marker has a base ink cost of 50, consuming 25 to 49 charges).",
       "Casting functions like a wand of digging: firing horizontally sends a digging beam 8 to 25 squares through walls, trees, closed or secret doors, and solid rock (stopping after one tile in mazes, passing harmlessly through monsters, and charging/angering shopkeepers for shop walls or doors).",
@@ -11523,7 +11523,7 @@
   {
     "name": "spellbook of magic missile",
     "description": "vellum",
-    "summary": "An Attack spellbook that teaches a magic missile ray similar to a wand of magic missile (randomized spellbook cover when unidentified).",
+    "summary": "Attack spellbook that teaches a magic missile ray similar to a wand of magic missile (randomized spellbook cover when unidentified).",
     "effects": [
       "Wizard's specialty spell (takes 4 turns to read; writing with a magic marker has a base ink cost of 20, consuming 10 to 19 charges).",
       "Casting fires a bouncing magic missile ray 7 to 13 squares like a wand of magic missile, but deals (experience level / 2 + 1)d6 damage (instead of the wand's 2d6) adjusted by Intelligence (-3 at Int 9 or below, minimum 1; +1 at Int 14-18 if level 5+; +2 at Int 19-24 or Int 25 below level 14; +3 at Int 25 and level 14+), blocked by magic resistance and bounced by reflection.",
@@ -11557,7 +11557,7 @@
   {
     "name": "spellbook of fireball",
     "description": "ragged",
-    "summary": "An Attack spellbook that teaches an explosive fire spell related to a wand of fire (randomized spellbook cover when unidentified).",
+    "summary": "Attack spellbook that teaches an explosive fire spell related to a wand of fire (randomized spellbook cover when unidentified).",
     "effects": [
       "Takes 14 turns to read; writing with a magic marker has a base ink cost of 40, consuming 20 to 39 charges.",
       "Below Skilled in Attack spells, casting fires a fire beam 7 to 13 squares (like a wand of fire, except it stops before walls or obstacles instead of bouncing) and detonates a 3x3 fireball dealing 12d6 fire damage (ignoring fire-resistant targets, burning flammable items, and evaporating pools). Aiming at yourself explodes a 6d6 fireball centered on you; casting while swallowed strikes the engulfer directly.",
@@ -11591,7 +11591,7 @@
   {
     "name": "spellbook of cone of cold",
     "description": "dog eared",
-    "summary": "An Attack spellbook that teaches a freezing spell related to a wand of cold (randomized spellbook cover when unidentified).",
+    "summary": "Attack spellbook that teaches a freezing spell related to a wand of cold (randomized spellbook cover when unidentified).",
     "effects": [
       "Valkyrie's specialty spell (takes 23 turns to read; writing with a magic marker has a base ink cost of 40, consuming 20 to 39 charges).",
       "Below Skilled in Attack spells, casting fires a bouncing cold ray 7 to 13 squares like a wand of cold, dealing (experience level / 2 + 1)d6 cold damage adjusted by Intelligence (instead of the wand's 6d6), plus extra damage to fire-resistant monsters, blocked by cold resistance and bounced by reflection, freezing pools and lava, and shattering closed doors and potions. Casting while swallowed strikes the engulfer directly; aiming at yourself deals 6d6 cold damage and can shatter your potions unless cold-resistant.",
@@ -11625,7 +11625,7 @@
   {
     "name": "spellbook of sleep",
     "description": "mottled",
-    "summary": "An Enchantment spellbook that teaches a sleep ray similar to a wand of sleep (randomized spellbook cover when unidentified).",
+    "summary": "Enchantment spellbook that teaches a sleep ray similar to a wand of sleep (randomized spellbook cover when unidentified).",
     "effects": [
       "Takes 4 turns to read; writing with a magic marker has a base ink cost of 30, consuming 15 to 29 charges.",
       "Casting fires a bouncing sleep ray 7 to 13 squares like a wand of sleep, putting susceptible monsters to sleep for (experience level / 2 + 1)d25 turns (instead of the wand's 6d25 turns), revealing concealed mimics, blocked by sleep or magic resistance, and bounced by reflection.",
@@ -11659,7 +11659,7 @@
   {
     "name": "spellbook of finger of death",
     "description": "stained",
-    "summary": "An Attack spellbook that teaches a lethal death ray identical to a wand of death (randomized spellbook cover when unidentified).",
+    "summary": "Attack spellbook that teaches a lethal death ray identical to a wand of death (randomized spellbook cover when unidentified).",
     "effects": [
       "Takes 82 turns to read; writing with a magic marker has a base ink cost of 70, consuming 35 to 69 charges.",
       "Casting fires a bouncing death ray 7 to 13 squares like a wand of death, instantly killing living monsters with no saving throw, bouncing off walls and reflection, and having no effect on nonliving monsters, demons, vampiric shifters, or magic-resistant monsters\u2014except hitting Death heals him instead (boosting max HP by 50% and current HP by 150%).",
@@ -11693,7 +11693,7 @@
   {
     "name": "spellbook of light",
     "description": "cloth",
-    "summary": "A Divination spellbook that teaches an illumination spell identical to a wand of light (randomized spellbook cover when unidentified).",
+    "summary": "Divination spellbook that teaches an illumination spell identical to a wand of light (randomized spellbook cover when unidentified).",
     "effects": [
       "Takes 3 turns to read; writing with a magic marker has a base ink cost of 10, consuming 5 to 9 charges.",
       "Casting functions identically to a wand of light, illuminating the room or area around you and dealing 1 to 5 damage to you if you are in gremlin form."
@@ -11726,7 +11726,7 @@
   {
     "name": "spellbook of detect monsters",
     "description": "leathery",
-    "summary": "A Divination spellbook that teaches a monster-detection spell similar to a potion of monster detection (randomized spellbook cover when unidentified).",
+    "summary": "Divination spellbook that teaches a monster-detection spell similar to a potion of monster detection (randomized spellbook cover when unidentified).",
     "effects": [
       "Takes 3 turns to read; writing with a magic marker has a base ink cost of 10, consuming 5 to 9 charges.",
       "Below Skilled in Divination spells, casting reveals all monsters on the current level for one turn (like an uncursed potion of monster detection), or gives a strange feeling if none are present.",
@@ -11760,7 +11760,7 @@
   {
     "name": "spellbook of healing",
     "description": "white",
-    "summary": "A Healing spellbook that teaches a directional healing spell based on a potion of healing (randomized spellbook cover when unidentified).",
+    "summary": "Healing spellbook that teaches a directional healing spell based on a potion of healing (randomized spellbook cover when unidentified).",
     "effects": [
       "Takes 4 turns to read; writing with a magic marker has a base ink cost of 10, consuming 5 to 9 charges.",
       "Aiming at yourself heals 6d4 HP (unlike a potion of healing, it cannot raise your max HP) and cures blindness at Skilled or Expert in Healing spells.",
@@ -11794,7 +11794,7 @@
   {
     "name": "spellbook of knock",
     "description": "pink",
-    "summary": "A Matter spellbook that teaches an opening spell similar to a wand of opening (randomized spellbook cover when unidentified).",
+    "summary": "Matter spellbook that teaches an opening spell similar to a wand of opening (randomized spellbook cover when unidentified).",
     "effects": [
       "Takes 3 turns to read; writing with a magic marker has a base ink cost of 10, consuming 5 to 9 charges.",
       "Casting functions like a wand of opening: unlocks and opens closed doors, unlocks chests and boxes along the ray, lowers raised drawbridges, reveals box or door mimics, and opens bear traps, webs, or falling traps on targets.",
@@ -11828,7 +11828,7 @@
   {
     "name": "spellbook of force bolt",
     "description": "red",
-    "summary": "An Attack spellbook that teaches a kinetic force bolt similar to a wand of striking (randomized spellbook cover when unidentified).",
+    "summary": "Attack spellbook that teaches a kinetic force bolt similar to a wand of striking (randomized spellbook cover when unidentified).",
     "effects": [
       "Takes 4 turns to read; writing with a magic marker has a base ink cost of 10, consuming 5 to 9 charges.",
       "Casting functions like a wand of striking: fires a bolt that rolls to hit against monster AC (always hits if swallowed) for 2d12 physical damage adjusted by Intelligence, blocked by magic resistance.",
@@ -11862,7 +11862,7 @@
   {
     "name": "spellbook of confuse monster",
     "description": "orange",
-    "summary": "An Enchantment spellbook that teaches a spell similar to a scroll of confuse monster (randomized spellbook cover when unidentified).",
+    "summary": "Enchantment spellbook that teaches a spell similar to a scroll of confuse monster (randomized spellbook cover when unidentified).",
     "effects": [
       "Takes 4 turns to read; writing with a magic marker has a base ink cost of 10, consuming 5 to 9 charges.",
       "Casting makes your hands glow red, confusing the next monster you strike in melee (granting a single confusion charge per cast, unlike the scroll's multiple charges); if you are polymorphed into a non-humanoid, casting confuses you for 1 to 100 turns instead."
@@ -11895,7 +11895,7 @@
   {
     "name": "spellbook of cure blindness",
     "description": "yellow",
-    "summary": "A Healing spellbook that teaches a spell to cure blindness (randomized spellbook cover when unidentified).",
+    "summary": "Healing spellbook that teaches a spell to cure blindness (randomized spellbook cover when unidentified).",
     "effects": [
       "Takes 4 turns to read; writing with a magic marker has a base ink cost of 20, consuming 10 to 19 charges.",
       "Casting immediately cures your blindness (though you will still be unable to see if you are wearing a blindfold or towel)."
@@ -11928,7 +11928,7 @@
   {
     "name": "spellbook of drain life",
     "description": "velvet",
-    "summary": "An Attack spellbook that teaches a life-draining beam (randomized spellbook cover when unidentified).",
+    "summary": "Attack spellbook that teaches a life-draining beam (randomized spellbook cover when unidentified).",
     "effects": [
       "Takes 4 turns to read; writing with a magic marker has a base ink cost of 20, consuming 10 to 19 charges.",
       "Casting fires a beam that drains 1 experience level and one level's worth of current and max HP (adjusted by Intelligence) from hit monsters\u2014killing level 0 monsters or those reduced to 0 HP\u2014unless blocked by drain resistance or magic saving throw.",
@@ -11962,7 +11962,7 @@
   {
     "name": "spellbook of slow monster",
     "description": "light green",
-    "summary": "An Enchantment spellbook that teaches a slowing beam identical to a wand of slow monster (randomized spellbook cover when unidentified).",
+    "summary": "Enchantment spellbook that teaches a slowing beam identical to a wand of slow monster (randomized spellbook cover when unidentified).",
     "effects": [
       "Takes 4 turns to read; writing with a magic marker has a base ink cost of 20, consuming 10 to 19 charges.",
       "Casting functions identically to a wand of slow monster: fires a beam that slows hit monsters by one speed step (unless they resist) and disrupts a swirling engulfer to expel you if swallowed.",
@@ -11996,7 +11996,7 @@
   {
     "name": "spellbook of wizard lock",
     "description": "dark green",
-    "summary": "A Matter spellbook that teaches a locking beam identical to a wand of locking (randomized spellbook cover when unidentified).",
+    "summary": "Matter spellbook that teaches a locking beam identical to a wand of locking (randomized spellbook cover when unidentified).",
     "effects": [
       "Takes 5 turns to read; writing with a magic marker has a base ink cost of 20, consuming 10 to 19 charges.",
       "Casting functions identically to a wand of locking: closes and locks doors, chests, and boxes along the beam, raises lowered drawbridges, reveals box or door mimics, and closes holding traps on monsters.",
@@ -12030,7 +12030,7 @@
   {
     "name": "spellbook of create monster",
     "description": "turquoise",
-    "summary": "A Cleric spellbook that teaches a monster-summoning spell similar to a scroll of create monster (randomized spellbook cover when unidentified).",
+    "summary": "Cleric spellbook that teaches a monster-summoning spell similar to a scroll of create monster (randomized spellbook cover when unidentified).",
     "effects": [
       "Takes 5 turns to read; writing with a magic marker has a base ink cost of 20, consuming 10 to 19 charges.",
       "Casting functions like an uncursed scroll of create monster, summoning 1 random monster nearby (with a 1-in-73 chance of summoning 2 to 5 monsters instead)."
@@ -12063,7 +12063,7 @@
   {
     "name": "spellbook of detect food",
     "description": "cyan",
-    "summary": "A Divination spellbook that teaches a food-detection spell similar to a scroll of food detection (randomized spellbook cover when unidentified).",
+    "summary": "Divination spellbook that teaches a food-detection spell similar to a scroll of food detection (randomized spellbook cover when unidentified).",
     "effects": [
       "Takes 5 turns to read; writing with a magic marker has a base ink cost of 20, consuming 10 to 19 charges.",
       "Casting functions like a scroll of food detection, revealing all food on the level (including inside containers or monster inventories); unlike other spells, it can still be cast while fainting or starving without draining nutrition.",
@@ -12097,7 +12097,7 @@
   {
     "name": "spellbook of cause fear",
     "description": "light blue",
-    "summary": "An Enchantment spellbook that teaches a fear spell similar to reading a scroll of scare monster (randomized spellbook cover when unidentified).",
+    "summary": "Enchantment spellbook that teaches a fear spell similar to reading a scroll of scare monster (randomized spellbook cover when unidentified).",
     "effects": [
       "Takes 8 turns to read; writing with a magic marker has a base ink cost of 30, consuming 15 to 29 charges.",
       "Casting functions like reading an uncursed scroll of scare monster, causing all monsters in your line of sight to flee unless they resist magic."
@@ -12130,7 +12130,7 @@
   {
     "name": "spellbook of clairvoyance",
     "description": "dark blue",
-    "summary": "A Divination spellbook that teaches a vicinity-mapping spell (randomized spellbook cover when unidentified).",
+    "summary": "Divination spellbook that teaches a vicinity-mapping spell (randomized spellbook cover when unidentified).",
     "effects": [
       "Samurai's specialty spell (takes 8 turns to read; writing with a magic marker has a base ink cost of 30, consuming 15 to 29 charges).",
       "Casting reveals terrain, traps, and objects in the vicinity around you (from 9 squares left to 10 right, and 5 squares up to 6 down), unless clairvoyance is blocked (such as by wearing a cornuthaum).",
@@ -12164,7 +12164,7 @@
   {
     "name": "spellbook of cure sickness",
     "description": "indigo",
-    "summary": "A Healing spellbook that teaches a spell to cure fatal illness and sliming (randomized spellbook cover when unidentified).",
+    "summary": "Healing spellbook that teaches a spell to cure fatal illness and sliming (randomized spellbook cover when unidentified).",
     "effects": [
       "Healer's specialty spell (takes 8 turns to read; writing with a magic marker has a base ink cost of 30, consuming 15 to 29 charges).",
       "Casting immediately cures fatal sickness (such as food poisoning or pestilence) and removes green slime."
@@ -12197,7 +12197,7 @@
   {
     "name": "spellbook of charm monster",
     "description": "magenta",
-    "summary": "An Enchantment spellbook that teaches a taming spell similar to a scroll of taming (randomized spellbook cover when unidentified).",
+    "summary": "Enchantment spellbook that teaches a taming spell similar to a scroll of taming (randomized spellbook cover when unidentified).",
     "effects": [
       "Tourist's specialty spell (takes 17 turns to read; writing with a magic marker has a base ink cost of 50, consuming 25 to 49 charges).",
       "Casting functions like a scroll of taming (uncursed below Skilled, blessed at Skilled or Expert in Enchantment spells), attempting to tame all adjacent monsters, your steed, or your engulfer if swallowed unless they resist magic, and pacifying shopkeepers even if they resist."
@@ -12230,7 +12230,7 @@
   {
     "name": "spellbook of haste self",
     "description": "purple",
-    "summary": "An Escape spellbook that teaches a temporary speed spell based on a potion of speed (randomized spellbook cover when unidentified).",
+    "summary": "Escape spellbook that teaches a temporary speed spell based on a potion of speed (randomized spellbook cover when unidentified).",
     "effects": [
       "Barbarian's specialty spell (takes 10 turns to read; writing with a magic marker has a base ink cost of 30, consuming 15 to 29 charges).",
       "Casting grants temporary very fast speed for 100 to 109 turns below Skilled in Escape spells, or 160 to 169 turns at Skilled or Expert (unlike a potion of speed, it never heals wounded legs or grants intrinsic speed)."
@@ -12263,7 +12263,7 @@
   {
     "name": "spellbook of detect unseen",
     "description": "violet",
-    "summary": "A Divination spellbook that teaches a secret-detection spell identical to a wand of secret door detection (randomized spellbook cover when unidentified).",
+    "summary": "Divination spellbook that teaches a secret-detection spell identical to a wand of secret door detection (randomized spellbook cover when unidentified).",
     "effects": [
       "Takes 10 turns to read; writing with a magic marker has a base ink cost of 30, consuming 15 to 29 charges.",
       "Casting functions identically to a wand of secret door detection, revealing all secret doors, secret corridors, traps, and invisible or hidden monsters within an 8-square radius around you (does nothing while swallowed)."
@@ -12296,7 +12296,7 @@
   {
     "name": "spellbook of levitation",
     "description": "tan",
-    "summary": "An Escape spellbook that teaches a levitation spell similar to a potion of levitation (randomized spellbook cover when unidentified).",
+    "summary": "Escape spellbook that teaches a levitation spell similar to a potion of levitation (randomized spellbook cover when unidentified).",
     "effects": [
       "Takes 14 turns to read; writing with a magic marker has a base ink cost of 40, consuming 20 to 39 charges.",
       "Below Skilled in Escape spells, casting grants temporary levitation for 10 to 149 turns (plus 1 turn if not already levitating), lifting you out of pits and over water or traps.",
@@ -12330,7 +12330,7 @@
   {
     "name": "spellbook of extra healing",
     "description": "plaid",
-    "summary": "A Healing spellbook that teaches a directional healing spell based on a potion of extra healing (randomized spellbook cover when unidentified).",
+    "summary": "Healing spellbook that teaches a directional healing spell based on a potion of extra healing (randomized spellbook cover when unidentified).",
     "effects": [
       "Takes 12 turns to read; writing with a magic marker has a base ink cost of 30, consuming 15 to 29 charges.",
       "Aiming at yourself heals 6d8 HP and cures blindness (unlike a potion of extra healing, it cannot raise your max HP, nor does it cure sickness, hallucination, or wounded legs).",
@@ -12364,7 +12364,7 @@
   {
     "name": "spellbook of restore ability",
     "description": "light brown",
-    "summary": "A Healing spellbook that teaches a stat-restoration spell similar to a potion of restore ability (randomized spellbook cover when unidentified).",
+    "summary": "Healing spellbook that teaches a stat-restoration spell similar to a potion of restore ability (randomized spellbook cover when unidentified).",
     "effects": [
       "Monk's specialty spell (takes 17 turns to read; writing with a magic marker has a base ink cost of 40, consuming 20 to 39 charges).",
       "Below Skilled in Healing spells, casting restores one lowered attribute; at Skilled or Expert, it restores all lowered attributes (like a blessed potion of restore ability). Unlike the potion, the spell never restores lost experience levels, and unlike other spells it can still be cast when your Strength is below 4."
@@ -12397,7 +12397,7 @@
   {
     "name": "spellbook of invisibility",
     "description": "dark brown",
-    "summary": "An Escape spellbook that teaches a temporary invisibility spell similar to an uncursed potion of invisibility (randomized spellbook cover when unidentified).",
+    "summary": "Escape spellbook that teaches a temporary invisibility spell similar to an uncursed potion of invisibility (randomized spellbook cover when unidentified).",
     "effects": [
       "Ranger's specialty spell (takes 17 turns to read; writing with a magic marker has a base ink cost of 40, consuming 20 to 39 charges).",
       "Casting grants temporary invisibility for 6d100 + 100 (106 to 700) turns, even at Skilled or Expert (never permanent invisibility). If you are wearing a mummy wrapping, the spell fails to penetrate it and only makes you feel itchy underneath."
@@ -12430,7 +12430,7 @@
   {
     "name": "spellbook of detect treasure",
     "description": "gray",
-    "summary": "A Divination spellbook that teaches an object-detection spell similar to a potion of object detection (randomized spellbook cover when unidentified).",
+    "summary": "Divination spellbook that teaches an object-detection spell similar to a potion of object detection (randomized spellbook cover when unidentified).",
     "effects": [
       "Rogue's specialty spell (takes 17 turns to read; writing with a magic marker has a base ink cost of 40, consuming 20 to 39 charges).",
       "Casting functions like a potion of object detection, revealing all objects on the current level (including buried items, items inside containers, and items carried by monsters).",
@@ -12464,7 +12464,7 @@
   {
     "name": "spellbook of remove curse",
     "description": "wrinkled",
-    "summary": "A Cleric spellbook that teaches a curse-removal spell similar to a scroll of remove curse (randomized spellbook cover when unidentified).",
+    "summary": "Cleric spellbook that teaches a curse-removal spell similar to a scroll of remove curse (randomized spellbook cover when unidentified).",
     "effects": [
       "Priest's specialty spell (takes 12 turns to read; writing with a magic marker has a base ink cost of 30, consuming 15 to 29 charges).",
       "Below Skilled in Cleric spells, casting acts like an uncursed scroll of remove curse, uncursing worn or wielded items (including your steed's saddle, in-use leashes, and any loadstones in your inventory).",
@@ -12498,7 +12498,7 @@
   {
     "name": "spellbook of magic mapping",
     "description": "dusty",
-    "summary": "A Divination spellbook that teaches a level-mapping spell similar to an uncursed scroll of magic mapping (randomized spellbook cover when unidentified).",
+    "summary": "Divination spellbook that teaches a level-mapping spell similar to an uncursed scroll of magic mapping (randomized spellbook cover when unidentified).",
     "effects": [
       "Archeologist's specialty spell (takes 37 turns to read; writing with a magic marker has a base ink cost of 50, consuming 25 to 49 charges).",
       "Casting functions like an uncursed scroll of magic mapping, revealing the entire level's terrain, walls, stairs, and secret corridors (unlike a blessed scroll, it never converts secret doors).",
@@ -12532,11 +12532,11 @@
   {
     "name": "spellbook of identify",
     "description": "bronze",
-    "summary": "A Divination spellbook that teaches an item-identification spell similar to a scroll of identify (randomized spellbook cover when unidentified).",
+    "summary": "Divination spellbook that teaches an item-identification spell similar to a scroll of identify (randomized spellbook cover when unidentified).",
     "effects": [
       "Takes 14 turns to read; writing with a magic marker has a base ink cost of 30, consuming 15 to 29 charges.",
       "Below Skilled in Divination spells, casting acts like an uncursed scroll of identify, usually identifying 1 inventory item with a 1-in-5 chance of identifying 2 to 4 items or your entire inventory.",
-      "At Skilled or Expert, casting acts like a blessed scroll of identify, identifying 2 to 4 items or your entire inventory (with a 1-in-5 chance of only 1 item, bumped to 2 if Luck is positive, with the rest being also 1-in-5)."
+      "At Skilled or Expert, casting acts like a blessed scroll of identify, (1-in-5 chance each for 1 item, 2, 3, 4, or your entire inventory; 1 is bumped to 2 if Luck is positive)."
     ],
     "merge": false,
     "magicItem": true,
@@ -12566,7 +12566,7 @@
   {
     "name": "spellbook of turn undead",
     "description": "copper",
-    "summary": "A Cleric spellbook that teaches an undead-repelling and revival beam similar to a wand of undead turning (randomized spellbook cover when unidentified).",
+    "summary": "Cleric spellbook that teaches an undead-repelling and revival beam similar to a wand of undead turning (randomized spellbook cover when unidentified).",
     "effects": [
       "Knight's specialty spell (takes 50 turns to read; writing with a magic marker has a base ink cost of 60, consuming 30 to 59 charges).",
       "Casting functions like a wand of undead turning: fires a beam that deals 1d8 damage (adjusted by Intelligence) to undead and vampiric shifters and makes them flee unless they resist magic, while un-turning any frightened monsters.",
@@ -12600,7 +12600,7 @@
   {
     "name": "spellbook of polymorph",
     "description": "silver",
-    "summary": "A Matter spellbook that teaches a transformation beam identical to a wand of polymorph (randomized spellbook cover when unidentified).",
+    "summary": "Matter spellbook that teaches a transformation beam identical to a wand of polymorph (randomized spellbook cover when unidentified).",
     "effects": [
       "Takes 50 turns to read; writing with a magic marker has a base ink cost of 60, consuming 30 to 59 charges.",
       "Casting functions identically to a wand of polymorph: fires a beam that polymorphs hit monsters (with a 1-in-25 chance of killing non-shapechangers by system shock), blocked by magic resistance or a magic saving throw.",
@@ -12634,7 +12634,7 @@
   {
     "name": "spellbook of teleport away",
     "description": "gold",
-    "summary": "An Escape spellbook that teaches a teleportation beam identical to a wand of teleportation (randomized spellbook cover when unidentified).",
+    "summary": "Escape spellbook that teaches a teleportation beam identical to a wand of teleportation (randomized spellbook cover when unidentified).",
     "effects": [
       "Takes 38 turns to read; writing with a magic marker has a base ink cost of 60, consuming 30 to 59 charges.",
       "Casting functions identically to a wand of teleportation: fires a beam that randomly teleports hit monsters elsewhere on the level (revealing mimics, and revealing invisible monsters if they fail to teleport) and teleports objects and non-headstone engravings along the beam.",
@@ -12668,7 +12668,7 @@
   {
     "name": "spellbook of create familiar",
     "description": "glittering",
-    "summary": "A Cleric spellbook that teaches a spell to summon a tame pet (randomized spellbook cover when unidentified).",
+    "summary": "Cleric spellbook that teaches a spell to summon a tame pet (randomized spellbook cover when unidentified).",
     "effects": [
       "Takes 44 turns to read; writing with a magic marker has a base ink cost of 60, consuming 30 to 59 charges.",
       "Casting summons a tame monster nearby with no starting inventory: a 1-in-3 chance of your role's starting pet type, otherwise a random monster scaled by your Cleric spell skill (up to +3 difficulty at Unskilled, +6 at Basic, +9 at Skilled, or +12 at Expert)."
@@ -12701,11 +12701,11 @@
   {
     "name": "spellbook of cancellation",
     "description": "shining",
-    "summary": "A Matter spellbook that teaches a cancellation beam identical to a wand of cancellation (randomized spellbook cover when unidentified).",
+    "summary": "Matter spellbook that teaches a cancellation beam identical to a wand of cancellation (randomized spellbook cover when unidentified).",
     "effects": [
       "Takes 66 turns to read; writing with a magic marker has a base ink cost of 70, consuming 35 to 69 charges.",
       "Casting functions identically to a wand of cancellation: fires a beam that cancels hit monsters (suppressing special abilities, reverting shapeshifters and hiding mimics, and instantly killing clay golems) unless resisted.",
-      "Cancels hit objects (removing enchantments/charges, unblessing/uncursed status, blanking scrolls and other spellbooks except the Book of the Dead, diluting potions to water or fruit juice, and stopping non-Rider troll corpses from reviving), erases non-headstone engravings, and detonates magical traps (20+3d6 damage).",
+      "Cancels hit objects (removing enchantments/charges, removing blessed or cursed status, blanking scrolls and other spellbooks except the Book of the Dead, diluting potions to water or fruit juice, and stopping non-Rider troll corpses from reviving), erases non-headstone engravings, and detonates magical traps (20+3d6 damage).",
       "Aiming at yourself cancels your entire inventory and unpolymorphs you (killing you in clay golem form); aiming down cancels your steed if ridden."
     ],
     "merge": false,
@@ -12736,7 +12736,7 @@
   {
     "name": "spellbook of protection",
     "description": "dull",
-    "summary": "A Cleric spellbook that teaches a spell granting temporary magical AC protection (randomized spellbook cover when unidentified).",
+    "summary": "Cleric spellbook that teaches a spell granting temporary magical AC protection (randomized spellbook cover when unidentified).",
     "effects": [
       "Takes 5 turns to read; writing with a magic marker has a base ink cost of 10, consuming 5 to 9 charges.",
       "Casting grants temporary AC protection (stacking with diminishing returns based on your experience level, existing spell protection, and natural AC).",
@@ -12770,11 +12770,11 @@
   {
     "name": "spellbook of jumping",
     "description": "thin",
-    "summary": "An Escape spellbook that teaches a magical jumping spell (randomized spellbook cover when unidentified).",
+    "summary": "Escape spellbook that teaches a magical jumping spell (randomized spellbook cover when unidentified).",
     "effects": [
       "Takes 5 turns to read; writing with a magic marker has a base ink cost of 10, consuming 5 to 9 charges.",
-      "Casting lets you jump to a visible, unobstructed tile within squared distance 6 + 3 * skill_level (9 at Unskilled, 12 at Basic, 15 at Skilled, 18 at Expert \u2014 up to 4 squares orthogonally or 3 diagonally at Expert); also triggered automatically by #jump if you lack innate jumping.",
-      "Unlike physical jumping, ignores encumbrance, hunger/strength limits, wounded legs, and Knight move restrictions, and can pull you out of pits, webs, lava, or (with consequence) bear traps (taking 1d10 damage and wounding legs)."
+      "Casting lets you jump to a visible, unobstructed tile within squared distance 6 + 3 * skill level (9 at Unskilled, 12 at Basic, 15 at Skilled, 18 at Expert \u2014 up to 4 squares orthogonally or 3 diagonally at Expert); also triggered automatically by #jump if you lack innate jumping.",
+      "Unlike physical jumping, ignores encumbrance, hunger/strength limits, wounded legs, and Knight move restrictions, and can pull you out of pits, webs, lava, or bear traps (taking 1d10 damage and wounding your legs)."
     ],
     "merge": false,
     "magicItem": true,
@@ -12804,7 +12804,7 @@
   {
     "name": "spellbook of stone to flesh",
     "description": "thick",
-    "summary": "A Healing spellbook that teaches a beam turning stone and mineral matter into flesh (randomized spellbook cover when unidentified).",
+    "summary": "Healing spellbook that teaches a beam turning stone and mineral matter into flesh (randomized spellbook cover when unidentified).",
     "effects": [
       "Takes 4 turns to read; writing with a magic marker has a base ink cost of 30, consuming 15 to 29 charges.",
       "Fires a beam that turns stone golems into flesh golems, reveals mimics disguised as stone objects/furniture, and partially erases floor engravings in stone.",
@@ -12839,7 +12839,7 @@
   {
     "name": "spellbook of chain lightning",
     "description": "checkered",
-    "summary": "An Attack spellbook that teaches a radiating chain lightning spell (randomized spellbook cover when unidentified).",
+    "summary": "Attack spellbook that teaches a radiating chain lightning spell (randomized spellbook cover when unidentified).",
     "effects": [
       "Takes 6 turns to read; writing with a magic marker has a base ink cost of 20, consuming 10 to 19 charges.",
       "Casting radiates lightning bolts in all 8 directions (initial strength 2), automatically avoiding peaceful and tame monsters and never striking the same square twice.",
@@ -12873,7 +12873,7 @@
   {
     "name": "spellbook of blank paper",
     "description": "plain",
-    "summary": "A blank spellbook containing no spell, used as blank paper for writing spellbooks with a magic marker.",
+    "summary": "Blank spellbook containing no spell, used as blank paper for writing spellbooks with a magic marker.",
     "effects": [
       "Reading takes 1 turn, reveals that the spellbook is blank, and identifies it without teaching any spell.",
       "Can be written into with a magic marker to create another spellbook (consuming 5*level to 10*level - 1 charges).",
@@ -12907,11 +12907,11 @@
   {
     "name": "novel",
     "description": "paperback",
-    "summary": "A non-magical paperback novel with a Terry Pratchett tribute title.",
+    "summary": "Non-magical paperback novel with a Terry Pratchett tribute title.",
     "effects": [
       "Reading takes 1 turn, displays a tribute quote, breaks illiterate conduct, and grants a one-time bonus of 20 XP.",
       "Cannot be written with a magic marker (attempting to do so fails and has a 1-in-3 chance to tear up the blank paper).",
-      "Turns into a spellbook of blank paper if wetted or cancelled."
+      "Turns into a spellbook of blank paper if wetted or canceled."
     ],
     "merge": false,
     "magicItem": false,
@@ -12941,9 +12941,9 @@
   {
     "name": "Book of the Dead",
     "description": "papyrus",
-    "summary": "The unique artifact spellbook required to perform the Invocation on the vibrating square; cannot be wished for, written, or erased.",
+    "summary": "Unique artifact spellbook required to perform the Invocation on the vibrating square; cannot be wished for, written, or erased.",
     "effects": [
-      "Takes 2 turns to read (including while blind) and exercises Wisdom; cannot be written with a magic marker or cancelled into blank paper.",
+      "Takes 2 turns to read (including while blind) and exercises Wisdom; cannot be written with a magic marker or canceled into blank paper.",
       "On the vibrating square (not on stairs): performs the Invocation to open the Sanctum if uncursed, your Candelabrum of Invocation has 7 lit candles and is uncursed, and you rang an uncursed Bell of Opening within the last 5 turns; fails if cursed, and raises the dead if a relic is unprepared.",
       "Elsewhere: blessed pacifies visible undead (taming same-alignment undead within distance 4, scaring others); uncursed prints a harmless message; cursed raises the dead (summoning hostile undead, reviving carried corpses, and with a 1-in-3 chance to summon a hostile master lich or nalfeshnee)."
     ],
