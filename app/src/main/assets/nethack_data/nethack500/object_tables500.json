@@ -327,10 +327,94 @@
     "crystal ball": {
       "formulas": [
         {
-          "label": "Backfire Check",
-          "matchEffect": "Backfire",
-          "expression": "backfires if cursed or rnd(oops) > Int\noops = 8 (quest artifact) | 16 (blessed) | 20 (uncursed)",
-          "note": "Int is current Intelligence. Mishap duration is rnd(100 - 3 * Int) turns; unblessed non-artifacts have a 1-in-5 chance to explode instead of 1-in-4."
+          "label": "Backfire Check & Duration",
+          "matchEffect": "backfires",
+          "expression": "Backfires when cursed or `rnd(oops) > Int`, where `oops` is `8` (quest artifact), `16` (blessed), or `20` (uncursed). Lasts `rnd(100 - 3 * Int)` turns.",
+          "note": "Int is current Intelligence. impair sets the duration for confusion, blindness, or hallucination mishaps."
+        }
+      ],
+      "tables": [
+        {
+          "title": "Mishap Outcomes",
+          "matchEffect": "backfires",
+          "headers": [
+            "Outcome",
+            "Message",
+            "Blessed / Artifact",
+            "Other"
+          ],
+          "rows": [
+            [
+              "No extra effect",
+              "...is too much to comprehend!",
+              "25% (1/4)",
+              "20% (1/5)"
+            ],
+            [
+              "Confusion",
+              "...confuses you!",
+              "25% (1/4)",
+              "20% (1/5)"
+            ],
+            [
+              "Blindness",
+              "...damages your vision!",
+              "25% (1/4)",
+              "20% (1/5)"
+            ],
+            [
+              "Hallucination",
+              "...zaps your mind!",
+              "25% (1/4)",
+              "20% (1/5)"
+            ],
+            [
+              "Explosion",
+              "...explodes!",
+              "0%",
+              "20% (1/5)"
+            ]
+          ],
+          "note": "Blind resistance blocks blindness (\"...assaults your vision. You are unaffected!\"). Explosion destroys the ball and deals 1-30 physical damage (halved by half physical damage)."
+        },
+        {
+          "title": "What You Can Scry For",
+          "matchEffect": "Scrying",
+          "headers": [
+            "Symbol",
+            "Detects"
+          ],
+          "rows": [
+            [
+              "Furniture (e.g. _ # < >)",
+              "Matching dungeon features (altars, sinks, etc.)"
+            ],
+            [
+              "Object class (e.g. / ? ! =)",
+              "Matching objects on the level"
+            ],
+            [
+              "Monster class (a-z, A-Z, etc.)",
+              "Matching monsters on the level"
+            ],
+            [
+              "Boulder (0)",
+              "Boulders on the level"
+            ],
+            [
+              "] or m",
+              "Mimics (checked before armor)"
+            ],
+            [
+              "^",
+              "All traps on the level"
+            ],
+            [
+              "Any other character",
+              "Random distance rumor to Delphi, Medusa, Castle, or Wizard's tower"
+            ]
+          ],
+          "note": "Furniture is checked before objects, so _ locates altars and other furniture instead of iron chains."
         }
       ]
     },

@@ -7502,12 +7502,12 @@
     "summary": "Magical scrying orb that locates objects, monsters, or dungeon features by symbol, appearing as a glass orb when unidentified.",
     "effects": [
       "Generates with 3-7 charges; cannot be used while Blind.",
-      "Backfire check when charged: if cursed, or on a failed Intelligence check (harder when uncursed, easier when blessed, easiest for a quest artifact), consumes 1 charge and triggers a random mishap (1-in-4 if blessed/artifact, 1-in-5 otherwise): comprehension failure, confusion, blindness (unless blind-resistant), hallucination (duration decreases with higher Intelligence), or explosion (unblessed non-artifacts only: destroys ball for up to 30 physical damage).",
-      "Scrying: consumes 1 charge, immobilizes you for 1d10 turns, and prompts for a symbol to detect matching dungeon furniture, object class (or boulders), monster class (including mimics), or traps (^).",
-      "If no matching targets exist, prints \"The vision is unclear.\" (1-in-100 chance to see the Wizard of Yendor gazing back); unrecognized symbols show a random level rumor.",
-      "When hallucinating: consumes 1 charge and immobilizes you for 1d4 turns with psychedelic visions without scrying.",
-      "When empty (0 charges): immobilizes you for 1d2 turns with an unclear vision; if cancelled (< 0 charges), implodes harmlessly and is destroyed.",
-      "Recharging via scroll of charging: cursed zeroes charges and curses; uncursed adds 1-2 charges (max 7) and uncurses; blessed sets to 7 and blesses."
+      "When charged, backfires if cursed or on a failed Intelligence check, consuming 1 charge and triggering a random mishap.",
+      "Scrying consumes 1 charge, immobilizes you for 1-10 turns, and prompts for a symbol to detect matching features, objects, monsters, or traps.",
+      "If nothing matches, prints \"The vision is unclear.\" (1% chance to see the Wizard of Yendor); unrecognized symbols give a random landmark rumor.",
+      "When hallucinating, consumes 1 charge and immobilizes you for 1-4 turns with harmless visions instead of scrying.",
+      "When empty (0 charges), immobilizes you for 1-2 turns with an unclear vision; if canceled (< 0 charges), implodes harmlessly and is destroyed.",
+      "Rechargeable with a scroll of charging (cursed zeroes and curses; uncursed adds 1-2 up to 7 and uncurses; blessed sets to 7 and blesses)."
     ],
     "merge": false,
     "magicItem": true,

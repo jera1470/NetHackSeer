@@ -615,12 +615,6 @@ fun DetailScreenContent(
                         ) {
                             Column(modifier = Modifier.padding(12.dp)) {
                                 Text(
-                                    text = "Summary",
-                                    style = Typography.labelLarge,
-                                    color = MaterialTheme.colorScheme.secondary,
-                                    modifier = Modifier.padding(bottom = 4.dp)
-                                )
-                                Text(
                                     text = details.summary,
                                     style = Typography.bodyLarge
                                 )
