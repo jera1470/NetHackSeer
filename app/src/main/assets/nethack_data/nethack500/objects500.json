@@ -6476,8 +6476,7 @@
       "Worn around the neck (amulet slot; one amulet at a time). Also known internally as \"amulet of telepathy\" when wishing or naming.",
       "Grants Telepathy while worn: senses minded monsters within 8 tiles when sighted, or across the entire level when Blind. Auto-identifies when put on if you are Blind (and a minded monster is present) or invisible (letting you sense yourself).",
       "Increases vulnerability to mind flayer psychic blasts (locks onto your telepathy).",
-      "Eating while polymorphed: 1-in-5 chance to grant permanent Telepathy (kept on revert).",
-      "Metallic (iron): can rust."
+      "Eating while polymorphed: 1-in-5 chance to grant permanent Telepathy (kept on revert)."
     ],
     "merge": false,
     "magicItem": true,
@@ -6650,10 +6649,10 @@
     "description": "square",
     "summary": "Enchanted amulet that permanently changes your sex and disintegrates when worn (randomized amulet appearance when unidentified).",
     "effects": [
+      "Can be randomly generated as an amulet (11.5% among all amulets); generates cursed 90.5% of the time (9% uncursed, 0.5% blessed).",
       "Worn around the neck (amulet slot; one amulet at a time).",
-      "Immediately changes your sex when put on (unless Unchanging) and disintegrates.",
-      "If polymorphed into a single-gender monster, changes only your base sex and does not auto-identify.",
-      "Generates cursed 90% of the time.",
+      "Immediately changes your sex when put on (unless Unchanging), prints \"You are suddenly very feminine/masculine!\", updates your role/rank title if applicable, and disintegrates.",
+      "If polymorphed into a single-gender monster (or already Unchanging), only changes your base sex (if not Unchanging), prints \"You don't feel like yourself.\", does not auto-identify (prompts to call it instead), and still disintegrates.",
       "Eating while polymorphed: 1-in-5 chance to permanently change your sex and auto-identify."
     ],
     "merge": false,
