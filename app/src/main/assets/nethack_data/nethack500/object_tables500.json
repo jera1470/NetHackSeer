@@ -1157,6 +1157,42 @@
       "templateRefs": [
         "invocation_ritual"
       ]
+    },
+    "aklys": {
+      "tables": [
+        {
+          "title": "Tethered Return Outcomes",
+          "matchEffect": "Tethered:",
+          "headers": [
+            "Outcome",
+            "Normal",
+            "Impaired*"
+          ],
+          "rows": [
+            [
+              "Returns to your hand",
+              "98.01%",
+              "0%"
+            ],
+            [
+              "Lands at/beneath feet",
+              "0.495%",
+              "49.5%"
+            ],
+            [
+              "Hits your arm (2-4 dmg)",
+              "0.495%",
+              "49.5%"
+            ],
+            [
+              "Fails to return (stays at target)",
+              "1%",
+              "1%"
+            ]
+          ],
+          "note": "*Impaired means Confused, Stunned, Blind, Hallucinating, or Fumbling. Arm damage is reduced by half physical damage; if swallowed, a failed catch or failed return leaves it inside the engulfer."
+        }
+      ]
     }
   }
 }

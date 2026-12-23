@@ -2238,8 +2238,11 @@
     "description": "thonged club",
     "summary": "Iron throwing club attached to a leather thong, appearing as a thonged club when unidentified.",
     "effects": [
+      "Can be randomly generated as a weapon (0.8% among all weapons); also spawned on humanoid monsters using the random melee weapon table.",
       "Usable in melee or thrown (counts as a throwing weapon) using Club skill.",
-      "Tethered: automatically returns to your hand when thrown while wielded (with a limited throwing range of four tiles)."
+      "Tethered: usually returns to your hand when thrown while wielded as your primary weapon (max throwing range of 4 tiles), though there is a small chance it fails to return, drops at your feet, or hits your arm.",
+      "Because it is tethered, it is skipped by auto-quivering and cannot be knocked out of your hand by certain weapon-drop effects (like slippery fingers).",
+      "Metallic (iron): can rust."
     ],
     "merge": false,
     "magicItem": false,
@@ -4449,10 +4452,12 @@
     "description": "apron",
     "summary": "Protective lab apron favored by alchemists, always appearing as an apron when unidentified.",
     "effects": [
-      "Worn in the cloak slot.",
+      "Can be randomly generated as armor (1.1% among all armor).",
+      "Worn in the cloak slot; auto-identifies its enchantment when put on.",
       "Grants both Poison Resistance and Acid Resistance while worn.",
-      "Reduces the chance of non-acid, uncursed potion-mixing explosions from 1-in-10 to 1-in-30 while worn.",
-      "Can be read (unless blind) to view its message, which breaks illiterate conduct.",
+      "Reduces the chance of uncursed, non-acid (and unlit oil) potion-mixing explosions from 1-in-10 to 1-in-30 while worn.",
+      "Can be read (unless Blind) to view its message, which breaks illiterate conduct.",
+      "If you polymorph into a form that cannot wear cloaks, the knot pulls apart and it drops safely to the floor.",
       "Non-metallic (cloth): does not penalize spellcasting, but can burn or rot."
     ],
     "merge": false,
@@ -4465,7 +4470,7 @@
     "zapDirection": null,
     "subCategory": "ARM_CLOAK",
     "material": "CLOTH",
-    "property": "MR_POISON",
+    "property": "MR_POISON|MR_ACID",
     "symbol": "ARMOR_CLASS",
     "probability": 11,
     "delay": 0,
@@ -14511,7 +14516,10 @@
     "name": "agate",
     "description": "orange",
     "effects": [
-      "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces."
+      "Can be randomly generated as a gem (1.2% among all gems).",
+      "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces.",
+      "Valuable orange gemstone (worth 200 zm); throwing it to a unicorn accepts it as a gem (boosting Luck for co-aligned unicorns), and rubbing (#rub) it on a blessed touchstone (or uncursed for Archeologists/Gnomes) identifies it.",
+      "Can be fired as sling ammunition (1d3/1d3 damage) and may be destroyed by a cursed touchstone."
     ],
     "merge": true,
     "magicItem": false,
