@@ -536,7 +536,7 @@ fun DetailScreenContent(
                                 horizontalAlignment = Alignment.CenterHorizontally
                             ) {
                                 Text(
-                                    text = "Capabilities",
+                                    text = "Flags",
                                     style = Typography.labelLarge,
                                     color = MaterialTheme.colorScheme.secondary,
                                     modifier = Modifier.padding(bottom = 8.dp)

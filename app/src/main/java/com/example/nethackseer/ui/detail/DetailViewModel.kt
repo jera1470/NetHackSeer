@@ -463,7 +463,14 @@ class DetailViewModel(
 
         val capabilities = mutableListOf<String>()
         if (item.magicItem) capabilities.add("Magical item")
-        if (item.charge) capabilities.add("Chargeable / Enchantable")
+        if (item.charge) {
+            val chargeLabel = if (item.symbol in setOf("WEAPON_CLASS", "ARMOR_CLASS", "RING_CLASS")) {
+                "Enchantable"
+            } else {
+                "Chargeable"
+            }
+            capabilities.add(chargeLabel)
+        }
         if (item.merge) capabilities.add("Stackable")
         if (item.unique) capabilities.add("Unique")
         if (item.tough) capabilities.add("Immune to destruction")
