@@ -475,50 +475,7 @@ fun DetailScreenContent(
 
                     Spacer(modifier = Modifier.height(16.dp))
 
-                    Row(modifier = Modifier.fillMaxWidth()) {
-                        Column(modifier = Modifier.weight(1f)) {
-                            StatBox("Weight", "${details.weight}")
-                            StatBox("Value", "${details.value}")
-                            StatBox("Material", details.material)
-                            if (details.probabilityText != null) {
-                                StatBox("Rel. Prob.", details.probabilityText)
-                            }
-                            if (details.delay != null && details.delay > 0) {
-                                // just in case something was missed
-                                StatBox(details.delayLabel, "${details.delay} turn${if (details.delay > 1) "s" else ""}")
-                            }
-                            if (details.nutrition != null && details.nutrition > 0) {
-                                StatBox("Nutr", "${details.nutrition}")
-                            }
-                        }
-
-                        Spacer(modifier = Modifier.width(8.dp))
-
-                        Column(modifier = Modifier.weight(1f)) {
-                            if (details.ac != null && details.symbol == "ARMOR_CLASS") {
-                                StatBox("Base AC", details.ac)
-                            }
-                            if (details.mc != null && details.mc > 0) {
-                                StatBox("MC", "MC${details.mc}")
-                            }
-                            if (details.damageSmall != null) {
-                                StatBox("Dmg (S)", details.damageSmall)
-                            }
-                            if (details.damageLarge != null) {
-                                StatBox("Dmg (L)", details.damageLarge)
-                            }
-                            if (details.hitBonus != null && details.hitBonus != 0) {
-                                val sign = if (details.hitBonus > 0) "+" else ""
-                                StatBox("To-Hit", "$sign${details.hitBonus}")
-                            }
-                            if (details.spellLevel != null && details.spellLevel > 0) {
-                                StatBox("Spell Lvl", "Lvl ${details.spellLevel}")
-                            }
-                            if (details.zapDirectionText != null) {
-                                StatBox("Zap Dir", details.zapDirectionText)
-                            }
-                        }
-                    }
+                    ItemStatsCard(details = details)
 
                     Spacer(modifier = Modifier.height(8.dp))
 
@@ -1041,6 +998,95 @@ fun DetailScreenContent(
                 }
             }
         }
+    }
+}
+
+@Composable
+private fun ItemStatsCard(details: ItemDetails) {
+    // hide nutrition on classes where it normally equals weight
+    val showNutrition = details.nutrition != null &&
+        details.nutrition > 0 &&
+        details.symbol !in setOf("WEAPON_CLASS", "ARMOR_CLASS", "TOOL_CLASS", "BALL_CLASS", "CHAIN_CLASS")
+
+    val classStats = buildList {
+        if (details.ac != null && details.symbol == "ARMOR_CLASS") add("Base AC" to details.ac)
+        if (details.mc != null && details.mc > 0) add("MC" to "MC${details.mc}")
+        if (details.damageSmall != null) add("Dmg (S)" to details.damageSmall)
+        if (details.damageLarge != null) add("Dmg (L)" to details.damageLarge)
+        if (details.hitBonus != null) {
+            val sign = if (details.hitBonus >= 0) "+" else ""
+            add("To-Hit" to "$sign${details.hitBonus}")
+        }
+        if (details.spellLevel != null && details.spellLevel > 0) add("Spell Lvl" to "Lvl ${details.spellLevel}")
+        if (details.delay != null && details.delay > 0) {
+            add(details.delayLabel to "${details.delay}t")
+        }
+        if (details.zapDirectionText != null) add("Zap Dir" to details.zapDirectionText)
+        if (showNutrition) add("Nutr" to "${details.nutrition}")
+    }
+
+    Card(
+        modifier = Modifier.fillMaxWidth(),
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant),
+        border = BorderStroke(1.dp, MaterialTheme.colorScheme.outline)
+    ) {
+        Column(modifier = Modifier.fillMaxWidth()) {
+            Row(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(horizontal = 8.dp, vertical = 10.dp),
+                verticalAlignment = Alignment.Top
+            ) {
+                CompactStatCell("Weight", "${details.weight}", Modifier.weight(1f))
+                CompactStatCell("Value", "${details.value}", Modifier.weight(1f))
+                CompactStatCell("Material", details.material, Modifier.weight(1.2f))
+                CompactStatCell("Prob", details.probabilityText ?: "—", Modifier.weight(1f))
+            }
+
+            if (classStats.isNotEmpty()) {
+                classStats.chunked(4).forEach { rowItems ->
+                    HorizontalDivider(color = MaterialTheme.colorScheme.outline.copy(alpha = 0.6f))
+                    Row(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(horizontal = 8.dp, vertical = 10.dp),
+                        verticalAlignment = Alignment.Top
+                    ) {
+                        rowItems.forEach { [label, value] ->
+                            CompactStatCell(label, value, Modifier.weight(1f))
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun CompactStatCell(
+    label: String,
+    value: String,
+    modifier: Modifier = Modifier
+) {
+    Column(
+        modifier = modifier.padding(horizontal = 4.dp),
+        horizontalAlignment = Alignment.CenterHorizontally
+    ) {
+        Text(
+            text = label.uppercase(),
+            style = Typography.labelSmall,
+            color = MaterialTheme.colorScheme.secondary,
+            textAlign = TextAlign.Center,
+            maxLines = 1
+        )
+        Spacer(modifier = Modifier.height(2.dp))
+        Text(
+            text = value,
+            style = Typography.bodyMedium.copy(fontFeatureSettings = "tnum"),
+            fontWeight = FontWeight.Bold,
+            textAlign = TextAlign.Center,
+            maxLines = 2
+        )
     }
 }
 

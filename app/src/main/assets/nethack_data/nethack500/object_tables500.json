@@ -330,7 +330,7 @@
           "label": "Backfire Check & Duration",
           "matchEffect": "backfires",
           "expression": "Backfires when cursed or `rnd(oops) > Int`, where `oops` is `8` (quest artifact), `16` (blessed), or `20` (uncursed). Lasts `rnd(100 - 3 * Int)` turns.",
-          "note": "Int is current Intelligence. impair sets the duration for confusion, blindness, or hallucination mishaps."
+          "note": "Int is current Intelligence. The amount of turns sets the duration for confusion, blindness, or hallucination mishaps."
         }
       ],
       "tables": [

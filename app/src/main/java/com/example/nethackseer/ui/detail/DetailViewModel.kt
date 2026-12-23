@@ -431,13 +431,7 @@ class DetailViewModel(
         val headerSubtitle = buildString {
             append(categoryDisplayName)
             if (formattedSubCategory != null && !formattedSubCategory.equals(categoryDisplayName, ignoreCase = true)) {
-                append(" • $subCategoryLabel: $formattedSubCategory")
-            }
-            if (item.material.isNotEmpty() && item.material != "0") {
-                val matName = item.material.lowercase()
-                    .replace("_", " ")
-                    .replaceFirstChar { if (it.isLowerCase()) it.titlecase() else it.toString() }
-                append("  |  $matName")
+                append("  |  $subCategoryLabel: $formattedSubCategory")
             }
         }
 
@@ -500,7 +494,11 @@ class DetailViewModel(
             probabilityText = probabilityText,
             delay = if (item.delay > 0) item.delay else null,
             delayLabel = delayLabel,
-            hitBonus = if (item.hitBonus != 0) item.hitBonus else null,
+            hitBonus = if (
+                item.hitBonus != 0 ||
+                item.symbol == "WEAPON_CLASS" ||
+                (item.subCategory != "P_NONE" && (item.subCategory.startsWith("P_") || item.subCategory.startsWith("-P_")))
+            ) item.hitBonus else null,
             spellLevel = if (item.spellLevel > 0) item.spellLevel else null,
             zapDirectionText = zapDirectionText,
             conferredProperties = conferredProperties,
