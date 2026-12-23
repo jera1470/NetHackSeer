@@ -135,57 +135,61 @@
     "bounded_ac_bonus": {
       "tables": [
         {
-          "title": "Polymorphed Eat AC Bonus Caps",
+          "title": "Polymorph-Eating AC Bonus Scaling",
           "matchEffect": "Eating while polymorphed",
           "headers": [
-            "Current + Bonus",
-            "Gain"
+            "Current Bonus",
+            "Gain Applied"
           ],
           "rows": [
             [
               "Below 10",
-              "Full amount"
+              "Full bonus"
             ],
             [
               "10 to 19",
-              "1 to full (random)"
+              "Randomized partial"
             ],
             [
               "20 to 39",
               "0 or 1"
             ],
             [
-              "40 or more",
-              "0 (capped)"
+              "40+",
+              "None (capped at 40)"
             ]
           ],
-          "note": "Same diminishing-returns rule used by rings of protection and amulets of guarding when eaten while polymorphed."
+          "note": "Applies to Protection intrinsic AC gained by eating a ring of protection or amulet of guarding while polymorphed (kept on revert)."
         }
       ]
     },
     "ring_sink_loss": {
       "tables": [
         {
-          "title": "Ring Sink Loss Odds",
+          "title": "Ring Sink Test Outcome",
           "headers": [
             "Outcome",
-            "Chance"
+            "Normal Sink",
+            "Sink Vanished"
           ],
           "rows": [
             [
               "Backs up to floor",
-              "5% (1/20)"
+              "5% (1/20)",
+              "0%"
             ],
             [
               "Buried under sink",
-              "19% (19/100)"
+              "19% (19/100)",
+              "20% (1/5)"
             ],
             [
               "Destroyed",
-              "76% (19/25)"
+              "76% (76/100)",
+              "80% (4/5)"
             ]
           ],
-          "note": "Applies to rings dropped down a sink unless the ring returns automatically (searching, slow digestion) or vanishes the sink (teleport, polymorph)."
+          "note": "Rings of searching and slow digestion are always returned safely instead."
         }
       ]
     }
@@ -862,10 +866,10 @@
     "amulet of life saving": {
       "formulas": [
         {
-          "label": "HP Restored on Trigger",
+          "label": "HP Restore Cap",
           "matchEffect": "restores HP",
-          "expression": "restored_hp = min(50 + 5 * Con, max_hp)",
-          "note": "Con is Constitution before the amulet reduces it by 1. Also cures fatal sickness and frees you from grabs or lava."
+          "expression": "restored HP = min(50 + 5 * Con, max HP)",
+          "note": "Con is current Constitution (before the -1 Constitution penalty from triggering Life Saving)."
         }
       ]
     },
