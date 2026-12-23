@@ -192,6 +192,37 @@
           "note": "Rings of searching and slow digestion are always returned safely instead."
         }
       ]
+    },
+    "invocation_ritual": {
+      "tables": [
+        {
+          "title": "Invocation Ritual Order",
+          "matchEffect": "Invocation ritual",
+          "headers": [
+            "Step",
+            "Action"
+          ],
+          "rows": [
+            [
+              "1",
+              "Stand on the vibrating square (not on stairs)."
+            ],
+            [
+              "2",
+              "Attach 7 candles to an uncursed/blessed Candelabrum of Invocation and light it (light it here to avoid halving burn time)."
+            ],
+            [
+              "3",
+              "Ring a charged, uncursed/blessed Bell of Opening (starts a 5-turn window)."
+            ],
+            [
+              "4",
+              "Within 5 turns, read an uncursed/blessed Book of the Dead (takes 2 turns; opens the Sanctum)."
+            ]
+          ],
+          "note": "Do not leave any of the three relics cursed. You can ring the Bell and light the Candelabrum in either order as long as the Bell was rung within 5 turns before finishing the Book."
+        }
+      ]
     }
   },
   "items": {
@@ -1062,6 +1093,9 @@
           ],
           "note": "Ringing on the vibrating square while uncursed/blessed always triggers the Invocation step and wakes nearby monsters."
         }
+      ],
+      "templateRefs": [
+        "invocation_ritual"
       ]
     },
     "Book of the Dead": {
@@ -1089,6 +1123,39 @@
           ],
           "note": "Reading a cursed Book elsewhere also happens if you read an uncursed Book on the vibrating square with an unprepared relic."
         }
+      ],
+      "templateRefs": [
+        "invocation_ritual"
+      ]
+    },
+    "Candelabrum of Invocation": {
+      "tables": [
+        {
+          "title": "Light Radius by Attached Candles",
+          "matchEffect": "Light radius",
+          "headers": [
+            "Attached Candles",
+            "Light Radius"
+          ],
+          "rows": [
+            [
+              "1 to 3",
+              "2"
+            ],
+            [
+              "4 to 6",
+              "3"
+            ],
+            [
+              "7",
+              "4"
+            ]
+          ],
+          "note": "Lighting the candelabrum off the vibrating square halves its remaining burn time immediately (rounded up)."
+        }
+      ],
+      "templateRefs": [
+        "invocation_ritual"
       ]
     }
   }

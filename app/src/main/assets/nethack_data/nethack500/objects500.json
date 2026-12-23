@@ -8594,10 +8594,13 @@
     "description": "candelabrum",
     "summary": "Unique gold candelabrum required for the Invocation ritual on the vibrating square, appearing as a candelabrum when unidentified.",
     "effects": [
-      "Unique invocation relic (cannot be wished for); holds up to 7 tallow or wax candles (apply candles to attach them).",
-      "Apply to light or extinguish (cannot be used underwater; if cursed, fails to light); burn time equals the shortest-burning attached candle.",
-      "Light radius scales with attached candles: 1-3 = radius 2, 4-6 = radius 3, 7 = radius 4.",
-      "Invocation ritual: must be uncursed or blessed, hold 7 attached candles, and be lit when reading the Book of the Dead on the vibrating square."
+      "Unique invocation relic carried by Vlad the Impaler at the top of his tower (cannot be wished for or randomly generated).",
+      "Holds up to 7 tallow or wax candles (apply candles to attach them). Burn time equals the shortest-burning attached candle.",
+      "Apply to light or extinguish (cannot be lit underwater, while swallowed, or if cursed). Lighting it anywhere other than the vibrating square immediately halves its remaining burn time (rounded up).",
+      "Light radius scales with the number of attached candles.",
+      "Invocation ritual: must be uncursed or blessed, hold 7 attached candles, and be lit when reading the Book of the Dead on the vibrating square.",
+      "Cannot be placed in containers or destroyed; canceling it does not remove its attached candles. Turns into cursed wax candles (50 turns left) in bones files.",
+      "Covetous monsters like the Wizard of Yendor will steal it (after the Amulet, Bell, and Book)."
     ],
     "merge": false,
     "magicItem": true,
@@ -12956,7 +12959,7 @@
     "effects": [
       "Unique invocation relic found at the top of the Wizard's Tower (cannot be wished for, randomly generated, or written with a magic marker).",
       "Takes 2 turns to read (even while Blind), exercises Wisdom, and never fades from rereading.",
-      "On the vibrating square (not on stairs): performs the Invocation to open the Sanctum if uncursed or blessed, your Candelabrum of Invocation is uncursed/blessed with 7 lit candles, and you rang an uncursed/blessed Bell of Opening within the last 5 turns.",
+      "Invocation ritual: on the vibrating square (not on stairs), performs the Invocation to open the Sanctum if uncursed or blessed, your Candelabrum of Invocation is uncursed/blessed with 7 lit candles, and you rang an uncursed/blessed Bell of Opening within the last 5 turns.",
       "If the Book itself is cursed on the vibrating square, it fails without raising the dead; if you lack either relic it gives a hint; if a relic is cursed it fails; if a relic is unprepared it raises the dead.",
       "Reading elsewhere triggers different effects by beatitude.",
       "Cannot be placed in containers, buried, destroyed, or canceled into blank paper. Fire makes it smoke or glow dark red without burning; water only makes steam rise.",
