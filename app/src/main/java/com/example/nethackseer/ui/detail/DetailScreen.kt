@@ -551,7 +551,7 @@ fun DetailScreenContent(
                                 } else {
                                     details.capabilities.forEach { cap ->
                                         Text(
-                                            text = cap,
+                                            text = "- $cap",
                                             style = Typography.bodyMedium,
                                             fontWeight = FontWeight.Bold,
                                             textAlign = TextAlign.Center,
@@ -1040,7 +1040,7 @@ private fun ItemStatsCard(details: ItemDetails) {
                 CompactStatCell("Weight", "${details.weight}", Modifier.weight(1f))
                 CompactStatCell("Value", "${details.value}", Modifier.weight(1f))
                 CompactStatCell("Material", details.material, Modifier.weight(1.2f))
-                CompactStatCell("Prob", details.probabilityText ?: "—", Modifier.weight(1f))
+                CompactStatCell("Rel. Prob", details.probabilityText ?: "N/A", Modifier.weight(1f))
             }
 
             if (classStats.isNotEmpty()) {
