@@ -1203,6 +1203,47 @@
           "note": "Wis and Int are current Wisdom and Intelligence. Only applies while wearing the amulet (extrinsic)."
         }
       ]
+    },
+    "amulet of strangulation": {
+      "tables": [
+        {
+          "title": "Strangulation Countdown Messages",
+          "matchEffect": "6 turns",
+          "headers": [
+            "Turns Left",
+            "Normal Message",
+            "Breathless / 2% Alt. Message"
+          ],
+          "rows": [
+            [
+              "5",
+              "You find it hard to breathe.",
+              "Your throat is becoming constricted."
+            ],
+            [
+              "4",
+              "You're gasping for air.",
+              "Your blood is having trouble reaching your brain."
+            ],
+            [
+              "3",
+              "You can no longer breathe.",
+              "The pressure on your throat increases."
+            ],
+            [
+              "2",
+              "You're turning blue.",
+              "Your consciousness is fading."
+            ],
+            [
+              "1",
+              "You suffocate.",
+              "You suffocate."
+            ]
+          ],
+          "note": "Each tick also abuses Strength. Normal messages interrupt multi-turn occupations (\"blue\" becomes a random color while hallucinating)."
+        }
+      ]
     }
   }
 }

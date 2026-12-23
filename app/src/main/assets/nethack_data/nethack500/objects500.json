@@ -6476,6 +6476,7 @@
       "Worn around the neck (amulet slot; one amulet at a time). Also known internally as \"amulet of telepathy\" when wishing or naming.",
       "Grants Telepathy while worn: senses minded monsters within 8 tiles when sighted, or across the entire level when Blind. Auto-identifies when put on if you are Blind (and a minded monster is present) or invisible (letting you sense yourself).",
       "Increases vulnerability to mind flayer psychic blasts (locks onto your telepathy).",
+      "Monsters will not wear it.",
       "Eating while polymorphed: 1-in-5 chance to grant permanent Telepathy (kept on revert)."
     ],
     "merge": false,
@@ -6546,11 +6547,13 @@
     "description": "oval",
     "summary": "Detrimental amulet that strangles you to death within 6 turns while worn (randomized amulet appearance when unidentified).",
     "effects": [
+      "Can be randomly generated as an amulet (11.5% among all amulets); generates cursed 90.5% of the time (9% uncursed, 0.5% blessed).",
       "Worn around the neck (amulet slot; one amulet at a time).",
-      "Strangles you unless you are headless OR both mindless and Breathless (auto-identifies when put on), killing you after 6 turns unless removed, polymorphed into an immune form, or cured by prayer (which destroys the amulet).",
+      "Auto-identifies and strangles you (\"It constricts your throat!\") unless you are headless OR both mindless and Breathless (so Breathless heroes can still be strangled).",
+      "Kills you after 6 turns unless removed (uncurse first if cursed), polymorphed into an immune form, or cured by praying (#pray, which destroys the amulet).",
       "Polymorphing between vulnerable forms resets the 6-turn countdown.",
-      "Generates cursed 90% of the time.",
-      "Monsters and pets will not eat it; eating while polymorphed has a 1-in-5 chance to make you choke (fatal unless Breathless, Hunger is active, or a 1-in-20 save succeeds)."
+      "Monsters will not wear it.",
+      "Eating while polymorphed: 1-in-5 chance to make you choke (abuses Constitution; fatal unless Breathless, Hunger is active, or not already Strangled and a 1-in-20 save succeeds)."
     ],
     "merge": false,
     "magicItem": true,
@@ -6582,11 +6585,12 @@
     "description": "triangular",
     "summary": "Enchanted amulet that periodically puts you to sleep while worn (randomized amulet appearance when unidentified).",
     "effects": [
+      "Can be randomly generated as an amulet (11.5% among all amulets); generates cursed 90.5% of the time (9% uncursed, 0.5% blessed).",
       "Worn around the neck (amulet slot; one amulet at a time).",
-      "Grants Sleepy while worn, periodically putting you to sleep for 1 to 20 turns (unless already unconscious or Sleep Resistant).",
-      "While asleep from Sleepy (in normal form), regenerates 1-2 extra HP per turn.",
-      "Generates cursed 90% of the time.",
-      "Eating while polymorphed: 1-in-5 chance to grant permanent Sleepy (kept on revert)."
+      "Grants Sleepy while worn: sets a timer of 3 to 100 turns (warning \"You yawn.\" at 4 turns left), then puts you to sleep for 1 to 20 turns unless already unconscious or Sleep Resistant.",
+      "While asleep from Sleepy in your normal form, regenerates 2 extra HP per turn (even while encumbered), on top of normal HP regeneration.",
+      "Monsters will not wear it.",
+      "Eating while polymorphed: 1-in-5 chance to grant permanent Sleepy (kept on revert) and start/shorten the nap timer to 1 to 100 turns."
     ],
     "merge": false,
     "magicItem": true,
@@ -6618,8 +6622,10 @@
     "description": "pyramidal",
     "summary": "Enchanted amulet that grants Poison Resistance while worn (randomized amulet appearance when unidentified).",
     "effects": [
-      "Worn around the neck (amulet slot; one amulet at a time).",
+      "Can be randomly generated as an amulet (11.5% among all amulets).",
+      "Worn around the neck (amulet slot; one amulet at a time). Also known internally as \"amulet of poison resistance\" when wishing or naming.",
       "Grants Poison Resistance while worn.",
+      "Monsters will not wear it.",
       "Eating while polymorphed: 1-in-5 chance to grant permanent Poison Resistance (kept on revert)."
     ],
     "merge": false,
@@ -6656,6 +6662,7 @@
       "Worn around the neck (amulet slot; one amulet at a time).",
       "Immediately changes your sex when put on (unless Unchanging), prints \"You are suddenly very feminine/masculine!\", updates your role/rank title if applicable, and disintegrates.",
       "If polymorphed into a single-gender monster (or already Unchanging), only changes your base sex (if not Unchanging), prints \"You don't feel like yourself.\", does not auto-identify (prompts to call it instead), and still disintegrates.",
+      "Monsters will not wear it.",
       "Eating while polymorphed: 1-in-5 chance to permanently change your sex and auto-identify."
     ],
     "merge": false,
@@ -6688,11 +6695,13 @@
     "description": "concave",
     "summary": "Enchanted amulet that locks your current form and prevents polymorphing or sliming while worn (randomized amulet appearance when unidentified).",
     "effects": [
+      "Can be randomly generated as an amulet (6% among all amulets).",
       "Worn around the neck (amulet slot; one amulet at a time).",
       "Grants Unchanging while worn: prevents polymorphing, lycanthrope shifts, sex changes, and reverting to your normal form.",
       "Prevents sliming and cures existing Slimed status when put on.",
       "If your polymorphed HP reaches 0 or below while Unchanging, you die instead of reverting.",
-      "Eating while polymorphed: 1-in-5 chance to immediately revert to your normal form (unless already Unchanging)."
+      "Monsters will not wear it.",
+      "Eating while polymorphed: 1-in-5 chance to immediately revert to your normal form (unless already Unchanging) and auto-identify."
     ],
     "merge": false,
     "magicItem": true,
@@ -6766,6 +6775,7 @@
       "Grants Magical Breathing while worn, preventing drowning underwater, protecting against poison gas clouds, and stopping eel forms from suffocating on land.",
       "Boosts energy (Pw) regeneration rate while worn by adding 2 to the upper bound of each regeneration roll (worn only; does not apply to intrinsic Magical Breathing).",
       "Auto-identifies when put on in poison gas (\"You are no longer bothered by the poison gas.\") or when removed underwater or in poison gas (immediately exposing you to drowning or gas).",
+      "Monsters will not wear it.",
       "Eating while polymorphed: 1-in-5 chance to grant permanent Magical Breathing (kept on revert)."
     ],
     "merge": false,
@@ -6839,6 +6849,7 @@
       "Grants Flying while worn, letting you pass safely over pits, traps, water, and lava while still able to reach the floor.",
       "Auto-identifies when put on (\"You are now in flight.\") if you were not already flying or levitating, or when removed (\"You land.\" / \"You stop flying.\") if nothing else keeps you airborne.",
       "Overridden by Levitation; removing it (or having it stolen) over water, lava, or traps immediately drops you in.",
+      "Monsters will not wear it.",
       "Eating while polymorphed: grants no intrinsic."
     ],
     "merge": false,
@@ -9113,10 +9124,11 @@
     "description": null,
     "summary": "Vegan-safe fruit and preferred treat for herbivorous pets that induces sleep if cursed.",
     "effects": [
+      "Can be randomly generated as food (1.5% among all food) or dropped by kicking trees. Healers start with 5 uncursed, Knights with 10 uncursed, and Monks with 5 (random beatitude).",
       "Vegan- and vegetarian-safe.",
-      "Eating a cursed apple puts you to sleep for 20 to 30 turns unless you have sleep resistance.",
-      "Preferred treat for herbivorous pets: restores nutrition, increases tameness, and boosts apport.",
-      "Can drop when kicking trees."
+      "Eating a cursed apple puts you to sleep for 20 to 30 turns unless you have Sleep Resistance (food-detection sense warns it \"might have been poisoned\").",
+      "On Unix builds, eating an uncursed or blessed apple prints \"Core dumped.\" (or \"Delicious! Must be a Macintosh!\" on macOS).",
+      "Preferred treat for herbivorous pets: restores nutrition, increases tameness, and boosts apport."
     ],
     "merge": true,
     "magicItem": false,
