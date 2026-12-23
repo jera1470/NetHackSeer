@@ -1032,6 +1032,37 @@
           "note": "Floored at 0 Pw. Does not trigger if you already lacked enough energy to cast."
         }
       ]
+    },
+    "Bell of Opening": {
+      "tables": [
+        {
+          "title": "Charged Ringing Effects by Beatitude",
+          "matchEffect": "different effects by beatitude",
+          "headers": [
+            "Beatitude",
+            "Effect",
+            "Wakes Nearby?"
+          ],
+          "rows": [
+            [
+              "Blessed",
+              "Unpunishes (removes ball/chain or buried ball trap) and opens nearby doors, containers, and drawbridges",
+              "No"
+            ],
+            [
+              "Uncursed",
+              "Reveals nearby secret doors and traps",
+              "No"
+            ],
+            [
+              "Cursed",
+              "Summons undead around you",
+              "Yes"
+            ]
+          ],
+          "note": "Ringing on the vibrating square while uncursed/blessed always triggers the Invocation step and wakes nearby monsters."
+        }
+      ]
     }
   }
 }

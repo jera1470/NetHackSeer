@@ -8628,11 +8628,13 @@
     "description": "silver bell",
     "summary": "Unique silver bell required for the Invocation ritual that also opens locks, reveals traps, or summons undead, appearing as a silver bell when unidentified.",
     "effects": [
-      "Unique invocation relic (cannot be wished for); generates with 3 charges.",
-      "Invocation ritual: must be uncursed or blessed and rung (consuming 1 charge) on the vibrating square within 5 turns before reading the Book of the Dead.",
-      "Apply elsewhere (charged) \u2014 Blessed: unpunishes you (removes iron ball/chain) and unlocks/opens adjacent doors, containers, and drawbridges; Uncursed: reveals nearby secret doors and traps; Cursed: summons undead around you (all wake nearby monsters).",
-      "If swallowed: uncursed/blessed opens your engulfer; if empty (0 charges): acts as a mundane bell and cannot perform the Invocation.",
-      "Recharging via scroll of charging: cursed zeroes charges; uncursed adds 1; blessed adds 1d3, capped at 5."
+      "Unique invocation relic carried by your quest nemesis (cannot be wished for); generates with 3 charges.",
+      "Invocation ritual: must be charged and uncursed or blessed, then rung (consuming 1 charge) on the vibrating square (not on stairs) within 5 turns before reading the Book of the Dead.",
+      "Ringing while charged elsewhere triggers different effects by beatitude (consuming 1 charge).",
+      "Underwater, ringing is muffled and spends no charge. While swallowed, ringing an uncursed or blessed charged bell opens your engulfer (cursed wastes the charge).",
+      "When empty (0 charges), acts as a mundane bell: wakes nearby monsters (on the vibrating square, makes no sound and identifies itself). If cursed while empty, 1-in-4 chance to summon a nymph without shattering.",
+      "Cannot be placed in containers or destroyed/canceled; turns into a cursed mundane bell in bones files. Covetous silver-hating monsters can still pick up and steal it.",
+      "Rechargeable with a scroll of charging: cursed zeroes charges; uncursed adds 1; blessed adds 1 to 3, capped at 5."
     ],
     "merge": false,
     "magicItem": true,
