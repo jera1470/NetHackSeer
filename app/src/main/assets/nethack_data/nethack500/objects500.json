@@ -14933,7 +14933,7 @@
   {
     "name": "flint",
     "description": "gray",
-    "summary": "Hard gray stone suited for use as sling ammunition, dealing 1d6/1d6 damage.",
+    "summary": "Hard gray stone suited for use as sling ammunition.",
     "effects": [
       "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces.",
       "When known, it can be auto-selected as sling ammo and is half as likely to break when thrown.",
