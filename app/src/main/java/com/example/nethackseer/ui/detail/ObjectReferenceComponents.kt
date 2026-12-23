@@ -96,7 +96,9 @@ fun ObjectEffectsSection(
                 InlineExpandableTable(table = table)
             }
             matchedFormulas.first[index]?.forEach { formula ->
-                InlineExpandableFormula(formula = formula)
+                Column(modifier = Modifier.padding(start = 16.dp, top = 4.dp, bottom = 6.dp)) {
+                    ObjectFormulaView(formula = formula)
+                }
             }
         }
     }
@@ -125,24 +127,6 @@ private fun InlineExpandableTable(table: ObjectTable) {
         AnimatedVisibility(visible = expanded) {
             Column(modifier = Modifier.padding(top = 6.dp)) {
                 ObjectTableView(table = table)
-            }
-        }
-    }
-}
-
-@Composable
-private fun InlineExpandableFormula(formula: ObjectFormula) {
-    var expanded by remember(formula.label) { mutableStateOf(false) }
-
-    Column(modifier = Modifier.padding(start = 16.dp, top = 4.dp, bottom = 6.dp)) {
-        ExpandPill(
-            label = formula.label,
-            expanded = expanded,
-            onClick = { expanded = !expanded }
-        )
-        AnimatedVisibility(visible = expanded) {
-            Column(modifier = Modifier.padding(top = 6.dp)) {
-                ObjectFormulaView(formula = formula)
             }
         }
     }
@@ -187,6 +171,23 @@ private fun CollapsibleReferenceSection(
 ) {
     var expanded by remember { mutableStateOf(false) }
 
+    // Keep unmatched formulas always visible above the collapsible table card.
+    if (formulas.isNotEmpty()) {
+        Column(
+            modifier = Modifier.fillMaxWidth(),
+            verticalArrangement = Arrangement.spacedBy(8.dp)
+        ) {
+            formulas.forEach { formula ->
+                ObjectFormulaView(formula = formula)
+            }
+        }
+        if (tables.isNotEmpty()) {
+            Spacer(modifier = Modifier.height(12.dp))
+        }
+    }
+
+    if (tables.isEmpty()) return
+
     Card(
         modifier = Modifier.fillMaxWidth(),
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant),
@@ -200,7 +201,7 @@ private fun CollapsibleReferenceSection(
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 Text(
-                    text = "Math & Tables",
+                    text = "Tables",
                     style = Typography.titleMedium,
                     color = MaterialTheme.colorScheme.secondary,
                     modifier = Modifier.weight(1f)
@@ -224,9 +225,6 @@ private fun CollapsibleReferenceSection(
                             color = MaterialTheme.colorScheme.secondary
                         )
                         ObjectTableView(table = table)
-                    }
-                    formulas.forEach { formula ->
-                        ObjectFormulaView(formula = formula)
                     }
                 }
             }
@@ -345,20 +343,25 @@ fun ObjectFormulaView(formula: ObjectFormula) {
     Column(modifier = Modifier.fillMaxWidth()) {
         Text(
             text = formula.label,
-            style = Typography.labelLarge,
+            style = Typography.labelMedium,
             color = MaterialTheme.colorScheme.secondary,
-            modifier = Modifier.padding(bottom = 4.dp)
+            fontWeight = FontWeight.SemiBold,
+            modifier = Modifier.padding(bottom = 3.dp)
         )
         Surface(
             modifier = Modifier.fillMaxWidth(),
-            shape = RoundedCornerShape(8.dp),
-            color = MaterialTheme.colorScheme.surface,
-            border = BorderStroke(1.dp, MaterialTheme.colorScheme.outline)
+            shape = RoundedCornerShape(6.dp),
+            color = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.65f),
+            border = BorderStroke(1.dp, MaterialTheme.colorScheme.outline.copy(alpha = 0.7f))
         ) {
             Text(
                 text = formula.expression,
-                style = Typography.bodyMedium.copy(fontFamily = FontFamily.Monospace),
-                modifier = Modifier.padding(10.dp)
+                style = Typography.bodySmall.copy(
+                    fontFamily = FontFamily.Monospace,
+                    fontFeatureSettings = "tnum"
+                ),
+                color = MaterialTheme.colorScheme.onSurface,
+                modifier = Modifier.padding(horizontal = 10.dp, vertical = 8.dp)
             )
         }
         if (!formula.note.isNullOrBlank()) {
@@ -366,7 +369,7 @@ fun ObjectFormulaView(formula: ObjectFormula) {
                 text = formula.note,
                 style = Typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
-                modifier = Modifier.padding(top = 4.dp)
+                modifier = Modifier.padding(top = 3.dp)
             )
         }
     }

@@ -17,6 +17,78 @@
           "note": "Each rub of a charged magic lamp has a 1-in-3 chance to release the djinni (otherwise 1-in-3 puff of smoke, 1-in-3 nothing). Once freed, the lamp converts to an oil lamp of the same beatitude."
         }
       ]
+    },
+    "figurine": {
+      "tables": [
+        {
+          "title": "Disposition by Beatitude",
+          "matchEffect": "Disposition",
+          "headers": ["Disposition", "Blessed", "Uncursed", "Cursed"],
+          "rows": [
+            ["Tame (pet)", "80%", "10%", "10%"],
+            ["Peaceful", "10%", "80%", "10%"],
+            ["Hostile", "10%", "10%", "80%"]
+          ],
+          "note": "Applies when activated or when a cursed figurine transforms on its own."
+        }
+      ]
+    },
+    "unicorn horn": {
+      "tables": [
+        {
+          "title": "Cumulative Cure Chance by Try",
+          "matchEffect": "cure timed afflictions",
+          "headers": ["Try", "Blessed", "Uncursed"],
+          "rows": [
+            ["1st", "77.3%", "64.6%"],
+            ["2nd", "94.9%", "87.5%"],
+            ["3rd", "98.8%", "95.6%"],
+            ["4th", "99.7%", "98.4%"],
+            ["5th", "99.9%", "99.4%"]
+          ],
+          "note": "Chance of curing at least 1 affliction within that many applies (each try attempts rn2(2d4) cures when blessed or rn2(2d2) when uncursed)."
+        }
+      ]
+    },
+    "crystal ball": {
+      "formulas": [
+        {
+          "label": "Backfire Check",
+          "matchEffect": "Backfire",
+          "expression": "backfires if cursed or rnd(oops) > Int\noops = 8 (quest artifact) | 16 (blessed) | 20 (uncursed)",
+          "note": "Int is current Intelligence. Mishap duration is rnd(100 - 3 * Int) turns; unblessed non-artifacts have a 1-in-5 chance to explode instead of 1-in-4."
+        }
+      ]
+    },
+    "skeleton key": {
+      "formulas": [
+        {
+          "label": "Success Chance per Turn",
+          "matchEffect": "Success chance",
+          "expression": "Doors:        70 + Dex\nBoxes/Chests: 75 + Dex  (halved if container is cursed)",
+          "note": "Dex is current Dexterity. Values are percentages capped at 100%."
+        }
+      ]
+    },
+    "lock pick": {
+      "formulas": [
+        {
+          "label": "Success Chance per Turn",
+          "matchEffect": "Success chance",
+          "expression": "Doors:        3 * Dex + (30 if Rogue)\nBoxes/Chests: 4 * Dex + (25 if Rogue)  (halved if cursed)",
+          "note": "Dex is current Dexterity. Values are percentages; cursed containers halve the final chance."
+        }
+      ]
+    },
+    "credit card": {
+      "formulas": [
+        {
+          "label": "Success Chance per Turn",
+          "matchEffect": "Success chance",
+          "expression": "Doors:        2 * Dex + (20 if Rogue)\nBoxes/Chests: Dex + (20 if Rogue)  (halved if cursed)",
+          "note": "Dex is current Dexterity. Values are percentages; cursed containers halve the final chance."
+        }
+      ]
     }
   }
 }
