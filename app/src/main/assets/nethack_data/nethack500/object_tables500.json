@@ -966,6 +966,72 @@
       "templateRefs": [
         "bounded_ac_bonus"
       ]
+    },
+    "Amulet of Yendor": {
+      "tables": [
+        {
+          "title": "Magic Portal Warmth Sensing",
+          "matchEffect": "magic portal",
+          "headers": [
+            "Message",
+            "Distance"
+          ],
+          "rows": [
+            [
+              "feels hot!",
+              "Within 3 tiles (d^2 <= 9)"
+            ],
+            [
+              "feels very warm.",
+              "Within 8 tiles (d^2 <= 64)"
+            ],
+            [
+              "feels warm.",
+              "Within 12 tiles (d^2 <= 144)"
+            ],
+            [
+              "(no message)",
+              "More than 12 tiles away"
+            ]
+          ],
+          "note": "Checked with a 1-in-15 chance per turn only when the Amulet is worn or wielded."
+        },
+        {
+          "title": "Mysterious Force Descent by Alignment",
+          "matchEffect": "Mysterious Force",
+          "headers": [
+            "Alignment",
+            "Levels Pushed Down",
+            "Diminish Gain"
+          ],
+          "rows": [
+            [
+              "Lawful",
+              "0 to 3",
+              "rn2(diff + 2) (0-4)"
+            ],
+            [
+              "Neutral",
+              "0 to 2",
+              "rn2(diff + 2) (0-3)"
+            ],
+            [
+              "Chaotic",
+              "0 to 1",
+              "rn2(diff + 2) (0-2)"
+            ]
+          ],
+          "note": "Triggers with 1 / (4 + mysteryforce) chance when ascending stairs in Gehennom above the bottom 3 levels."
+        }
+      ],
+      "formulas": [
+        {
+          "label": "Spellcasting Energy Drain",
+          "matchEffect": "spellcasting energy",
+          "expression": "When `current Pw >= spell cost`, immediately drains `rnd(2 * spell cost)` Pw before checking if enough remains to cast.",
+          "note": "Floored at 0 Pw. Does not trigger if you already lacked enough energy to cast."
+        }
+      ]
     }
   }
 }

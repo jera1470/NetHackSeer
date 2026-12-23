@@ -6887,9 +6887,16 @@
     "summary": "THE unique Amulet of Yendor required to ascend on the Astral Plane and win!",
     "effects": [
       "Worn around the neck (amulet slot; one amulet at a time).",
-      "When worn or wielded, has a 1-in-15 chance per turn to sense nearby magic portals by warmth (\"warm\" within 12 tiles, \"very warm\" within 8, \"hot\" within 3).",
-      "Every turn, 5% chance that carrying it drains 1 extra nutrition on top of ring or amulet hunger.",
-      "Cannot be eaten (even when polymorphed)."
+      "Bestows a one-time wish when you first pick it up.",
+      "Grants periodic Clairvoyance every 15 to 45 turns outside the Endgame (unless blocked, e.g., by a cornuthaum).",
+      "When worn or wielded, has a 1-in-15 chance per turn to sense a nearby magic portal by warmth.",
+      "While carried, triggers the Mysterious Force when ascending stairs in Gehennom (above the bottom 3 levels), potentially sending you back down 1 to 3 levels depending on alignment.",
+      "While carried, drains extra spellcasting energy when casting a spell you can afford (still taking a turn if you end up short).",
+      "While carried, causes normal teleportation to fail 1-in-3 of the time and completely blocks level teleportation (including cursed throne teleports).",
+      "While carried, drains 1 extra nutrition with a 5% chance per turn and halves Luck timeout intervals (every 300 turns instead of 600).",
+      "Wakes the sleeping Wizard of Yendor (1-in-40 chance per turn), makes him prioritize stealing it, and causes certain monsters (negative-aligned, jabberwocks, nymphs, Gehennom demons) to spawn awake or hostile.",
+      "Cannot be placed in containers, eaten (even when polymorphed), or destroyed/canceled; turns into a cursed fake in bones files.",
+      "Offering it on your co-aligned high altar on the Astral Plane ascends you and wins the game. Quaffing a cursed potion of gain level on level 1 while carrying it takes you directly to the Plane of Earth."
     ],
     "merge": false,
     "magicItem": true,
