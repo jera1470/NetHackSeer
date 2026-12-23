@@ -6472,10 +6472,12 @@
     "description": "circular",
     "summary": "Enchanted amulet that grants Telepathy while worn (randomized amulet appearance when unidentified).",
     "effects": [
-      "Worn around the neck (amulet slot; one amulet at a time).",
-      "Grants Unblind Telepathy while worn: senses minded monsters within 8 tiles when sighted, or across the entire level when Blind.",
+      "Can be randomly generated as an amulet (12% among all amulets).",
+      "Worn around the neck (amulet slot; one amulet at a time). Also known internally as \"amulet of telepathy\" when wishing or naming.",
+      "Grants Telepathy while worn: senses minded monsters within 8 tiles when sighted, or across the entire level when Blind. Auto-identifies when put on if you are Blind (and a minded monster is present) or invisible (letting you sense yourself).",
       "Increases vulnerability to mind flayer psychic blasts (locks onto your telepathy).",
-      "Eating while polymorphed: 1-in-5 chance to grant permanent Telepathy (kept on revert)."
+      "Eating while polymorphed: 1-in-5 chance to grant permanent Telepathy (kept on revert).",
+      "Metallic (iron): can rust."
     ],
     "merge": false,
     "magicItem": true,
@@ -14204,7 +14206,10 @@
     "name": "amber",
     "description": "yellowish brown",
     "effects": [
-      "Too soft to engrave permanently; using it to engrave writes in the dust."
+      "Can be randomly generated as a gem (0.8% among all gems).",
+      "Too soft to engrave permanently; using it to engrave writes in the dust.",
+      "Valuable yellowish brown gemstone (worth 1000 zm); throwing it to a unicorn accepts it as a gem (boosting Luck for co-aligned unicorns), and rubbing (#rub) it on a blessed touchstone (or uncursed for Archeologists/Gnomes) identifies it.",
+      "Can be fired as sling ammunition (1d3/1d3 damage) and may be destroyed by a cursed touchstone."
     ],
     "merge": true,
     "magicItem": false,
@@ -14390,8 +14395,11 @@
     "name": "amethyst",
     "description": "violet",
     "effects": [
+      "Can be randomly generated as a gem (1.4% among all gems).",
       "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces.",
-      "Dipping (#dip) it into a potion of booze neutralizes the potion into a potion of fruit juice (splitting off one if dipped into a stack), resetting its blessed status to uncursed and matching the amethyst's cursed status while leaving dilution unchanged."
+      "Dipping (#dip) it into a potion of booze neutralizes the potion into a potion of fruit juice (splitting off one if dipped into a stack), resetting its blessed status to uncursed and matching the amethyst's cursed status while leaving dilution unchanged.",
+      "Valuable violet gemstone (worth 600 zm); throwing it to a unicorn accepts it as a gem (boosting Luck for co-aligned unicorns), and rubbing (#rub) it on a blessed touchstone (or uncursed for Archeologists/Gnomes) identifies it.",
+      "Can be fired as sling ammunition (1d3/1d3 damage) and may be destroyed by a cursed touchstone."
     ],
     "merge": true,
     "magicItem": false,
