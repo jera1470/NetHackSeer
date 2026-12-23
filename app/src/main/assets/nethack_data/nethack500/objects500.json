@@ -6508,9 +6508,12 @@
     "description": "spherical",
     "summary": "Enchanted amulet that saves you from death once before crumbling to dust (randomized amulet appearance when unidentified).",
     "effects": [
+      "Can be randomly generated as an amulet (7.5% among all amulets).",
       "Worn around the neck (amulet slot; one amulet at a time).",
-      "Grants Life Saving while worn: averts death (except genocide, quitting, brainlessness, or trickery), restores HP up to 50 plus 5 per point of Constitution, resets low nutrition, cures fatal sickness, frees you from grabs/lava, reduces Constitution by 1, and crumbles to dust.",
-      "Also saves monsters wearing it when they would otherwise die.",
+      "Grants Life Saving while worn: averts death, auto-identifies, reduces Constitution by 1, restores HP, and crumbles to dust.",
+      "Also resets nutrition if below 500 (or if choking, making you vomit), cures impending fatal sickness, clears Unchanging, frees you from grabs/engulfers/lava, and raises XP level from 0 back to 1 (if killed by level drain).",
+      "Does not save you from genocide (it still triggers and crumbles, then prints \"Unfortunately you are still genocided...\"), quitting, or trickery.",
+      "Living monsters wearing it are restored to full HP (with max HP raised to at least max(level + 1, 10)) and unfrozen/unparalyzed when they would otherwise die (unless genocided); seeing this identifies the amulet. Nonliving monsters and vampire-shifters will not wear it.",
       "Eating while polymorphed: grants no intrinsic."
     ],
     "merge": false,
@@ -6721,9 +6724,11 @@
     "description": "hexagonal",
     "summary": "Enchanted amulet that reflects rays, breath weapons, and Medusa's gaze while worn (randomized amulet appearance when unidentified).",
     "effects": [
+      "Can be randomly generated as an amulet (7.5% among all amulets); a guardian angel summoned on the Astral Plane wears one if it did not get a shield of reflection.",
       "Worn around the neck (amulet slot; one amulet at a time).",
-      "Grants Reflection while worn, bouncing ray attacks (wands, breath weapons, divine lightning wrath, and Medusa's visible gaze) back at their source.",
-      "Does not reflect area explosions or physical missiles.",
+      "Grants Reflection while worn, bouncing ray attacks (wands, breath weapons, divine lightning wrath, and Medusa's visible gaze) back at their source. Does not reflect area explosions or physical missiles.",
+      "Auto-identifies when it actually reflects an attack (checked after a shield or wielded artifact weapon, and before dragon armor/scales).",
+      "Monsters carrying it will actively wear it (seeing it reflect for a monster also identifies it).",
       "Eating while polymorphed: grants no intrinsic."
     ],
     "merge": false,
@@ -6756,10 +6761,11 @@
     "description": "octagonal",
     "summary": "Enchanted amulet that lets you breathe underwater and in poison gas while worn (randomized amulet appearance when unidentified).",
     "effects": [
+      "Can be randomly generated as an amulet (7.5% among all amulets).",
       "Worn around the neck (amulet slot; one amulet at a time).",
-      "Grants Magical Breathing while worn, preventing drowning underwater and protecting against poison gas clouds.",
-      "Boosts energy (Pw) regeneration rate while worn by adding 2 to each regeneration roll.",
-      "Removing it while underwater or in poison gas immediately exposes you to drowning or gas.",
+      "Grants Magical Breathing while worn, preventing drowning underwater, protecting against poison gas clouds, and stopping eel forms from suffocating on land.",
+      "Boosts energy (Pw) regeneration rate while worn by adding 2 to the upper bound of each regeneration roll (worn only; does not apply to intrinsic Magical Breathing).",
+      "Auto-identifies when put on in poison gas (\"You are no longer bothered by the poison gas.\") or when removed underwater or in poison gas (immediately exposing you to drowning or gas).",
       "Eating while polymorphed: 1-in-5 chance to grant permanent Magical Breathing (kept on revert)."
     ],
     "merge": false,
@@ -6792,9 +6798,11 @@
     "description": "perforated",
     "summary": "Enchanted amulet that improves Armor Class and Magic Cancellation while worn (randomized amulet appearance when unidentified).",
     "effects": [
-      "Worn around the neck (amulet slot; one amulet at a time).",
+      "Can be randomly generated as an amulet (7.5% among all amulets).",
+      "Worn around the neck (amulet slot; one amulet at a time). Also known internally as \"amulet of protection\" when wishing or naming.",
       "Grants Protection while worn (auto-identifies when put on), improving AC by 2 and increasing worn armor Magic Cancellation by +2 (capped at MC 3).",
-      "Eating while polymorphed: 1-in-5 chance to grant Protection intrinsic and a +2 AC bonus (full below 10, randomized 10-19, 0-1 at 20-39, capped at 40; kept on revert)."
+      "Monsters carrying it will wear it for its AC and Magic Cancellation bonuses.",
+      "Eating while polymorphed: 1-in-5 chance to grant Protection intrinsic and a +2 AC bonus (kept on revert)."
     ],
     "merge": false,
     "magicItem": true,
@@ -6826,9 +6834,11 @@
     "description": "cubical",
     "summary": "Enchanted amulet that grants controlled flight while worn (randomized amulet appearance when unidentified).",
     "effects": [
+      "Can be randomly generated as an amulet (6% among all amulets).",
       "Worn around the neck (amulet slot; one amulet at a time).",
-      "Grants Flying while worn (auto-identifies when put on or removed unless overridden by Levitation), letting you pass safely over pits, traps, water, and lava while still able to reach the floor.",
-      "Overridden by Levitation; removing it over water or lava drops you in.",
+      "Grants Flying while worn, letting you pass safely over pits, traps, water, and lava while still able to reach the floor.",
+      "Auto-identifies when put on (\"You are now in flight.\") if you were not already flying or levitating, or when removed (\"You land.\" / \"You stop flying.\") if nothing else keeps you airborne.",
+      "Overridden by Levitation; removing it (or having it stolen) over water, lava, or traps immediately drops you in.",
       "Eating while polymorphed: grants no intrinsic."
     ],
     "merge": false,

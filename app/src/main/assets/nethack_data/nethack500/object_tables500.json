@@ -981,10 +981,10 @@
     "amulet of life saving": {
       "formulas": [
         {
-          "label": "HP Restore Cap",
+          "label": "HP Restored on Trigger",
           "matchEffect": "restores HP",
-          "expression": "restored HP = min(50 + 5 * Con, max HP)",
-          "note": "Con is current Constitution (before the -1 Constitution penalty from triggering Life Saving)."
+          "expression": "Restores up to `min(50 + 10 * floor(Con / 2), max HP)` after applying the `-1` Constitution penalty.",
+          "note": "Con is current Constitution after the -1 reduction (integer division by 2). For example, Con 18 drops to 17, giving up to 50 + 80 = 130 HP."
         }
       ]
     },
@@ -1191,6 +1191,16 @@
             ]
           ],
           "note": "*Impaired means Confused, Stunned, Blind, Hallucinating, or Fumbling. Arm damage is reduced by half physical damage; if swallowed, a failed catch or failed return leaves it inside the engulfer."
+        }
+      ]
+    },
+    "amulet of magical breathing": {
+      "formulas": [
+        {
+          "label": "Energy (Pw) Regeneration Bonus",
+          "matchEffect": "regeneration rate",
+          "expression": "Regenerates `1` to `floor((Wis + Int) / 15) + 3` Pw per regen tick (up from `+ 1` without the amulet).",
+          "note": "Wis and Int are current Wisdom and Intelligence. Only applies while wearing the amulet (extrinsic)."
         }
       ]
     }
