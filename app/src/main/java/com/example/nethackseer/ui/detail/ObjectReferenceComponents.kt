@@ -324,7 +324,6 @@ private fun TableRow(
                     .weight(1f)
                     .padding(horizontal = 4.dp)
             }
-            val numericColumn = colIdx > 0 && text.trimEnd('%').all { it.isDigit() || it == '.' || it == '-' || it == '+' }
             Text(
                 text = text,
                 modifier = cellModifier,
@@ -332,7 +331,7 @@ private fun TableRow(
                     fontFeatureSettings = "tnum"
                 ),
                 fontWeight = if (isHeader) FontWeight.Bold else FontWeight.Normal,
-                textAlign = if (numericColumn) TextAlign.End else TextAlign.Start
+                textAlign = if (colIdx == 0) TextAlign.Start else TextAlign.End
             )
         }
     }

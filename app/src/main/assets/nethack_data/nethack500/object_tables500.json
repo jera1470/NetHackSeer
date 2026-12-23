@@ -1,18 +1,111 @@
 {
-  "templates": {},
+  "templates": {
+    "wand_recharge_explosion": {
+      "tables": [
+        {
+          "title": "Wand Explosion Risk by Recharge Count",
+          "matchEffect": "explod",
+          "headers": [
+            "Times Recharged (n)",
+            "Single Risk",
+            "Cumulative Risk"
+          ],
+          "rows": [
+            [
+              "0",
+              "0%",
+              "0%"
+            ],
+            [
+              "1",
+              "0.29%",
+              "0.29%"
+            ],
+            [
+              "2",
+              "2.33%",
+              "2.62%"
+            ],
+            [
+              "3",
+              "7.87%",
+              "10.28%"
+            ],
+            [
+              "4",
+              "18.66%",
+              "27.02%"
+            ],
+            [
+              "5",
+              "36.44%",
+              "53.62%"
+            ],
+            [
+              "6",
+              "62.97%",
+              "82.83%"
+            ],
+            [
+              "7+",
+              "100%",
+              "100%"
+            ]
+          ],
+          "note": "Normal wands explode if n^3 > rn2(343). A wand of wishing always explodes on any recharge after the first (n >= 1)."
+        }
+      ]
+    }
+  },
   "items": {
     "magic lamp": {
       "tables": [
         {
           "title": "Djinni Outcome by Beatitude",
           "matchEffect": "djinni",
-          "headers": ["Outcome", "Message", "Blessed", "Uncursed", "Cursed"],
+          "headers": [
+            "Outcome",
+            "Message",
+            "Blessed",
+            "Uncursed",
+            "Cursed"
+          ],
           "rows": [
-            ["Grants one wish", "I am in your debt. I will grant one wish!", "80%", "20%", "5%"],
-            ["Becomes tame pet", "Thank you for freeing me!", "5%", "20%", "5%"],
-            ["Becomes peaceful", "You freed me!", "5%", "20%", "5%"],
-            ["Vanishes", "It is about time!", "5%", "20%", "5%"],
-            ["Becomes hostile", "You disturbed me, fool!", "5%", "20%", "80%"]
+            [
+              "Grants one wish",
+              "I am in your debt. I will grant one wish!",
+              "80%",
+              "20%",
+              "5%"
+            ],
+            [
+              "Becomes tame pet",
+              "Thank you for freeing me!",
+              "5%",
+              "20%",
+              "5%"
+            ],
+            [
+              "Becomes peaceful",
+              "You freed me!",
+              "5%",
+              "20%",
+              "5%"
+            ],
+            [
+              "Vanishes",
+              "It is about time!",
+              "5%",
+              "20%",
+              "5%"
+            ],
+            [
+              "Becomes hostile",
+              "You disturbed me, fool!",
+              "5%",
+              "20%",
+              "80%"
+            ]
           ],
           "note": "Each rub of a charged magic lamp has a 1-in-3 chance to release the djinni (otherwise 1-in-3 puff of smoke, 1-in-3 nothing). Once freed, the lamp converts to an oil lamp of the same beatitude."
         }
@@ -23,11 +116,31 @@
         {
           "title": "Disposition by Beatitude",
           "matchEffect": "Disposition",
-          "headers": ["Disposition", "Blessed", "Uncursed", "Cursed"],
+          "headers": [
+            "Disposition",
+            "Blessed",
+            "Uncursed",
+            "Cursed"
+          ],
           "rows": [
-            ["Tame (pet)", "80%", "10%", "10%"],
-            ["Peaceful", "10%", "80%", "10%"],
-            ["Hostile", "10%", "10%", "80%"]
+            [
+              "Tame (pet)",
+              "80%",
+              "10%",
+              "10%"
+            ],
+            [
+              "Peaceful",
+              "10%",
+              "80%",
+              "10%"
+            ],
+            [
+              "Hostile",
+              "10%",
+              "10%",
+              "80%"
+            ]
           ],
           "note": "Applies when activated or when a cursed figurine transforms on its own."
         }
@@ -38,13 +151,37 @@
         {
           "title": "Cumulative Cure Chance by Try",
           "matchEffect": "cure timed afflictions",
-          "headers": ["Try", "Blessed", "Uncursed"],
+          "headers": [
+            "Try",
+            "Blessed",
+            "Uncursed"
+          ],
           "rows": [
-            ["1st", "77.3%", "64.6%"],
-            ["2nd", "94.9%", "87.5%"],
-            ["3rd", "98.8%", "95.6%"],
-            ["4th", "99.7%", "98.4%"],
-            ["5th", "99.9%", "99.4%"]
+            [
+              "1st",
+              "77.3%",
+              "64.6%"
+            ],
+            [
+              "2nd",
+              "94.9%",
+              "87.5%"
+            ],
+            [
+              "3rd",
+              "98.8%",
+              "95.6%"
+            ],
+            [
+              "4th",
+              "99.7%",
+              "98.4%"
+            ],
+            [
+              "5th",
+              "99.9%",
+              "99.4%"
+            ]
           ],
           "note": "Chance of curing at least 1 affliction within that many applies (each try attempts rn2(2d4) cures when blessed or rn2(2d2) when uncursed)."
         }
@@ -87,6 +224,191 @@
           "matchEffect": "Success chance",
           "expression": "Doors:        2 * Dex + (20 if Rogue)\nBoxes/Chests: Dex + (20 if Rogue)  (halved if cursed)",
           "note": "Dex is current Dexterity. Values are percentages; cursed containers halve the final chance."
+        }
+      ]
+    },
+    "scroll of charging": {
+      "templateRefs": [
+        "wand_recharge_explosion"
+      ],
+      "tables": [
+        {
+          "title": "Recharge Gains & Caps by Item",
+          "matchEffect": "recharges a chosen",
+          "headers": [
+            "Item",
+            "Blessed",
+            "Uncursed",
+            "Cap / Limit"
+          ],
+          "rows": [
+            [
+              "Wand of wishing",
+              "1",
+              "1",
+              "1 recharge max"
+            ],
+            [
+              "Other wands",
+              "lim-4..lim",
+              "1..(lim-4..lim)",
+              "lim = 8 or 15"
+            ],
+            [
+              "Bell of Opening",
+              "+1d3",
+              "+1",
+              "5 charges"
+            ],
+            [
+              "Crystal ball",
+              "set to 7 (blesses)",
+              "+1d2 (uncurses)",
+              "7 charges"
+            ],
+            [
+              "Oil lamp / lantern",
+              "set to 1500 turns",
+              "+750 turns",
+              "1500 turns"
+            ],
+            [
+              "Magic marker",
+              "+15..30 (min 50/75)",
+              "+10..20 (min 50)",
+              "127 (1 recharge max)"
+            ],
+            [
+              "Tinning kit / camera",
+              "+15..30 (min 50/75)",
+              "+10..20 (min 50)",
+              "127 charges"
+            ],
+            [
+              "Bag/horn/grease",
+              "+6..15 (<=10) / +6..10",
+              "+2..6",
+              "50 charges"
+            ],
+            [
+              "Musical instruments",
+              "+2d4",
+              "+1d4",
+              "20 charges"
+            ]
+          ],
+          "note": "Cursed scroll drains charges to 0 (and curses crystal balls, extinguishes lamps/lanterns, and still increments wand recharge count)."
+        }
+      ],
+      "formulas": [
+        {
+          "label": "Ring Explosion Check & Damage",
+          "matchEffect": "chargeable rings",
+          "expression": "explodes if spe <= -5 or spe >= +7 (or n/7 when 0 < n < 7)\ndamage   = 1d(3 * |spe|)",
+          "note": "spe is current ring enchantment. Cursed scroll lowers enchantment by 1d2 instead."
+        }
+      ]
+    },
+    "scroll of enchant armor": {
+      "tables": [
+        {
+          "title": "Evaporation Risk Beyond Safe Limit",
+          "matchEffect": "risks evaporating",
+          "headers": [
+            "Current +X",
+            "Survive (1/X)",
+            "Evaporate"
+          ],
+          "rows": [
+            [
+              "+4 (standard)",
+              "25.0%",
+              "75.0%"
+            ],
+            [
+              "+5 (standard)",
+              "20.0%",
+              "80.0%"
+            ],
+            [
+              "+6 (all)",
+              "16.7%",
+              "83.3%"
+            ],
+            [
+              "+7 (all)",
+              "14.3%",
+              "85.7%"
+            ],
+            [
+              "+8 (all)",
+              "12.5%",
+              "87.5%"
+            ],
+            [
+              "+9 (all)",
+              "11.1%",
+              "88.9%"
+            ]
+          ],
+          "note": "Safe up to +3 for standard armor and +5 for elven armor or a cornuthaum. Cursed scrolls mirror these limits at -3 / -5."
+        }
+      ],
+      "formulas": [
+        {
+          "label": "Evaporation Check",
+          "matchEffect": "risks evaporating",
+          "expression": "safe limit = 5 (elven/cornuthaum) | 3 (standard)\nif |spe| > safe limit: evaporates if rn2(|spe|) != 0",
+          "note": "Uses current enchantment (negated when reading a cursed scroll). Survive chance is 1/|spe|."
+        }
+      ]
+    },
+    "scroll of enchant weapon": {
+      "tables": [
+        {
+          "title": "Blessed Enchantment Gain by Current +n",
+          "matchEffect": "blessed scroll enchants",
+          "headers": [
+            "Current +n",
+            "Gain",
+            "Evaporate Risk"
+          ],
+          "rows": [
+            [
+              "-3 to -1",
+              "+1 to +4",
+              "0% (if >= -5)"
+            ],
+            [
+              "+0 to +2",
+              "+1 to +3",
+              "0%"
+            ],
+            [
+              "+3 to +5",
+              "+1 to +2",
+              "0%"
+            ],
+            [
+              "+6 to +8",
+              "+1",
+              "66.7% (2/3)"
+            ],
+            [
+              "+9 or more",
+              "0 or +1 (1/n)",
+              "66.7% (2/3)"
+            ]
+          ],
+          "note": "Uncursed scrolls always add +1 below +9 (1/n chance for +1 at +9 or higher). Cursed scrolls subtract 1 (blocked on named artifacts)."
+        }
+      ],
+      "formulas": [
+        {
+          "label": "Blessed Enchantment Gain",
+          "matchEffect": "blessed scroll enchants",
+          "expression": "if spe >= 9: +1 with 1/spe chance (else 0)\nelse:        +rnd(3 - spe / 3)  (integer division)",
+          "note": "Enchanting above +5 (or disenchanting below -5) has a 2-in-3 chance to evaporate the entire wielded stack."
         }
       ]
     }
