@@ -473,7 +473,7 @@ class DetailViewModel(
         }
         if (item.merge) capabilities.add("Stackable")
         if (item.unique) capabilities.add("Unique")
-        if (item.tough) capabilities.add("Immune to destruction")
+        if (item.tough) capabilities.add("Hard (engraves)")
         if (item.notWish) capabilities.add("Cannot be wished for")
 
         val formattedMaterial = if (item.material.isNotEmpty() && item.material != "0") {
