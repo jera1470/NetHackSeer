@@ -1244,6 +1244,33 @@
           "note": "Each tick also abuses Strength. Normal messages interrupt multi-turn occupations (\"blue\" becomes a random color while hallucinating)."
         }
       ]
+    },
+    "bag of holding": {
+      "tables": [
+        {
+          "title": "Contents Weight by Beatitude",
+          "matchEffect": "weight of items",
+          "headers": [
+            "Beatitude",
+            "Weight Multiplier"
+          ],
+          "rows": [
+            [
+              "Blessed",
+              "1/4 (rounded up)"
+            ],
+            [
+              "Uncursed",
+              "1/2 (rounded up)"
+            ],
+            [
+              "Cursed",
+              "2x"
+            ]
+          ],
+          "note": "The bag itself still weighs 15 on top of the modified weight of its contents."
+        }
+      ]
     }
   }
 }

@@ -4,9 +4,10 @@
     "description": null,
     "summary": "Standard iron-tipped arrow used as ammunition for bows.",
     "effects": [
+      "Can be randomly generated as a weapon in stacks of 6 to 11 (5.5% among all weapons; 1% chance to spawn poisoned); also created by arrow traps (and recovered by disarming them), invoked via the Longbow of Diana, and carried by bow-using monsters. Human Rangers start with 50-59 (+2) and 30-39 (+0) arrows (replaced by elven, orcish, or bolts for Elves, Orcs, and Gnomes).",
       "Fired from a bow using Bow skill (benefits from multishot).",
       "Grants +1 multishot for Rangers.",
-      "Generated as ammunition by arrow traps (disarming an arrow trap yields arrows)."
+      "Metallic (iron): can rust, though dipping (#dip) arrows in oil does not repair rust."
     ],
     "merge": true,
     "magicItem": false,
@@ -729,10 +730,12 @@
     "description": null,
     "summary": "Ritual iron dagger favored by spellcasters for engraving.",
     "effects": [
+      "Does not generate randomly; carried by master liches (about 6.6%), arch-liches (about 22%, enchanted to at least +1 to +3 and 1-in-4 erodeproof), and player-monster Wizards (37.5%).",
       "Usable in melee using Dagger skill (stacks and can multishot when thrown, but does not count as a throwing weapon).",
       "Grants +1 multishot for Rogues.",
       "Can carve engravings into the floor without dulling the blade, unless cursed.",
-      "Can be used to open tins (3 turns)."
+      "Can be used to open tins (3 turns).",
+      "Metallic (iron): can rust."
     ],
     "merge": true,
     "magicItem": false,
@@ -948,10 +951,12 @@
     "description": null,
     "summary": "Single-handed iron chopping axe.",
     "effects": [
-      "Usable in melee using Axe skill.",
+      "Can be randomly generated as a weapon (4% among all weapons); Barbarians have a 50% chance to start with one (two-handed sword + axe kit). Also carried by dwarvish lords/kings (25%) and ninjas (25%).",
+      "Usable in melee using Axe skill (does not count as a throwing weapon).",
       "Deals +1d4 bonus damage against wood golems.",
       "Can be applied to chop down trees and closed wooden doors.",
-      "Can be used to open tins (6 turns)."
+      "Can be used to open tins (6 turns).",
+      "Metallic (iron): can rust."
     ],
     "merge": false,
     "magicItem": false,
@@ -7127,13 +7132,14 @@
   {
     "name": "bag of holding",
     "description": "bag",
-    "summary": "Magical container that reduces the weight of carried contents, appearing as a bag when unidentified.",
+    "summary": "Magical bag that reduces the weight of carried contents, appearing as a bag when unidentified.",
     "effects": [
+      "Can be randomly generated as a tool (2% among all tools); may generate containing random items.",
       "Container (apply or loot (#loot) to open; cannot hold boxes, chests, ice boxes, boulders, or large statues).",
-      "Modifies contents' weight: 1/4 when blessed (rounded up), 1/2 when uncursed (rounded up), or 2x when cursed.",
+      "Modifies the weight of items stored inside based on beatitude.",
       "When cursed, each item inside has a 1-in-13 chance to vanish whenever you loot or insert into it.",
-      "Explodes if a bag of holding, charged bag of tricks, or charged wand of cancellation is placed inside (even nested), destroying the bag and triggering item and scattering contents (1-in-13 lost per item).",
-      "Not waterproof and can burn in fire."
+      "Explodes if another bag of holding, a charged bag of tricks, or a charged wand of cancellation is placed inside (even nested), destroying the bag and triggering item and scattering contents (1-in-13 lost per item).",
+      "Not waterproof and can burn in fire. Deals no damage when thrown."
     ],
     "merge": false,
     "magicItem": true,
@@ -14195,8 +14201,11 @@
     "name": "aquamarine",
     "description": "green",
     "effects": [
+      "Can be randomly generated as a gem (0.6% among all gems).",
       "Color is randomized each game between green (50%) and blue (50%).",
-      "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces."
+      "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces.",
+      "Valuable gemstone (worth 1500 zm); throwing it to a unicorn accepts it as a gem (boosting Luck for co-aligned unicorns), and rubbing (#rub) it on a blessed touchstone (or uncursed for Archeologists/Gnomes) identifies it.",
+      "Can be fired as sling ammunition (1d3/1d3 damage) and may be destroyed by a cursed touchstone."
     ],
     "merge": true,
     "magicItem": false,
