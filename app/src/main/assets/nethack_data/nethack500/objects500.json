@@ -4171,9 +4171,10 @@
     "description": null,
     "summary": "Brightly patterned tropical shirt favored by Tourists.",
     "effects": [
-      "Worn in the shirt slot (underneath body armor and cloaks; cannot be donned or removed while wearing either).",
-      "Causes shopkeepers to charge 33% more (4/3 price) if worn visibly without body armor or a cloak.",
-      "Can be read (unless blind or covered by body armor) to view its design without breaking illiterate conduct.",
+      "Can be randomly generated as armor (0.8% among all armor); Tourists start the game wearing one.",
+      "Worn in the shirt slot (underneath body armor and cloaks; cannot be donned or removed while wearing either). Auto-identifies its enchantment when put on.",
+      "If worn visibly (no body armor or cloak), shopkeepers charge 33% more (4/3 price) when you buy and pay 33% less (1/3 instead of 1/2) when you sell.",
+      "Can be read (unless Blind or covered by body armor; a cloak alone does not block it) to view its tropical design without breaking illiterate conduct.",
       "Non-metallic (cloth): does not penalize spellcasting, but can burn or rot."
     ],
     "merge": false,
@@ -4206,9 +4207,10 @@
     "description": null,
     "summary": "Casual cotton shirt printed with a witty slogan.",
     "effects": [
-      "Worn in the shirt slot (underneath body armor and cloaks; cannot be donned or removed while wearing either).",
-      "Causes shopkeepers to charge 33% more (4/3 price) if worn visibly without body armor or a cloak.",
-      "Can be read (unless blind or covered by body armor) to view its message, which breaks illiterate conduct.",
+      "Can be randomly generated as armor (0.2% among all armor).",
+      "Worn in the shirt slot (underneath body armor and cloaks; cannot be donned or removed while wearing either). Auto-identifies its enchantment when put on.",
+      "If worn visibly (no body armor or cloak), shopkeepers charge 33% more (4/3 price) when you buy and pay 33% less (1/3 instead of 1/2) when you sell.",
+      "Can be read (unless Blind or covered by body armor; a cloak alone does not block it) to view its message, which breaks illiterate conduct.",
       "Non-metallic (cloth): does not penalize spellcasting, but can burn or rot."
     ],
     "merge": false,
@@ -4791,6 +4793,8 @@
     "description": "white-handed shield",
     "summary": "Iron shield bearing a white hand emblem, always appearing as a white-handed shield when unidentified.",
     "effects": [
+      "Can be randomly generated as armor (0.2% among all armor); Uruk-hai have a 1-in-3 chance to carry one on spawn.",
+      "Pre-known to Orcs at game start.",
       "Worn in the shield slot (cannot be wielded with a two-handed weapon).",
       "Heavy shield: cuts spellcasting success chance to 1/4 (1/2 for your role's specialty spell).",
       "Metallic (iron): can rust."
@@ -9692,8 +9696,9 @@
     "description": null,
     "summary": "Vegan-safe military ration carried by soldiers and officers.",
     "effects": [
+      "Does not generate randomly, but soldiers, sergeants, lieutenants, and captains have a 1-in-3 chance to carry one on spawn, and it can appear in orc gang booty.",
       "Vegan- and vegetarian-safe.",
-      "Carried by soldiers, sergeants, lieutenants, and captains (1-in-3 chance on spawn).",
+      "Tastes \"bland.\" when uncursed or blessed (even while hallucinating), or \"terrible!\" (\"grody!\" when hallucinating) if cursed.",
       "Accepted by carnivorous pets if hungry, or by any pet if starving."
     ],
     "merge": true,
