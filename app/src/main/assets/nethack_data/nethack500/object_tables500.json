@@ -1063,6 +1063,33 @@
           "note": "Ringing on the vibrating square while uncursed/blessed always triggers the Invocation step and wakes nearby monsters."
         }
       ]
+    },
+    "Book of the Dead": {
+      "tables": [
+        {
+          "title": "Non-Invocation Effects by Beatitude",
+          "matchEffect": "different effects by beatitude",
+          "headers": [
+            "Beatitude",
+            "Effect"
+          ],
+          "rows": [
+            [
+              "Blessed",
+              "Pacifies visible undead (tames same-alignment within 4 tiles, scares others)"
+            ],
+            [
+              "Uncursed",
+              "Prints one of 3 harmless messages (annoyed ancestors, moving headstones, or your name in the book)"
+            ],
+            [
+              "Cursed",
+              "Raises the dead: 1-in-3 chance for a hostile master lich or nalfeshnee, revives carried corpses, and summons hostile undead"
+            ]
+          ],
+          "note": "Reading a cursed Book elsewhere also happens if you read an uncursed Book on the vibrating square with an unprepared relic."
+        }
+      ]
     }
   }
 }

@@ -12952,9 +12952,12 @@
     "description": "papyrus",
     "summary": "Unique artifact spellbook required to perform the Invocation on the vibrating square; cannot be wished for, written, or erased.",
     "effects": [
-      "Takes 2 turns to read (including while blind) and exercises Wisdom; cannot be written with a magic marker or canceled into blank paper.",
-      "On the vibrating square (not on stairs): performs the Invocation to open the Sanctum if uncursed, your Candelabrum of Invocation has 7 lit candles and is uncursed, and you rang an uncursed Bell of Opening within the last 5 turns; fails if cursed, and raises the dead if a relic is unprepared.",
-      "Elsewhere: blessed pacifies visible undead (taming same-alignment undead within distance 4, scaring others); uncursed prints a harmless message; cursed raises the dead (summoning hostile undead, reviving carried corpses, and with a 1-in-3 chance to summon a hostile master lich or nalfeshnee)."
+      "Unique invocation relic (cannot be wished for or written with a magic marker). Takes 2 turns to read (even while Blind), exercises Wisdom, and never fades from rereading.",
+      "On the vibrating square (not on stairs): performs the Invocation to open the Sanctum if uncursed or blessed, your Candelabrum of Invocation is uncursed/blessed with 7 lit candles, and you rang an uncursed/blessed Bell of Opening within the last 5 turns.",
+      "If the Book itself is cursed on the vibrating square, it fails without raising the dead; if you lack either relic it gives a hint; if a relic is cursed it fails; if a relic is unprepared it raises the dead.",
+      "Reading elsewhere triggers different effects by beatitude.",
+      "Cannot be placed in containers, buried, destroyed, or canceled into blank paper. Fire makes it smoke or glow dark red without burning; water only makes steam rise.",
+      "Turns into a cursed spellbook of blank paper in bones files. Covetous monsters like the Wizard of Yendor will prioritize stealing it after the Amulet and Bell."
     ],
     "merge": false,
     "magicItem": true,
