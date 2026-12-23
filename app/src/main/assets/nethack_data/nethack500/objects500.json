@@ -6886,6 +6886,7 @@
     "description": "Amulet of Yendor",
     "summary": "THE unique Amulet of Yendor required to ascend on the Astral Plane and win!",
     "effects": [
+      "Unique item (cannot be wished for or randomly generated); carried by the high priest of Moloch in Moloch's Sanctum.",
       "Worn around the neck (amulet slot; one amulet at a time).",
       "Bestows a one-time wish when you first pick it up.",
       "Grants periodic Clairvoyance every 15 to 45 turns outside the Endgame (unless blocked, e.g., by a cornuthaum).",
@@ -9722,8 +9723,9 @@
     "description": null,
     "summary": "Vegan-safe military ration carried by soldiers and officers.",
     "effects": [
+      "Does not generate randomly, but soldiers, sergeants, lieutenants, and captains have a 1-in-2 chance to carry one on spawn, and it can appear in orc gang booty.",
       "Vegan- and vegetarian-safe.",
-      "Carried by soldiers, sergeants, lieutenants, and captains (1-in-2 chance on spawn).",
+      "Tastes \"bland.\" when uncursed or blessed (even while hallucinating), or \"terrible!\" (\"grody!\" when hallucinating) if cursed.",
       "Accepted by carnivorous pets if hungry, or by any pet if starving."
     ],
     "merge": true,
@@ -12952,7 +12954,8 @@
     "description": "papyrus",
     "summary": "Unique artifact spellbook required to perform the Invocation on the vibrating square; cannot be wished for, written, or erased.",
     "effects": [
-      "Unique invocation relic (cannot be wished for or written with a magic marker). Takes 2 turns to read (even while Blind), exercises Wisdom, and never fades from rereading.",
+      "Unique invocation relic found at the top of the Wizard's Tower (cannot be wished for, randomly generated, or written with a magic marker).",
+      "Takes 2 turns to read (even while Blind), exercises Wisdom, and never fades from rereading.",
       "On the vibrating square (not on stairs): performs the Invocation to open the Sanctum if uncursed or blessed, your Candelabrum of Invocation is uncursed/blessed with 7 lit candles, and you rang an uncursed/blessed Bell of Opening within the last 5 turns.",
       "If the Book itself is cursed on the vibrating square, it fails without raising the dead; if you lack either relic it gives a hint; if a relic is cursed it fails; if a relic is unprepared it raises the dead.",
       "Reading elsewhere triggers different effects by beatitude.",
