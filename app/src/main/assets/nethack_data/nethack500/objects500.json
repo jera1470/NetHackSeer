@@ -990,10 +990,13 @@
     "description": "double-headed axe",
     "summary": "Heavy two-handed iron axe, appearing as a double-headed axe when unidentified.",
     "effects": [
+      "Can be randomly generated as a weapon (1% among all weapons). Barbarians have a 50% chance to start with a battle-axe and short sword kit. Giants (except ettins) have a 10% chance to spawn with one, ogres have a 1-in-12 chance (1-in-6 for ogre leaders, 1-in-3 for ogre tyrants), and player-monster Barbarians have a 25% chance.",
       "Two-handed weapon (cannot be wielded while wearing a shield); uses Axe skill.",
-      "Deals +1d4 bonus damage against wood golems.",
+      "Deals +1d4 bonus damage against wooden monsters (such as wood golems).",
       "Can be applied to chop down trees and closed wooden doors.",
-      "At Skilled or higher skill, has a 2.5% chance (reduced if more eroded than the target's weapon) to shatter an enemy's weapon on a critical hit."
+      "At Skilled or higher skill, has a 2.5% chance per hit when equally eroded (±0.75% per erosion level difference, ranging from 0.25% to 4.75%) to shatter an enemy's wielded non-flimsy weapon on a critical hit, with a 75% chance to make the monster flee for 2d3 turns. (Does not apply to the artifact Cleaver.)",
+      "Metallic (iron): can rust.",
+      "Base item of the artifact Cleaver."
     ],
     "merge": false,
     "magicItem": false,
@@ -1477,7 +1480,7 @@
     "effects": [
       "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
       "Can be applied while wielded to attack monsters 2 squares away (orthogonal at Unskilled/Basic, knight's-move at Skilled, diagonal at Expert).",
-      "Suffers a to-hit penalty in adjacent melee when not mounted.",
+      "Not effective in adjacent melee when unmounted: it only deals 1-2 damage (regardless of enchantment), does not use or train Polearms skill, and cannot shatter weapons. Apply it at range or fight while mounted to deal its full damage.",
       "At Skilled or higher skill, has a 2.5% chance (reduced if more eroded than the target's weapon) to shatter an enemy's weapon on a critical hit."
     ],
     "merge": false,
@@ -1514,7 +1517,7 @@
     "effects": [
       "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
       "Can be applied while wielded to attack monsters 2 squares away (orthogonal at Unskilled/Basic, knight's-move at Skilled, diagonal at Expert).",
-      "Suffers a to-hit penalty in adjacent melee when not mounted.",
+      "Not effective in adjacent melee when unmounted: it only deals 1-2 damage (regardless of enchantment), does not use or train Polearms skill, and cannot shatter weapons. Apply it at range or fight while mounted to deal its full damage.",
       "At Skilled or higher skill, has a 2.5% chance (reduced if more eroded than the target's weapon) to shatter an enemy's weapon on a critical hit."
     ],
     "merge": false,
@@ -1551,7 +1554,7 @@
     "effects": [
       "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
       "Can be applied while wielded to attack monsters 2 squares away (orthogonal at Unskilled/Basic, knight's-move at Skilled, diagonal at Expert).",
-      "Suffers a to-hit penalty in adjacent melee when not mounted.",
+      "Not effective in adjacent melee when unmounted: it only deals 1-2 damage (regardless of enchantment), does not use or train Polearms skill, and cannot shatter weapons. Apply it at range or fight while mounted to deal its full damage.",
       "At Skilled or higher skill, has a 2.5% chance (reduced if more eroded than the target's weapon) to shatter an enemy's weapon on a critical hit."
     ],
     "merge": false,
@@ -1588,7 +1591,7 @@
     "effects": [
       "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
       "Can be applied while wielded to attack monsters 2 squares away (orthogonal at Unskilled/Basic, knight's-move at Skilled, diagonal at Expert).",
-      "Suffers a to-hit penalty in adjacent melee when not mounted.",
+      "Not effective in adjacent melee when unmounted: it only deals 1-2 damage (regardless of enchantment), does not use or train Polearms skill, and cannot shatter weapons. Apply it at range or fight while mounted to deal its full damage.",
       "At Skilled or higher skill, has a 2.5% chance (reduced if more eroded than the target's weapon) to shatter an enemy's weapon on a critical hit."
     ],
     "merge": false,
@@ -1625,7 +1628,7 @@
     "effects": [
       "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
       "Can be applied while wielded to attack monsters 2 squares away (orthogonal at Unskilled/Basic, knight's-move at Skilled, diagonal at Expert).",
-      "Suffers a to-hit penalty in adjacent melee when not mounted.",
+      "Not effective in adjacent melee when unmounted: it only deals 1-2 damage (regardless of enchantment), does not use or train Polearms skill, and cannot shatter weapons. Apply it at range or fight while mounted to deal its full damage.",
       "At Skilled or higher skill, has a 2.5% chance (reduced if more eroded than the target's weapon) to shatter an enemy's weapon on a critical hit."
     ],
     "merge": false,
@@ -1661,10 +1664,12 @@
     "description": "long poleaxe",
     "summary": "Long, cleaver-bladed polearm, appearing as a long poleaxe when unidentified.",
     "effects": [
+      "Can be randomly generated as a weapon (0.4% among all weapons). Watchmen and soldiers have a 1-in-36 chance (2.8%) to spawn with one (1/3 chance for a random polearm among 12).",
       "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
       "Can be applied while wielded to attack monsters 2 squares away (orthogonal at Unskilled/Basic, knight's-move at Skilled, diagonal at Expert).",
-      "Suffers a to-hit penalty in adjacent melee when not mounted.",
-      "At Skilled or higher skill, has a 2.5% chance (reduced if more eroded than the target's weapon) to shatter an enemy's weapon on a critical hit."
+      "Not effective in adjacent melee when unmounted: it only deals 1-2 damage (regardless of enchantment), does not use or train Polearms skill, and cannot shatter weapons. Apply it at range or fight while mounted to deal its full damage.",
+      "At Skilled or higher skill, has a 2.5% chance per hit when equally eroded (±0.75% per erosion level difference, ranging from 0.25% to 4.75%) to shatter an enemy's wielded non-flimsy weapon on a critical hit, with a 75% chance to make the monster flee for 2d3 turns.",
+      "Metallic (iron): can rust."
     ],
     "merge": false,
     "magicItem": false,
@@ -1700,7 +1705,7 @@
     "effects": [
       "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
       "Can be applied while wielded to attack monsters 2 squares away (orthogonal at Unskilled/Basic, knight's-move at Skilled, diagonal at Expert).",
-      "Suffers a to-hit penalty in adjacent melee when not mounted.",
+      "Not effective in adjacent melee when unmounted: it only deals 1-2 damage (regardless of enchantment), does not use or train Polearms skill, and cannot shatter weapons. Apply it at range or fight while mounted to deal its full damage.",
       "At Skilled or higher skill, has a 2.5% chance (reduced if more eroded than the target's weapon) to shatter an enemy's weapon on a critical hit."
     ],
     "merge": false,
@@ -1737,7 +1742,7 @@
     "effects": [
       "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
       "Can be applied while wielded to attack monsters 2 squares away (orthogonal at Unskilled/Basic, knight's-move at Skilled, diagonal at Expert).",
-      "Suffers a to-hit penalty in adjacent melee when not mounted.",
+      "Not effective in adjacent melee when unmounted: it only deals 1-2 damage (regardless of enchantment), does not use or train Polearms skill, and cannot shatter weapons. Apply it at range or fight while mounted to deal its full damage.",
       "At Skilled or higher skill, has a 2.5% chance (reduced if more eroded than the target's weapon) to shatter an enemy's weapon on a critical hit."
     ],
     "merge": false,
@@ -1775,7 +1780,7 @@
     "effects": [
       "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
       "Can be applied while wielded to attack monsters 2 squares away (orthogonal at Unskilled/Basic, knight's-move at Skilled, diagonal at Expert).",
-      "Suffers a to-hit penalty in adjacent melee when not mounted.",
+      "Not effective in adjacent melee when unmounted: it only deals 1-2 damage (regardless of enchantment), does not use or train Polearms skill, and cannot shatter weapons. Apply it at range or fight while mounted to deal its full damage.",
       "At Skilled or higher skill, has a 2.5% chance (reduced if more eroded than the target's weapon) to shatter an enemy's weapon on a critical hit."
     ],
     "merge": false,
@@ -1810,10 +1815,12 @@
     "description": "hooked polearm",
     "summary": "Combined spear-and-hook iron polearm, appearing as a hooked polearm when unidentified.",
     "effects": [
+      "Can be randomly generated as a weapon (0.4% among all weapons). Watchmen and soldiers have a 1-in-36 chance (2.8%) to spawn with one (1/3 chance for a random polearm among 12).",
       "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
       "Can be applied while wielded to attack monsters 2 squares away (orthogonal at Unskilled/Basic, knight's-move at Skilled, diagonal at Expert).",
-      "Suffers a to-hit penalty in adjacent melee when not mounted.",
-      "At Skilled or higher skill, has a 2.5% chance (reduced if more eroded than the target's weapon) to shatter an enemy's weapon on a critical hit."
+      "Not effective in adjacent melee when unmounted: it only deals 1-2 damage (regardless of enchantment), does not use or train Polearms skill, and cannot shatter weapons. Apply it at range or fight while mounted to deal its full damage.",
+      "At Skilled or higher skill, has a 2.5% chance per hit when equally eroded (±0.75% per erosion level difference, ranging from 0.25% to 4.75%) to shatter an enemy's wielded non-flimsy weapon on a critical hit, with a 75% chance to make the monster flee for 2d3 turns.",
+      "Metallic (iron): can rust."
     ],
     "merge": false,
     "magicItem": false,
@@ -1850,7 +1857,7 @@
     "effects": [
       "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
       "Can be applied while wielded to attack monsters 2 squares away (orthogonal at Unskilled/Basic, knight's-move at Skilled, diagonal at Expert).",
-      "Suffers a to-hit penalty in adjacent melee when not mounted.",
+      "Not effective in adjacent melee when unmounted: it only deals 1-2 damage (regardless of enchantment), does not use or train Polearms skill, and cannot shatter weapons. Apply it at range or fight while mounted to deal its full damage.",
       "At Skilled or higher skill, has a 2.5% chance (reduced if more eroded than the target's weapon) to shatter an enemy's weapon on a critical hit."
     ],
     "merge": false,
@@ -1886,11 +1893,13 @@
     "description": "beaked polearm",
     "summary": "Crow-beak war hammer mounted on a long pole, appearing as a beaked polearm when unidentified.",
     "effects": [
+      "Can be randomly generated as a weapon (0.4% among all weapons). Watchmen and soldiers have a 1-in-36 chance (2.8%) to spawn with one (1/3 chance for a random polearm among 12).",
       "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
       "Can be applied while wielded to attack monsters 2 squares away (orthogonal at Unskilled/Basic, knight's-move at Skilled, diagonal at Expert).",
-      "Suffers a to-hit penalty in adjacent melee when not mounted.",
-      "At Skilled or higher skill, has a 2.5% chance (reduced if more eroded than the target's weapon) to shatter an enemy's weapon on a critical hit.",
-      "Newly generated ravens spawn peaceful while wielded."
+      "Not effective in adjacent melee when unmounted: it only deals 1-2 damage (regardless of enchantment), does not use or train Polearms skill, and cannot shatter weapons. Apply it at range or fight while mounted to deal its full damage.",
+      "At Skilled or higher skill, has a 2.5% chance per hit when equally eroded (±0.75% per erosion level difference, ranging from 0.25% to 4.75%) to shatter an enemy's wielded non-flimsy weapon on a critical hit, with a 75% chance to make the monster flee for 2d3 turns.",
+      "Newly generated ravens spawn peaceful while wielded.",
+      "Metallic (iron): can rust."
     ],
     "merge": false,
     "magicItem": false,
@@ -1965,7 +1974,7 @@
     "effects": [
       "One-handed weapon; uses Lance skill.",
       "Can be applied while wielded to attack monsters 2 squares away (orthogonal at Unskilled/Basic, knight's-move at Skilled, diagonal at Expert).",
-      "Suffers a to-hit penalty in adjacent melee when not mounted.",
+      "Not effective in adjacent melee when unmounted: it only deals 1-2 damage (regardless of enchantment) and does not use or train Lance skill. Apply it at range or fight while mounted to deal its full damage.",
       "When mounted, can joust on melee hits (20% Unskilled, 40% Basic, 60% Skilled, 80% Expert) for +2d10 bonus damage (+2d2 as secondary weapon) and knockback, with a small chance to shatter the lance on impact (affected by luck)."
     ],
     "merge": false,
@@ -3172,10 +3181,11 @@
     "description": null,
     "summary": "Jet-black suit of armor forged from black dragon scales.",
     "effects": [
-      "Worn on the torso (body armor slot).",
-      "Non-metallic (dragon hide): does not penalize spellcasting and is immune to rust, fire, and corrosion.",
-      "Polymorphing while wearing this armor transforms you into the corresponding dragon.",
-      "Grants Disintegration Resistance and Drain Resistance while worn."
+      "Never randomly generated as armor. Obtained by reading a non-cursed scroll of enchant armor while wearing black dragon scales, wishing, or looting player-monster Wizards (25% chance to spawn wearing it along with a cloak of magic resistance).",
+      "Worn on the torso (body armor slot); takes 5 turns to put on or take off.",
+      "Grants Disintegration Resistance and Drain Resistance while worn.",
+      "Polymorphing while wearing this armor transforms you into a black dragon.",
+      "Non-metallic (dragon hide): does not penalize spellcasting and is immune to rust, fire, and corrosion."
     ],
     "merge": false,
     "magicItem": true,
@@ -3187,7 +3197,7 @@
     "zapDirection": null,
     "subCategory": "ARM_SUIT",
     "material": "DRAGON_HIDE",
-    "property": "MR_DISINT",
+    "property": "MR_DISINT|MR_DRAIN",
     "symbol": "ARMOR_CLASS",
     "probability": 0,
     "delay": 5,
@@ -3815,7 +3825,8 @@
     "description": null,
     "summary": "Suit of armor constructed from horizontal iron bands.",
     "effects": [
-      "Worn on the torso (body armor slot).",
+      "Can be randomly generated as armor (6.6% among all armor). Mercenaries also spawn wearing it: guards and sergeants have a 26.7% chance (4/15), and lieutenants, captains, and watch captains have a 5.3% chance (4/75).",
+      "Worn on the torso (body armor slot); takes 5 turns to put on or take off.",
       "Metallic (iron): increases spellcasting failure rate while worn and can rust."
     ],
     "merge": false,
@@ -7169,12 +7180,17 @@
   {
     "name": "bag of tricks",
     "description": "bag",
-    "summary": "Magical bag that summons hostile monsters when applied or looted, appearing as a bag when unidentified.",
+    "summary": "Magical bag that summons random monsters when applied or tipped, appearing as a bag when unidentified.",
     "effects": [
-      "Generates with 3-20 charges.",
-      "Applying or looting (#loot) it consumes 1 charge and summons a random monster (1-in-23 chance to summon 2-8 monsters); auto-identifies if a summoned monster is seen or sensed.",
-      "Recharging via scroll of charging: cursed zeroes charges; uncursed adds 2-6; blessed adds 6-15 (if <= 10 charges) or 6-10 (if > 10), capped at 50.",
-      "Causes a magical explosion if placed inside a bag of holding while it has charges."
+      "Generated with 2% relative probability among all tools, always uncursed with 3-20 charges.",
+      "Applying it consumes 1 charge and summons a random monster (1-in-23 chance to summon 2-8 monsters instead). Auto-identifies if a summoned monster is seen (and not disguised) or sensed via telepathy; otherwise prints \"Nothing happens.\" (if creation fails) or \"Nothing seems to happen.\"",
+      "When empty (0 charges), applying it prints \"Nothing happens.\" (or \"It's empty.\" if tipping a known-empty bag) and marks it known empty if already identified.",
+      "Looting (#loot) it on the floor causes it to grow teeth and bite you for 1d10 physical damage (halved by half physical damage; fatal as \"carnivorous bag\"), auto-identifies it, and aborts looting without consuming a charge.",
+      "Tipping (#tip) it repeatedly summons monsters until it runs out of charges or monster creation fails. Tipping another container into an undiscovered bag of tricks triggers it once instead of transferring items.",
+      "In a shop, single use charges 1/5 of its price as a usage fee; tipping charges the full price.",
+      "Recharging via scroll of charging: cursed zeroes charges; uncursed adds 2-6; blessed adds 6-15 (if 10 or fewer charges) or 6-10 (if more than 10), capped at 50.",
+      "Placing a charged bag of tricks inside a bag of holding causes a magical explosion (chance depends on nesting depth). An empty bag of tricks does not explode.",
+      "Treated as a harmless missile when thrown only if empty (0 charges). Kicking it never scatters contents, and monsters do not loot or use it."
     ],
     "merge": false,
     "magicItem": true,
@@ -7996,10 +8012,13 @@
     "description": null,
     "summary": "Heavy iron jaw trap that damages, wounds, and immobilizes creatures that step onto it.",
     "effects": [
-      "Apply on a clear floor square to arm it (2-5 turns by Dex, +0-4 turns if Str < 18, doubled if Blind; unskilled riders risk dropping it unarmed: 40%+ if cursed/Fumbling, 20%+ otherwise).",
-      "When triggered by you: deals 2d4 physical damage, wounds a random leg for 10-19 turns, and holds you in place for 4-7 turns (iron shoes block the damage and leg wound; small, amorphous, whirly, or unsolid forms escape harmlessly).",
-      "When triggered by a steed: hits the steed for 2d4 damage and holds you unless the steed dies; monsters larger than small (not amorphous/whirly/unsolid/airborne) are trapped and take 2d4 damage unless wearing iron shoes.",
-      "Levitating or Flying creatures pass safely over it."
+      "Never randomly generated as an item; obtained by disarming (#untrap) a bear trap on the dungeon floor or by wishing.",
+      "Apply on a clear floor square to arm it (2-5 turns by Dex, +1/2/4 turns if Str < 18, doubled if Blind). Unskilled riders risk dropping it unarmed (40% luck-adjusted if cursed or Fumbling, 20% otherwise), and finishing arming while cursed or Fumbling has a 40% luck-adjusted chance to trigger it on yourself.",
+      "Disarming (#untrap) a bear trap holding a monster damages the monster for 1d4 on failure (and abuses a pet). Rangers always succeed when the failure factor is 3 or less.",
+      "When triggered by you: deals 2d4 physical damage, wounds a random leg for 10-19 turns, and holds you in place for 4-7 turns. Iron shoes block the damage and leg wound; small, amorphous, whirly, or unsolid forms escape harmlessly.",
+      "When triggered by a steed: hits the steed for 2d4 damage and holds you unless the steed dies. Monsters larger than small (not amorphous, whirly, unsolid, or airborne) are trapped and take 2d4 damage unless wearing iron shoes, with a 1-in-40 chance per turn to pull free.",
+      "Levitating, Flying, floating, or ceiling-clinging creatures pass safely over it.",
+      "Eating while polymorphed into a metallivore: you can eat a seen bear trap on your square (even while it is holding you) to free yourself. Trapped metallivorous monsters also eat bear traps to escape (taking 5 turns)."
     ],
     "merge": false,
     "magicItem": false,
@@ -8381,8 +8400,10 @@
     "description": null,
     "summary": "Copper handbell that wakes nearby monsters (and can summon a nymph if cursed).",
     "effects": [
+      "Can be randomly generated as a tool (0.2% among all tools). Elven Clerics and Wizards have a 1-in-6 chance to start with one as their musical instrument. Graves have a 1-in-10 chance to spawn one on top with the epitaph \"Saved by the bell!\".",
       "Apply to ring and wake nearby sleeping monsters (muffled underwater or when swallowed).",
-      "If cursed: 1-in-4 chance to summon a nymph (unless all nymph types are genocided), which then usually shatters the bell (93% unless resists), speeds the nymph up, or stuns/pauses you for 1-2 turns."
+      "If cursed: 1-in-4 chance to summon a random nymph (stops once any of wood, water, or mountain nymph is genocided or extinct). When summoned, the bell has a 7% chance to shatter (93% chance to resist); otherwise, with equal 1-in-3 chance each, nothing extra happens, the nymph is sped up (+2), or you are frozen in place for 1-2 turns.",
+      "In bones files, the Bell of Opening turns into a cursed ordinary bell. Non-Wizard covetous monsters seeking the Bell of Opening may steal an ordinary bell instead."
     ],
     "merge": false,
     "magicItem": false,
@@ -9268,11 +9289,11 @@
     "description": null,
     "summary": "Vegan-safe fruit that tames wild monkeys and apes and serves as a treat for herbivorous apelike pets.",
     "effects": [
+      "Can be randomly generated as food (1.1% among all food) or dropped by kicking trees.",
       "Vegan- and vegetarian-safe.",
       "Throwing a banana at a wild monkey or ape tames it as a pet.",
-      "Preferred treat (increases tameness, restores nutrition, and boosts apport) for tame monkeys, apes, and sasquatches.",
+      "Preferred treat (increases tameness, restores nutrition, and boosts apport) for tame monkeys, apes, and sasquatches. Yetis are carnivorous and only eat bananas when starving.",
       "Accepted by other herbivorous pets if hungry, or by any pet if starving.",
-      "Can drop when kicking trees.",
       "Applying while hallucinating prints \"It rings! ... But no-one answers.\""
     ],
     "merge": true,
