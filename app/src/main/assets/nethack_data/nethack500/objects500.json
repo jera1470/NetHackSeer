@@ -295,12 +295,13 @@
     "description": null,
     "summary": "Curved wooden throwing weapon that returns to its thrower.",
     "effects": [
-      "Thrown (counts as a throwing weapon) using Boomerang skill (benefits from multishot).",
-      "Grants +1 multishot for Rangers.",
+      "Can be randomly generated as a weapon (1.5% among all weapons). Wood golems drop 2d4 wooden items on death, each with a 1.85% chance of being a boomerang.",
+      "Thrown (counts as a throwing weapon) using Boomerang skill (benefits from multishot; +1 multishot for Rangers).",
       "Grants +4 to-hit when thrown and never breaks from throwing.",
-      "Curves in flight and returns to the thrower unless thrown underwater.",
+      "Curves in flight and returns to the thrower unless thrown underwater; catching it exercises Dexterity.",
       "Hurtles the thrower 1 space in the opposite direction if thrown while levitating or on the Plane of Air.",
-      "Has a 1-in-4 chance (luck-modified) to break into splinters when used in melee."
+      "Not effective in melee: only deals 1-2 damage (0 to shades), does not use or train Boomerang skill, and has a 25% chance (luck-modified) to break into splinters (dealing +1 extra damage to non-shades).",
+      "Non-metallic (wood): can burn or rot."
     ],
     "merge": true,
     "magicItem": false,
@@ -730,7 +731,7 @@
     "description": null,
     "summary": "Ritual iron dagger favored by spellcasters for engraving.",
     "effects": [
-      "Does not generate randomly; carried by master liches (about 6.6%), arch-liches (about 22%, enchanted to at least +1 to +3 and 1-in-4 erodeproof), and player-monster Wizards (37.5%).",
+      "Does not generate randomly; carried by master liches (about 6.6%), arch-liches (about 22%, enchanted to at least +1 to +3 and 25% erodeproof), and player-monster Wizards (37.5%).",
       "Usable in melee using Dagger skill (stacks and can multishot when thrown, but does not count as a throwing weapon).",
       "Grants +1 multishot for Rogues.",
       "Can carve engravings into the floor without dulling the blade, unless cursed.",
@@ -990,7 +991,7 @@
     "description": "double-headed axe",
     "summary": "Heavy two-handed iron axe, appearing as a double-headed axe when unidentified.",
     "effects": [
-      "Can be randomly generated as a weapon (1% among all weapons). Barbarians have a 50% chance to start with a battle-axe and short sword kit. Giants (except ettins) have a 10% chance to spawn with one, ogres have a 1-in-12 chance (1-in-6 for ogre leaders, 1-in-3 for ogre tyrants), and player-monster Barbarians have a 25% chance.",
+      "Can be randomly generated as a weapon (1% among all weapons). Barbarians have a 50% chance to start with a battle-axe and short sword kit. Giants (except ettins) have a 10% chance to spawn with one, ogres have a 8.33% chance (16.67% for ogre leaders, 33.33% for ogre tyrants), and player-monster Barbarians have a 25% chance.",
       "Two-handed weapon (cannot be wielded while wearing a shield); uses Axe skill.",
       "Deals +1d4 bonus damage against wooden monsters (such as wood golems).",
       "Can be applied to chop down trees and closed wooden doors.",
@@ -1235,7 +1236,11 @@
     "description": null,
     "summary": "Heavy iron slashing sword.",
     "effects": [
-      "Usable in melee using Broadsword skill."
+      "Can be randomly generated as a weapon (0.8% among all weapons). Balrogs always spawn with one, and lieutenants have a 50% chance.",
+      "One-handed weapon; uses Broadsword skill.",
+      "Called a \"ninja-to\" when playing as a Samurai.",
+      "Base item of the artifact Dragonbane.",
+      "Metallic (iron): can rust."
     ],
     "merge": false,
     "magicItem": false,
@@ -1664,7 +1669,7 @@
     "description": "long poleaxe",
     "summary": "Long, cleaver-bladed polearm, appearing as a long poleaxe when unidentified.",
     "effects": [
-      "Can be randomly generated as a weapon (0.4% among all weapons). Watchmen and soldiers have a 1-in-36 chance (2.8%) to spawn with one (1/3 chance for a random polearm among 12).",
+      "Can be randomly generated as a weapon (0.4% among all weapons). Watchmen and soldiers have a 2.78% chance to spawn with one (1/3 chance for a random polearm among 12).",
       "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
       "Can be applied while wielded to attack monsters 2 squares away (orthogonal at Unskilled/Basic, knight's-move at Skilled, diagonal at Expert).",
       "Not effective in adjacent melee when unmounted: it only deals 1-2 damage (regardless of enchantment), does not use or train Polearms skill, and cannot shatter weapons. Apply it at range or fight while mounted to deal its full damage.",
@@ -1815,7 +1820,7 @@
     "description": "hooked polearm",
     "summary": "Combined spear-and-hook iron polearm, appearing as a hooked polearm when unidentified.",
     "effects": [
-      "Can be randomly generated as a weapon (0.4% among all weapons). Watchmen and soldiers have a 1-in-36 chance (2.8%) to spawn with one (1/3 chance for a random polearm among 12).",
+      "Can be randomly generated as a weapon (0.4% among all weapons). Watchmen and soldiers have a 2.78% chance to spawn with one (1/3 chance for a random polearm among 12).",
       "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
       "Can be applied while wielded to attack monsters 2 squares away (orthogonal at Unskilled/Basic, knight's-move at Skilled, diagonal at Expert).",
       "Not effective in adjacent melee when unmounted: it only deals 1-2 damage (regardless of enchantment), does not use or train Polearms skill, and cannot shatter weapons. Apply it at range or fight while mounted to deal its full damage.",
@@ -1893,7 +1898,7 @@
     "description": "beaked polearm",
     "summary": "Crow-beak war hammer mounted on a long pole, appearing as a beaked polearm when unidentified.",
     "effects": [
-      "Can be randomly generated as a weapon (0.4% among all weapons). Watchmen and soldiers have a 1-in-36 chance (2.8%) to spawn with one (1/3 chance for a random polearm among 12).",
+      "Can be randomly generated as a weapon (0.4% among all weapons). Watchmen and soldiers have a 2.78% chance to spawn with one (1/3 chance for a random polearm among 12).",
       "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
       "Can be applied while wielded to attack monsters 2 squares away (orthogonal at Unskilled/Basic, knight's-move at Skilled, diagonal at Expert).",
       "Not effective in adjacent melee when unmounted: it only deals 1-2 damage (regardless of enchantment), does not use or train Polearms skill, and cannot shatter weapons. Apply it at range or fight while mounted to deal its full damage.",
@@ -2324,10 +2329,12 @@
     "description": null,
     "summary": "Long braided leather whip.",
     "effects": [
-      "Usable in melee using Whip skill.",
+      "Can be randomly generated as a weapon (0.2% among all weapons). Archeologists start with a +2 bullwhip (player-monster Archeologists have a 50% chance). Balrogs always spawn with one, horned devils have a 25% chance, and rope golems drop 0-2 items on death with a 33.33% chance each of being a bullwhip.",
+      "One-handed weapon; uses Whip skill.",
       "Can be applied (or fired while wielded) to disarm enemies, pull distant items, or free yourself when tied up.",
-      "Hostile monsters wielding a bullwhip have a 1-in-5 chance per turn when adjacent to disarm you.",
-      "Treated as flimsy (leather): it cannot be shattered by a two-handed weapon critical hit, cannot cause knockback, leaves colored streaks instead of scratching stones, won't disturb buried zombies when dropped or thrown, and makes a soft noise without waking monsters when hitting iron bars. Being leather, it also deals no damage to thick-skinned or scaled monsters."
+      "Hostile monsters wielding a bullwhip have a 20% chance per turn when adjacent to disarm you.",
+      "Treated as flimsy (leather): it cannot be shattered by a two-handed weapon critical hit, cannot cause knockback, leaves colored streaks instead of scratching stones, won't disturb buried zombies when dropped or thrown, and makes a soft noise without waking monsters when hitting iron bars. Being leather, it also deals no damage to thick-skinned or scaled monsters.",
+      "Non-metallic (leather): can burn or rot."
     ],
     "merge": false,
     "magicItem": false,
@@ -2359,7 +2366,11 @@
     "description": null,
     "summary": "Standard wooden bow for firing arrows.",
     "effects": [
-      "Fires arrows using Bow skill."
+      "Can be randomly generated as a weapon (2.4% among all weapons). Human Rangers start with a +1 bow (elves get an elven bow, orcs an orcish bow, and gnomes a crossbow). Hunters always spawn with one, forest centaurs have a 50% chance, and warriors have a 33.33% chance. A +1 bow (75% chance cursed) also spawns on the Rogue level ghost.",
+      "Fires arrows (and elven, orcish, silver arrows, or ya) using Bow skill.",
+      "Not effective in melee: only deals 1-2 damage (0 to shades) and does not use or train Bow skill.",
+      "Base item of the artifact The Longbow of Diana.",
+      "Non-metallic (wood): can burn or rot."
     ],
     "merge": false,
     "magicItem": false,
@@ -3184,8 +3195,8 @@
       "Never randomly generated as armor. Obtained by reading a non-cursed scroll of enchant armor while wearing black dragon scales, wishing, or looting player-monster Wizards (25% chance to spawn wearing it along with a cloak of magic resistance).",
       "Worn on the torso (body armor slot); takes 5 turns to put on or take off.",
       "Grants Disintegration Resistance and Drain Resistance while worn.",
-      "Polymorphing while wearing this armor transforms you into a black dragon.",
-      "Non-metallic (dragon hide): does not penalize spellcasting and is immune to rust, fire, and corrosion."
+      "Polymorphing while wearing this armor transforms you into a black dragon (unless black dragons are genocided), reverting it to scales.",
+      "Non-metallic (dragon hide): does not penalize spellcasting and is inherently fixed."
     ],
     "merge": false,
     "magicItem": true,
@@ -3217,10 +3228,11 @@
     "description": null,
     "summary": "Electric-blue suit of armor forged from blue dragon scales.",
     "effects": [
-      "Worn on the torso (body armor slot).",
-      "Non-metallic (dragon hide): does not penalize spellcasting and is immune to rust, fire, and corrosion.",
-      "Polymorphing while wearing this armor transforms you into the corresponding dragon.",
-      "Grants Shock Resistance and Speed while worn."
+      "Never randomly generated as armor. Obtained by reading a non-cursed scroll of enchant armor while wearing blue dragon scales, or by wishing.",
+      "Worn on the torso (body armor slot); takes 5 turns to put on or take off.",
+      "Grants Shock Resistance and Speed (Very fast) while worn. Prints \"You speed up.\" (or \"a bit more\" if already intrinsically fast) when put on and \"You slow down.\" when removed, unless already Very fast.",
+      "Polymorphing while wearing this armor transforms you into a blue dragon (unless blue dragons are genocided), reverting it to scales.",
+      "Non-metallic (dragon hide): does not penalize spellcasting and is inherently fixed."
     ],
     "merge": false,
     "magicItem": true,
@@ -3232,7 +3244,7 @@
     "zapDirection": null,
     "subCategory": "ARM_SUIT",
     "material": "DRAGON_HIDE",
-    "property": "MR_ELEC",
+    "property": "MR_ELEC|MR2_FAST",
     "symbol": "ARMOR_CLASS",
     "probability": 0,
     "delay": 5,
@@ -3545,12 +3557,12 @@
     "description": null,
     "summary": "Jet-black scales shed by a black dragon.",
     "effects": [
-      "Worn on the torso (body armor slot).",
-      "Non-metallic (dragon hide): does not penalize spellcasting and is immune to rust, fire, and corrosion.",
-      "Enchanting dragon scales with a scroll of enchant armor upgrades them into the corresponding dragon scale mail.",
-      "Polymorphing while wearing these scales transforms you into the corresponding dragon.",
+      "Never randomly generated as armor. Dropped by adult black dragons on death (1/3 chance, or 1/20 if revived), always +0 and uncursed. Also obtained by wishing.",
+      "Worn on the torso (body armor slot); takes 5 turns to put on or take off.",
       "Grants Disintegration Resistance and Drain Resistance while worn.",
-      "Dropped by adult black dragons on death (1/3 chance, or 1/20 if revived), always +0 and uncursed."
+      "Reading a non-cursed scroll of enchant armor while wearing these scales merges and hardens them into black dragon scale mail (blessed also increases enchantment by +1).",
+      "Polymorphing while wearing these scales transforms you into a black dragon (unless black dragons are genocided), merging with the scales.",
+      "Non-metallic (dragon hide): does not penalize spellcasting and is inherently fixed."
     ],
     "merge": false,
     "magicItem": false,
@@ -3562,7 +3574,7 @@
     "zapDirection": null,
     "subCategory": "ARM_SUIT",
     "material": "DRAGON_HIDE",
-    "property": "MR_DISINT",
+    "property": "MR_DISINT|MR_DRAIN",
     "symbol": "ARMOR_CLASS",
     "probability": 0,
     "delay": 5,
@@ -3582,12 +3594,12 @@
     "description": null,
     "summary": "Electric-blue scales shed by a blue dragon.",
     "effects": [
-      "Worn on the torso (body armor slot).",
-      "Non-metallic (dragon hide): does not penalize spellcasting and is immune to rust, fire, and corrosion.",
-      "Enchanting dragon scales with a scroll of enchant armor upgrades them into the corresponding dragon scale mail.",
-      "Polymorphing while wearing these scales transforms you into the corresponding dragon.",
-      "Grants Shock Resistance and Speed while worn.",
-      "Dropped by adult blue dragons on death (1/3 chance, or 1/20 if revived), always +0 and uncursed."
+      "Never randomly generated as armor. Dropped by adult blue dragons on death (33.33% chance, or 5% if revived), always +0 and uncursed. Also obtained by wishing.",
+      "Worn on the torso (body armor slot); takes 5 turns to put on or take off.",
+      "Grants Shock Resistance and Speed (Very fast) while worn. Prints \"You speed up.\" (or \"a bit more\" if already intrinsically fast) when put on and \"You slow down.\" when removed, unless already Very fast.",
+      "Reading a non-cursed scroll of enchant armor while wearing these scales merges and hardens them into blue dragon scale mail (blessed also increases enchantment by +1).",
+      "Polymorphing while wearing these scales transforms you into a blue dragon (unless blue dragons are genocided), merging with the scales.",
+      "Non-metallic (dragon hide): does not penalize spellcasting and is inherently fixed."
     ],
     "merge": false,
     "magicItem": false,
@@ -3599,7 +3611,7 @@
     "zapDirection": null,
     "subCategory": "ARM_SUIT",
     "material": "DRAGON_HIDE",
-    "property": "MR_ELEC",
+    "property": "MR_ELEC|MR2_FAST",
     "symbol": "ARMOR_CLASS",
     "probability": 0,
     "delay": 5,
@@ -3759,8 +3771,9 @@
     "description": null,
     "summary": "Heavy suit of bronze plate armor.",
     "effects": [
-      "Worn on the torso (body armor slot).",
-      "Metallic (copper): increases spellcasting failure rate while worn, but cannot rust."
+      "Can be randomly generated as armor (2.3% among all armor).",
+      "Worn on the torso (body armor slot); takes 5 turns to put on or take off.",
+      "Metallic (copper): increases spellcasting failure rate while worn. Cannot rust, but can corrode."
     ],
     "merge": false,
     "magicItem": false,
@@ -3926,8 +3939,9 @@
     "description": null,
     "summary": "Standard suit of interlocking iron rings.",
     "effects": [
-      "Worn on the torso (body armor slot).",
-      "Metallic (iron): increases spellcasting failure rate while worn and can rust."
+      "Can be randomly generated as armor (6.6% among all armor). Warriors have a 66.67% chance to spawn wearing it, and player-monster Barbarians, Knights, Clerics, and Valkyries can also spawn with it.",
+      "Worn on the torso (body armor slot); takes 5 turns to put on or take off.",
+      "Metallic (iron): increases spellcasting failure rate while worn; can rust or corrode."
     ],
     "merge": false,
     "magicItem": false,
@@ -4471,7 +4485,7 @@
       "Can be randomly generated as armor (1.1% among all armor).",
       "Worn in the cloak slot; auto-identifies its enchantment when put on.",
       "Grants both Poison Resistance and Acid Resistance while worn.",
-      "Reduces the chance of uncursed, non-acid (and unlit oil) potion-mixing explosions from 1-in-10 to 1-in-30 while worn.",
+      "Reduces the chance of uncursed, non-acid (and unlit oil) potion-mixing explosions from 10% to 3.33% while worn.",
       "Can be read (unless Blind) to view its message, which breaks illiterate conduct.",
       "If you polymorph into a form that cannot wear cloaks, the knot pulls apart and it drops safely to the floor.",
       "Non-metallic (cloth): does not penalize spellcasting, but can burn or rot."
@@ -4814,7 +4828,7 @@
     "description": "white-handed shield",
     "summary": "Iron shield bearing a white hand emblem, always appearing as a white-handed shield when unidentified.",
     "effects": [
-      "Can be randomly generated as armor (0.2% among all armor); Uruk-hai have a 1-in-3 chance to carry one on spawn.",
+      "Can be randomly generated as armor (0.2% among all armor); Uruk-hai have a 33.33% chance to carry one on spawn.",
       "Pre-known to Orcs at game start.",
       "Worn in the shield slot (cannot be wielded with a two-handed weapon).",
       "Heavy shield: cuts spellcasting success chance to 1/4 (1/2 for your role's specialty spell).",
@@ -5202,7 +5216,7 @@
     "summary": "Sturdy knee-high leather boots, always appearing as jackboots when unidentified.",
     "effects": [
       "Worn in the boots slot.",
-      "Tall boots: fully covers the lower leg (foot-prick attacks have only a 1-in-5 chance to penetrate).",
+      "Tall boots: fully covers the lower leg (foot-prick attacks have only a 20% chance to penetrate).",
       "Non-metallic (leather): does not penalize spellcasting, but can burn or rot."
     ],
     "merge": false,
@@ -5237,7 +5251,7 @@
     "effects": [
       "Worn in the boots slot.",
       "Grants Very Fast speed while worn and auto-identifies when put on (unless already temporarily Very Fast).",
-      "Tall boots: fully covers the lower leg (foot-prick attacks have only a 1-in-5 chance to penetrate).",
+      "Tall boots: fully covers the lower leg (foot-prick attacks have only a 20% chance to penetrate).",
       "Non-metallic (leather): does not penalize spellcasting, but can burn or rot."
     ],
     "merge": false,
@@ -5272,7 +5286,7 @@
     "effects": [
       "Worn in the boots slot.",
       "Grants Water Walking while worn, allowing safe travel over water and lifting you out if put on while submerged.",
-      "Tall boots: fully covers the lower leg (foot-prick attacks have only a 1-in-5 chance to penetrate).",
+      "Tall boots: fully covers the lower leg (foot-prick attacks have only a 20% chance to penetrate).",
       "Non-metallic (leather): does not penalize spellcasting, but can burn or rot."
     ],
     "merge": false,
@@ -5307,7 +5321,7 @@
     "effects": [
       "Worn in the boots slot.",
       "Grants Jumping (#jump) while worn.",
-      "Tall boots: fully covers the lower leg (foot-prick attacks have only a 1-in-5 chance to penetrate).",
+      "Tall boots: fully covers the lower leg (foot-prick attacks have only a 20% chance to penetrate).",
       "Non-metallic (leather): does not penalize spellcasting, but can burn or rot."
     ],
     "merge": false,
@@ -5343,7 +5357,7 @@
       "Worn in the boots slot.",
       "Grants Stealth while worn.",
       "Elven armor: can be safely enchanted up to +7 (vibrates warningly past +5).",
-      "Tall boots: fully covers the lower leg (foot-prick attacks have only a 1-in-5 chance to penetrate).",
+      "Tall boots: fully covers the lower leg (foot-prick attacks have only a 20% chance to penetrate).",
       "Non-metallic (leather): does not penalize spellcasting, but can burn or rot."
     ],
     "merge": false,
@@ -5382,7 +5396,7 @@
       "Reduces land mine explosion damage to roughly 1/4.",
       "If positively enchanted (+1 or higher), absorbs anti-magic traps by losing 1 enchantment instead of draining you.",
       "Stepping on a polymorph trap transforms kicking boots into iron shoes instead of polymorphing you.",
-      "Tall boots: fully covers the lower leg (foot-prick attacks have only a 1-in-5 chance to penetrate).",
+      "Tall boots: fully covers the lower leg (foot-prick attacks have only a 20% chance to penetrate).",
       "Metallic (iron): increases spellcasting failure rate while worn and can rust."
     ],
     "merge": false,
@@ -5417,7 +5431,7 @@
     "effects": [
       "Worn in the boots slot.",
       "Grants Fumbling while worn and inflicts 1d20 turns of temporary fumbling when put on.",
-      "Tall boots: fully covers the lower leg (foot-prick attacks have only a 1-in-5 chance to penetrate).",
+      "Tall boots: fully covers the lower leg (foot-prick attacks have only a 20% chance to penetrate).",
       "Non-metallic (leather): does not penalize spellcasting, but can burn or rot."
     ],
     "merge": false,
@@ -5452,7 +5466,7 @@
     "effects": [
       "Worn in the boots slot.",
       "Grants Levitation while worn and auto-identifies when put on (unless already levitating).",
-      "Tall boots: fully covers the lower leg (foot-prick attacks have only a 1-in-5 chance to penetrate).",
+      "Tall boots: fully covers the lower leg (foot-prick attacks have only a 20% chance to penetrate).",
       "Non-metallic (leather): does not penalize spellcasting, but can burn or rot."
     ],
     "merge": false,
@@ -5489,7 +5503,7 @@
       "Modifies Charisma by its enchantment while worn (auto-identifies if non-zero).",
       "Incubi/succubi may ask to take it (female hero) or put it on your finger (male hero), auto-identifying it.",
       "Sink test: \"The faucets flash brightly for a moment.\" (when blind: \"You hear the ring bouncing down the drainpipe.\"; ring is lost\u20145% back-up, 19% buried, 76% destroyed).",
-      "Eating while polymorphed: 1-in-3 chance to adjust Charisma by its enchantment (lost on revert).",
+      "Eating while polymorphed: 33.33% chance to adjust Charisma by its enchantment (lost on revert).",
       "Enchantable via scroll of charging: explodes with n/7 chance at enchantment n (0 < n < 7), or always at <= -5 or >= +7."
     ],
     "merge": false,
@@ -5525,7 +5539,7 @@
       "Worn on a finger (ring slot; up to two rings at once).",
       "Modifies Strength by its enchantment while worn (auto-identifies if non-zero).",
       "Sink test: \"The water flow seems stronger now.\" (>= 0) or \"The water flow seems weaker now.\" (< 0) (ring is lost\u20145% back-up, 19% buried, 76% destroyed).",
-      "Eating while polymorphed: 1-in-3 chance to adjust Strength by its enchantment (lost on revert).",
+      "Eating while polymorphed: 33.33% chance to adjust Strength by its enchantment (lost on revert).",
       "Enchantable via scroll of charging: explodes with n/7 chance at enchantment n (0 < n < 7), or always at <= -5 or >= +7."
     ],
     "merge": false,
@@ -5561,7 +5575,7 @@
       "Worn on a finger (ring slot; up to two rings at once).",
       "Modifies Constitution by its enchantment while worn (auto-identifies if non-zero).",
       "Sink test: \"The water flow seems greater now.\" (>= 0) or \"The water flow seems lesser now.\" (< 0) (ring is lost\u20145% back-up, 19% buried, 76% destroyed).",
-      "Eating while polymorphed: 1-in-3 chance to adjust Constitution by its enchantment (lost on revert).",
+      "Eating while polymorphed: 33.33% chance to adjust Constitution by its enchantment (lost on revert).",
       "Enchantable via scroll of charging: explodes with n/7 chance at enchantment n (0 < n < 7), or always at <= -5 or >= +7."
     ],
     "merge": false,
@@ -5597,7 +5611,7 @@
       "Worn on a finger (ring slot; up to two rings at once).",
       "Modifies to-hit bonus by its enchantment while worn.",
       "Sink test: \"The water flow hits the drain.\" (>= 0) or \"The water flow misses the drain.\" (< 0) (ring is lost\u20145% back-up, 19% buried, 76% destroyed).",
-      "Eating while polymorphed: 1-in-3 chance to adjust to-hit bonus (full amount below 10, randomized 10-19, 0-1 at 20-39, capped at 40; kept on revert).",
+      "Eating while polymorphed: 33.33% chance to adjust to-hit bonus (full amount below 10, randomized 10-19, 0-1 at 20-39, capped at 40; kept on revert).",
       "Enchantable via scroll of charging: explodes with n/7 chance at enchantment n (0 < n < 7), or always at <= -5 or >= +7."
     ],
     "merge": false,
@@ -5633,7 +5647,7 @@
       "Worn on a finger (ring slot; up to two rings at once).",
       "Modifies weapon damage bonus by its enchantment while worn.",
       "Sink test: \"The water's force seems greater now.\" (>= 0) or \"The water's force seems smaller now.\" (< 0) (ring is lost\u20145% back-up, 19% buried, 76% destroyed).",
-      "Eating while polymorphed: 1-in-3 chance to adjust damage bonus (full amount below 10, randomized 10-19, 0-1 at 20-39, capped at 40; kept on revert).",
+      "Eating while polymorphed: 33.33% chance to adjust damage bonus (full amount below 10, randomized 10-19, 0-1 at 20-39, capped at 40; kept on revert).",
       "Enchantable via scroll of charging: explodes with n/7 chance at enchantment n (0 < n < 7), or always at <= -5 or >= +7."
     ],
     "merge": false,
@@ -5669,7 +5683,7 @@
       "Worn on a finger (ring slot; up to two rings at once).",
       "Improves Armor Class (AC) by its enchantment while worn (auto-identifies if non-zero) and enhances Magic Cancellation of worn armor by +1 (not cumulative).",
       "Sink test: \"The sink glows silver for a moment.\" (>= 0) or \"The sink glows black for a moment.\" (< 0) (when blind: \"You hear the ring bouncing down the drainpipe.\"; ring is lost\u20145% back-up, 19% buried, 76% destroyed).",
-      "Eating while polymorphed: 1-in-3 chance to grant Protection intrinsic and an AC bonus (full amount below 10, randomized 10-19, 0-1 at 20-39, capped at 40; kept on revert).",
+      "Eating while polymorphed: 33.33% chance to grant Protection intrinsic and an AC bonus (full amount below 10, randomized 10-19, 0-1 at 20-39, capped at 40; kept on revert).",
       "Enchantable via scroll of charging: explodes with n/7 chance at enchantment n (0 < n < 7), or always at <= -5 or >= +7."
     ],
     "merge": false,
@@ -5706,7 +5720,7 @@
       "Grants Regeneration while worn: restores 1 HP per turn (plus a (level + Con)% chance for +1 more), even while moving encumbered.",
       "Rapidly increases hunger rate while worn (50% chance per turn to drain 1 extra nutrition).",
       "Sink test: \"The sink looks as good as new.\" (when blind: \"You hear the ring bouncing down the drainpipe.\"; ring is lost\u20145% back-up, 19% buried, 76% destroyed).",
-      "Eating while polymorphed: 1-in-3 chance to grant permanent Regeneration (kept on revert)."
+      "Eating while polymorphed: 33.33% chance to grant permanent Regeneration (kept on revert)."
     ],
     "merge": false,
     "magicItem": true,
@@ -5741,7 +5755,7 @@
       "Worn on a finger (ring slot; up to two rings at once).",
       "Grants Searching while worn, automatically searching adjacent squares for traps, secret doors, and hidden monsters each turn (unless disabled on the level).",
       "Sink test: \"You thought <ring> got lost in the sink, but there it is!\" (ring is always returned to the floor).",
-      "Eating while polymorphed: 1-in-3 chance to grant permanent Searching (kept on revert)."
+      "Eating while polymorphed: 33.33% chance to grant permanent Searching (kept on revert)."
     ],
     "merge": false,
     "magicItem": true,
@@ -5776,7 +5790,7 @@
       "Worn on a finger (ring slot; up to two rings at once).",
       "Grants Stealth while worn (auto-identifies if you have no other source of Stealth) and prevents you from leaving tracks.",
       "Sink test: \"The sink seems to blend into the floor for a moment.\" (when blind: \"You hear the ring bouncing down the drainpipe.\"; ring is lost\u20145% back-up, 19% buried, 76% destroyed).",
-      "Eating while polymorphed: 1-in-3 chance to grant permanent Stealth (kept on revert)."
+      "Eating while polymorphed: 33.33% chance to grant permanent Stealth (kept on revert)."
     ],
     "merge": false,
     "magicItem": true,
@@ -5847,7 +5861,7 @@
       "Grants Levitation while worn (auto-identifies when put on or removed).",
       "Prevents picking up items from the floor or descending stairs normally while levitating.",
       "Sink test: \"The sink quivers upward for a moment.\" (ring is lost\u20145% back-up, 19% buried, 76% destroyed).",
-      "Eating while polymorphed: 1-in-3 chance to grant temporary Levitation for 10d20 turns."
+      "Eating while polymorphed: 33.33% chance to grant temporary Levitation for 10d20 turns."
     ],
     "merge": false,
     "magicItem": true,
@@ -5883,7 +5897,7 @@
       "Grants Hunger while worn, draining 1 extra nutrition with a 50% chance per turn.",
       "Generates cursed 90% of the time.",
       "Sink test: Destroys non-resistant objects on the sink square, printing \"Suddenly, <item> vanish(es) from the sink!\" (when blind or no objects are destroyed: prints \"You hear the ring bouncing down the drainpipe.\"; ring is lost\u20145% back-up, 19% buried, 76% destroyed).",
-      "Eating while polymorphed: 1-in-3 chance to grant permanent Hunger (kept on revert)."
+      "Eating while polymorphed: 33.33% chance to grant permanent Hunger (kept on revert)."
     ],
     "merge": false,
     "magicItem": true,
@@ -5919,7 +5933,7 @@
       "Grants Aggravate Monster while worn, waking sleeping monsters, drawing nearby monsters toward you, and doubling tameness loss when abusing pets.",
       "Generates cursed 90% of the time.",
       "Sink test: \"Several flies buzz angrily around the sink.\" (random plural monsters when hallucinating; ring is lost\u20145% back-up, 19% buried, 76% destroyed).",
-      "Eating while polymorphed: 1-in-3 chance to grant permanent Aggravate Monster (kept on revert)."
+      "Eating while polymorphed: 33.33% chance to grant permanent Aggravate Monster (kept on revert)."
     ],
     "merge": false,
     "magicItem": true,
@@ -5955,7 +5969,7 @@
       "Grants Conflict while worn, causing non-resistant monsters (including pets, steeds, shopkeepers, and priests) to fight each other.",
       "Rapidly increases hunger rate while worn (50% chance per turn to drain 1 extra nutrition).",
       "Sink test: \"You hear loud noises coming from the drain.\" (ring is lost\u20145% back-up, 19% buried, 76% destroyed).",
-      "Eating while polymorphed: 1-in-3 chance to grant permanent Conflict (kept on revert)."
+      "Eating while polymorphed: 33.33% chance to grant permanent Conflict (kept on revert)."
     ],
     "merge": false,
     "magicItem": true,
@@ -5990,7 +6004,7 @@
       "Worn on a finger (ring slot; up to two rings at once).",
       "Grants Warning while worn, displaying unseen hostile monsters as warning symbols and alerting you to melting ice underfoot.",
       "Sink test: \"The sink glows white for a moment.\" (when blind: \"You hear the ring bouncing down the drainpipe.\"; ring is lost\u20145% back-up, 19% buried, 76% destroyed).",
-      "Eating while polymorphed: 1-in-3 chance to grant permanent Warning (kept on revert)."
+      "Eating while polymorphed: 33.33% chance to grant permanent Warning (kept on revert)."
     ],
     "merge": false,
     "magicItem": true,
@@ -6025,7 +6039,7 @@
       "Worn on a finger (ring slot; up to two rings at once).",
       "Grants Poison Resistance while worn.",
       "Sink test: \"You smell rotten <fruit>.\" (ring is lost\u20145% back-up, 19% buried, 76% destroyed).",
-      "Eating while polymorphed: 1-in-3 chance to grant permanent Poison Resistance (kept on revert)."
+      "Eating while polymorphed: 33.33% chance to grant permanent Poison Resistance (kept on revert)."
     ],
     "merge": false,
     "magicItem": true,
@@ -6060,7 +6074,7 @@
       "Worn on a finger (ring slot; up to two rings at once).",
       "Grants Fire Resistance while worn.",
       "Sink test: \"The hot water faucet flashes brightly for a moment.\" (when blind: \"You hear the ring bouncing down the drainpipe.\"; ring is lost\u20145% back-up, 19% buried, 76% destroyed).",
-      "Eating while polymorphed: 1-in-3 chance to grant permanent Fire Resistance (kept on revert)."
+      "Eating while polymorphed: 33.33% chance to grant permanent Fire Resistance (kept on revert)."
     ],
     "merge": false,
     "magicItem": true,
@@ -6095,7 +6109,7 @@
       "Worn on a finger (ring slot; up to two rings at once).",
       "Grants Cold Resistance while worn.",
       "Sink test: \"The cold water faucet flashes brightly for a moment.\" (when blind: \"You hear the ring bouncing down the drainpipe.\"; ring is lost\u20145% back-up, 19% buried, 76% destroyed).",
-      "Eating while polymorphed: 1-in-3 chance to grant permanent Cold Resistance (kept on revert)."
+      "Eating while polymorphed: 33.33% chance to grant permanent Cold Resistance (kept on revert)."
     ],
     "merge": false,
     "magicItem": true,
@@ -6131,7 +6145,7 @@
       "Grants Shock Resistance while worn.",
       "The ring itself is immune to shock damage.",
       "Sink test: \"Static electricity surrounds the sink.\" (ring is lost\u20145% back-up, 19% buried, 76% destroyed).",
-      "Eating while polymorphed: 1-in-3 chance to grant permanent Shock Resistance (kept on revert)."
+      "Eating while polymorphed: 33.33% chance to grant permanent Shock Resistance (kept on revert)."
     ],
     "merge": false,
     "magicItem": true,
@@ -6166,7 +6180,7 @@
       "Worn on a finger (ring slot; up to two rings at once).",
       "Grants Free Action while worn, preventing paralysis, sleep effects, and passive paralyzing attacks.",
       "Sink test: \"You see the ring slide right down the drain!\" (when blind: \"You hear the ring bouncing down the drainpipe.\"; ring is lost\u20145% back-up, 19% buried, 76% destroyed).",
-      "Eating while polymorphed: 1-in-3 chance to grant permanent Sleep Resistance instead of Free Action (kept on revert)."
+      "Eating while polymorphed: 33.33% chance to grant permanent Sleep Resistance instead of Free Action (kept on revert)."
     ],
     "merge": false,
     "magicItem": true,
@@ -6240,7 +6254,7 @@
       "With Teleport Control, lets you choose your destination on each trigger.",
       "Generates cursed 90% of the time.",
       "Sink test: \"The sink vanishes.\" or \"The sink momentarily vanishes.\" (if sink doesn't vanish, also prints \"You hear the ring bouncing down the drainpipe.\"; if sink vanishes, ring is lost\u201420% buried, 80% destroyed; otherwise 5% back-up, 19% buried, 76% destroyed).",
-      "Eating while polymorphed: 1-in-3 chance to grant permanent Teleportitis (kept on revert)."
+      "Eating while polymorphed: 33.33% chance to grant permanent Teleportitis (kept on revert)."
     ],
     "merge": false,
     "magicItem": true,
@@ -6276,7 +6290,7 @@
       "Grants Teleport Control while worn, allowing targeted teleportation when not Stunned on levels that permit it.",
       "Guarantees emergency teleport escapes when drowning or buried (with Teleportitis) and discourages monsters from zapping wands of teleportation at you.",
       "Sink test: \"The sink looks like it is being beamed aboard somewhere.\" (when blind: \"You hear the ring bouncing down the drainpipe.\"; ring is lost\u20145% back-up, 19% buried, 76% destroyed).",
-      "Eating while polymorphed: 1-in-3 chance to grant permanent Teleport Control (kept on revert)."
+      "Eating while polymorphed: 33.33% chance to grant permanent Teleport Control (kept on revert)."
     ],
     "merge": false,
     "magicItem": true,
@@ -6313,7 +6327,7 @@
       "With Polymorph Control, lets you choose your new form on each trigger.",
       "Generates cursed 90% of the time.",
       "Sink test: Polymorphs the sink into a fountain, throne, altar, grave, or bare floor (\"The sink transforms into <feature>!\" or \"The sink vanishes.\"; ring is lost\u201420% buried, 80% destroyed).",
-      "Eating while polymorphed: 1-in-3 chance to grant permanent Polymorphitis (kept on revert)."
+      "Eating while polymorphed: 33.33% chance to grant permanent Polymorphitis (kept on revert)."
     ],
     "merge": false,
     "magicItem": true,
@@ -6349,7 +6363,7 @@
       "Grants Polymorph Control while worn, allowing you to choose your monster form when polymorphed (unless Stunned or Unaware).",
       "Prevents system shock when polymorphing and keeps you at 1 HP instead of dying if reverting would drop HP to 0 or below.",
       "Sink test: \"The sink momentarily looks like a regularly erupting geyser.\" (when blind: \"You hear the ring bouncing down the drainpipe.\"; ring is lost\u20145% back-up, 19% buried, 76% destroyed).",
-      "Eating while polymorphed: 1-in-3 chance to grant permanent Polymorph Control (kept on revert)."
+      "Eating while polymorphed: 33.33% chance to grant permanent Polymorph Control (kept on revert)."
     ],
     "merge": false,
     "magicItem": true,
@@ -6385,7 +6399,7 @@
       "Grants Invisibility while worn (auto-identifies when put on unless already invisible, blocked, or blind).",
       "Most monsters cannot see you; monsters with See Invisible still detect you, and shopkeepers block entry while invisible.",
       "Sink test: \"You don't see anything happen to the sink.\" (when blind: \"You hear the ring bouncing down the drainpipe.\"; ring is lost\u20145% back-up, 19% buried, 76% destroyed).",
-      "Eating while polymorphed: 1-in-3 chance to grant permanent Invisibility (kept on revert)."
+      "Eating while polymorphed: 33.33% chance to grant permanent Invisibility (kept on revert)."
     ],
     "merge": false,
     "magicItem": true,
@@ -6420,7 +6434,7 @@
       "Worn on a finger (ring slot; up to two rings at once).",
       "Grants See Invisible while worn, revealing invisible monsters and your own invisible body (auto-identifies if already invisible and not blind).",
       "Sink test: \"You see some air in the sink.\" (\"oxygen molecules\" when hallucinating; when blind: \"You hear the ring bouncing down the drainpipe.\"; ring is lost\u20145% back-up, 19% buried, 76% destroyed).",
-      "Eating while polymorphed: 1-in-3 chance to grant permanent See Invisible (kept on revert)."
+      "Eating while polymorphed: 33.33% chance to grant permanent See Invisible (kept on revert)."
     ],
     "merge": false,
     "magicItem": true,
@@ -6456,7 +6470,7 @@
       "Grants Protection from Shape Changers while worn, forcing chameleons, mimics, and werecreatures back to their natural form.",
       "Prevents monsters from shapeshifting while worn; shapeshifters resume changing when removed.",
       "Sink test: \"The sink looks nothing like a fountain.\" (when blind: \"You hear the ring bouncing down the drainpipe.\"; ring is lost\u20145% back-up, 19% buried, 76% destroyed).",
-      "Eating while polymorphed: 1-in-3 chance to grant permanent Protection from Shape Changers (kept on revert)."
+      "Eating while polymorphed: 33.33% chance to grant permanent Protection from Shape Changers (kept on revert)."
     ],
     "merge": false,
     "magicItem": true,
@@ -6493,7 +6507,7 @@
       "Grants Telepathy while worn: senses minded monsters within 8 tiles when sighted, or across the entire level when Blind. Auto-identifies when put on if you are Blind (and a minded monster is present) or invisible (letting you sense yourself).",
       "Increases vulnerability to mind flayer psychic blasts (locks onto your telepathy).",
       "Monsters will not wear it.",
-      "Eating while polymorphed: 1-in-5 chance to grant permanent Telepathy (kept on revert)."
+      "Eating while polymorphed: 20% chance to grant permanent Telepathy (kept on revert)."
     ],
     "merge": false,
     "magicItem": true,
@@ -6569,7 +6583,7 @@
       "Kills you after 6 turns unless removed (uncurse first if cursed), polymorphed into an immune form, or cured by praying (#pray, which destroys the amulet).",
       "Polymorphing between vulnerable forms resets the 6-turn countdown.",
       "Monsters will not wear it.",
-      "Eating while polymorphed: 1-in-5 chance to make you choke (abuses Constitution; fatal unless Breathless, Hunger is active, or not already Strangled and a 1-in-20 save succeeds)."
+      "Eating while polymorphed: 20% chance to make you choke (abuses Constitution; fatal unless Breathless, Hunger is active, or not already Strangled and a 5% save succeeds)."
     ],
     "merge": false,
     "magicItem": true,
@@ -6606,7 +6620,7 @@
       "Grants Sleepy while worn: sets a timer of 3 to 100 turns (warning \"You yawn.\" at 4 turns left), then puts you to sleep for 1 to 20 turns unless already unconscious or Sleep Resistant.",
       "While asleep from Sleepy in your normal form, regenerates 2 extra HP per turn (even while encumbered), on top of normal HP regeneration.",
       "Monsters will not wear it.",
-      "Eating while polymorphed: 1-in-5 chance to grant permanent Sleepy (kept on revert) and start/shorten the nap timer to 1 to 100 turns."
+      "Eating while polymorphed: 20% chance to grant permanent Sleepy (kept on revert) and start/shorten the nap timer to 1 to 100 turns."
     ],
     "merge": false,
     "magicItem": true,
@@ -6642,7 +6656,7 @@
       "Worn around the neck (amulet slot; one amulet at a time). Also known internally as \"amulet of poison resistance\" when wishing or naming.",
       "Grants Poison Resistance while worn.",
       "Monsters will not wear it.",
-      "Eating while polymorphed: 1-in-5 chance to grant permanent Poison Resistance (kept on revert)."
+      "Eating while polymorphed: 20% chance to grant permanent Poison Resistance (kept on revert)."
     ],
     "merge": false,
     "magicItem": true,
@@ -6679,7 +6693,7 @@
       "Immediately changes your sex when put on (unless Unchanging), prints \"You are suddenly very feminine/masculine!\", updates your role/rank title if applicable, and disintegrates.",
       "If polymorphed into a single-gender monster (or already Unchanging), only changes your base sex (if not Unchanging), prints \"You don't feel like yourself.\", does not auto-identify (prompts to call it instead), and still disintegrates.",
       "Monsters will not wear it.",
-      "Eating while polymorphed: 1-in-5 chance to permanently change your sex and auto-identify."
+      "Eating while polymorphed: 20% chance to permanently change your sex and auto-identify."
     ],
     "merge": false,
     "magicItem": true,
@@ -6717,7 +6731,7 @@
       "Prevents sliming and cures existing Slimed status when put on.",
       "If your polymorphed HP reaches 0 or below while Unchanging, you die instead of reverting.",
       "Monsters will not wear it.",
-      "Eating while polymorphed: 1-in-5 chance to immediately revert to your normal form (unless already Unchanging) and auto-identify."
+      "Eating while polymorphed: 20% chance to immediately revert to your normal form (unless already Unchanging) and auto-identify."
     ],
     "merge": false,
     "magicItem": true,
@@ -6792,7 +6806,7 @@
       "Boosts energy (Pw) regeneration rate while worn by adding 2 to the upper bound of each regeneration roll (worn only; does not apply to intrinsic Magical Breathing).",
       "Auto-identifies when put on in poison gas (\"You are no longer bothered by the poison gas.\") or when removed underwater or in poison gas (immediately exposing you to drowning or gas).",
       "Monsters will not wear it.",
-      "Eating while polymorphed: 1-in-5 chance to grant permanent Magical Breathing (kept on revert)."
+      "Eating while polymorphed: 20% chance to grant permanent Magical Breathing (kept on revert)."
     ],
     "merge": false,
     "magicItem": true,
@@ -6828,7 +6842,7 @@
       "Worn around the neck (amulet slot; one amulet at a time). Also known internally as \"amulet of protection\" when wishing or naming.",
       "Grants Protection while worn (auto-identifies when put on), improving AC by 2 and increasing worn armor Magic Cancellation by +2 (capped at MC 3).",
       "Monsters carrying it will wear it for its AC and Magic Cancellation bonuses.",
-      "Eating while polymorphed: 1-in-5 chance to grant Protection intrinsic and a +2 AC bonus (kept on revert)."
+      "Eating while polymorphed: 20% chance to grant Protection intrinsic and a +2 AC bonus (kept on revert)."
     ],
     "merge": false,
     "magicItem": true,
@@ -6898,10 +6912,13 @@
     "description": "Amulet of Yendor",
     "summary": "Non-magical decoy that looks identical to the Amulet of Yendor until identified.",
     "effects": [
+      "Never randomly generated. Found on clones of the Wizard of Yendor (50% chance while you don't carry the real Amulet), on named player-monsters on the Astral Plane, on the Rogue level ghost (50% chance, already identified), in bones files (the real Amulet turns into a cursed fake), or by wishing.",
       "Worn around the neck (amulet slot; one amulet at a time).",
       "Has no magical effects when worn (and imposes no amulet hunger penalty).",
-      "Identified when closely inspected, tested, or offered on an altar.",
-      "Cannot be eaten (even when polymorphed)."
+      "Identified when closely inspected, tested, or offered (#offer) on an altar.",
+      "Non-Wizard covetous monsters seeking the Amulet of Yendor may steal a fake instead.",
+      "Monsters will not wear the amulet.",
+      "Eating while polymorphed: cannot be eaten (even when polymorphed)."
     ],
     "merge": false,
     "magicItem": false,
@@ -6937,12 +6954,12 @@
       "Worn around the neck (amulet slot; one amulet at a time).",
       "Bestows a one-time wish when you first pick it up.",
       "Grants periodic Clairvoyance every 15 to 45 turns outside the Endgame (unless blocked, e.g., by a cornuthaum).",
-      "When worn or wielded, has a 1-in-15 chance per turn to sense a nearby magic portal by warmth.",
+      "When worn or wielded, has a 6.67% chance per turn to sense a nearby magic portal by warmth.",
       "While carried, triggers the Mysterious Force when ascending stairs in Gehennom (above the bottom 3 levels), potentially sending you back down 1 to 3 levels depending on alignment.",
       "While carried, drains extra spellcasting energy when casting a spell you can afford (still taking a turn if you end up short).",
-      "While carried, causes normal teleportation to fail 1-in-3 of the time and completely blocks level teleportation (including cursed throne teleports).",
+      "While carried, causes normal teleportation to fail 33.33% of the time and completely blocks level teleportation (including cursed throne teleports).",
       "While carried, drains 1 extra nutrition with a 5% chance per turn and halves Luck timeout intervals (every 300 turns instead of 600).",
-      "Wakes the sleeping Wizard of Yendor (1-in-40 chance per turn), makes him prioritize stealing it, and causes certain monsters (negative-aligned, jabberwocks, nymphs, Gehennom demons) to spawn awake or hostile.",
+      "Wakes the sleeping Wizard of Yendor (2.5% chance per turn), makes him prioritize stealing it, and causes certain monsters (negative-aligned, jabberwocks, nymphs, Gehennom demons) to spawn awake or hostile.",
       "Cannot be placed in containers, eaten (even when polymorphed), or destroyed/canceled; turns into a cursed fake in bones files.",
       "Offering it on your co-aligned high altar on the Astral Plane ascends you and wins the game. Quaffing a cursed potion of gain level on level 1 while carrying it takes you directly to the Plane of Earth."
     ],
@@ -6978,7 +6995,7 @@
     "effects": [
       "Container (apply or loot (#loot) to open; cannot be placed inside another container).",
       "Generates locked 80% of the time and trapped 10% of the time (some special boxes contain Schrodinger's cat from quantum mechanics).",
-      "Waterproof unless cursed (1-in-3 chance water leaks in when cursed); can burn in fire, dumping its contents."
+      "Waterproof unless cursed (33.33% chance water leaks in when cursed); can burn in fire, dumping its contents."
     ],
     "merge": false,
     "magicItem": false,
@@ -7010,9 +7027,9 @@
     "description": null,
     "summary": "Heavy wooden lockable container that protects items from water unless cursed.",
     "effects": [
+      "Can be randomly generated as a tool (3.5% among all tools), usually containing random items. Locked 80% of the time and trapped 10% of the time (1% of trapped chests have an obviously visible trap). Also placed in throne rooms and special rooms.",
       "Container (apply or loot (#loot) to open; cannot be placed inside another container).",
-      "Generates locked 80% of the time and trapped 10% of the time.",
-      "Waterproof unless cursed (1-in-3 chance water leaks in when cursed); can burn in fire, dumping its contents."
+      "Waterproof unless cursed (33.33% chance water leaks in when cursed); can burn in fire, dumping its contents (sturdier than large boxes and sacks: destruction roll uses 40 instead of 30 or 20, aided by Luck)."
     ],
     "merge": false,
     "magicItem": false,
@@ -7046,7 +7063,7 @@
     "effects": [
       "Container (apply or loot (#loot) to open; cannot be placed inside another container).",
       "Stops corpse rot, monster revival, and glob-shrinking timers for items stored inside (and uncancels ice troll corpses).",
-      "Immune to fire; waterproof unless cursed (1-in-3 chance water leaks in when cursed)."
+      "Immune to fire; waterproof unless cursed (33.33% chance water leaks in when cursed)."
     ],
     "merge": false,
     "magicItem": false,
@@ -7112,7 +7129,7 @@
     "summary": "Waterproof cloth container that keeps contents dry unless cursed, appearing as a bag when unidentified.",
     "effects": [
       "Container (apply or loot (#loot) to open; cannot hold boxes, chests, ice boxes, boulders, or large statues).",
-      "Waterproof unless cursed (1-in-3 chance water leaks in when cursed); auto-identifies when it blocks water.",
+      "Waterproof unless cursed (33.33% chance water leaks in when cursed); auto-identifies when it blocks water.",
       "Can burn in fire."
     ],
     "merge": false,
@@ -7148,8 +7165,8 @@
       "Can be randomly generated as a tool (2% among all tools); may generate containing random items.",
       "Container (apply or loot (#loot) to open; cannot hold boxes, chests, ice boxes, boulders, or large statues).",
       "Modifies the weight of items stored inside based on beatitude.",
-      "When cursed, each item inside has a 1-in-13 chance to vanish whenever you loot or insert into it.",
-      "Explodes if another bag of holding, a charged bag of tricks, or a charged wand of cancellation is placed inside (even nested), destroying the bag and triggering item and scattering contents (1-in-13 lost per item).",
+      "When cursed, each item inside has a 7.69% chance to vanish whenever you loot or insert into it.",
+      "Explodes if another bag of holding, a charged bag of tricks, or a charged wand of cancellation is placed inside (even nested), destroying the bag and triggering item and scattering contents (7.69% lost per item).",
       "Not waterproof and can burn in fire. Deals no damage when thrown."
     ],
     "merge": false,
@@ -7183,7 +7200,7 @@
     "summary": "Magical bag that summons random monsters when applied or tipped, appearing as a bag when unidentified.",
     "effects": [
       "Generated with 2% relative probability among all tools, always uncursed with 3-20 charges.",
-      "Applying it consumes 1 charge and summons a random monster (1-in-23 chance to summon 2-8 monsters instead). Auto-identifies if a summoned monster is seen (and not disguised) or sensed via telepathy; otherwise prints \"Nothing happens.\" (if creation fails) or \"Nothing seems to happen.\"",
+      "Applying it consumes 1 charge and summons a random monster (4.35% chance to summon 2-8 monsters instead). Auto-identifies if a summoned monster is seen (and not disguised) or sensed via telepathy; otherwise prints \"Nothing happens.\" (if creation fails) or \"Nothing seems to happen.\"",
       "When empty (0 charges), applying it prints \"Nothing happens.\" (or \"It's empty.\" if tipping a known-empty bag) and marks it known empty if already identified.",
       "Looting (#loot) it on the floor causes it to grow teeth and bite you for 1d10 physical damage (halved by half physical damage; fatal as \"carnivorous bag\"), auto-identifies it, and aborts looting without consuming a charge.",
       "Tipping (#tip) it repeatedly summons monsters until it runs out of charges or monster creation fails. Tipping another container into an undiscovered bag of tricks triggers it once instead of transferring items.",
@@ -7389,9 +7406,11 @@
     "description": null,
     "summary": "Electric light source that illuminates a 3-tile radius without needing oil.",
     "effects": [
-      "Apply to switch on/off; generates with 1000-1499 turns of power (radius 3; warns at 150, 100, 50, and 25 turns).",
-      "Cannot be refilled with a potion of oil or used underwater; if cursed, has a 1-in-2 chance to fail to light.",
-      "Recharging via scroll of charging: cursed turns off and empties power; uncursed adds 750 turns (max 1500); blessed sets to 1500."
+      "Can be randomly generated as a tool (3% among all tools) with 1000-1499 turns of power (10% blessed, 80% uncursed, 10% cursed). Also stocked in lighting shops.",
+      "Apply to switch on or off, illuminating a 3-tile radius. Warns at 150, 100, 50, and 25 turns remaining before shutting off at 0.",
+      "Cannot be refilled with a potion of oil or turned on underwater. If cursed, has a 50% chance to fail to light (unlike oil lamps, it never spills oil).",
+      "Using an unpaid brass lantern in a shop charges its full price as a usage fee.",
+      "Recharging via scroll of charging: cursed turns it off and empties power; uncursed adds 750 turns (max 1500); blessed sets it to 1500."
     ],
     "merge": false,
     "magicItem": false,
@@ -7425,7 +7444,7 @@
     "effects": [
       "Apply to light/extinguish; generates with 1000-1499 turns of oil (radius 3; warns at 150, 100, 50, and 25 turns).",
       "Can be refilled with a potion of oil; cannot be used underwater.",
-      "If cursed, has a 1-in-2 chance to fail to light (1-in-3 of those spills oil, making hands/gloves slippery for 2d10 turns).",
+      "If cursed, has a 50% chance to fail to light (33.33% of those spills oil, making hands/gloves slippery for 2d10 turns).",
       "Recharging via scroll of charging: cursed turns off and empties oil; uncursed adds 750 turns (max 1500); blessed sets to 1500."
     ],
     "merge": false,
@@ -7459,9 +7478,9 @@
     "summary": "Infinite-burning lamp containing a djinni that may grant a wish when rubbed, appearing as a lamp when unidentified.",
     "effects": [
       "Apply to light/extinguish; burns forever (radius 3) without consuming fuel (unless wished-for/empty with 0 charges).",
-      "Rubbing (#rub) has a 1-in-3 chance per turn (if charged) to release the djinni and convert the lamp into an oil lamp (otherwise 1-in-3 puff of smoke, 1-in-3 nothing).",
+      "Rubbing (#rub) has a 33.33% chance per turn (if charged) to release the djinni and convert the lamp into an oil lamp (otherwise 33.33% puff of smoke, 33.33% nothing).",
       "Djinni outcome by BUC \u2014 Blessed: 80% wish, 5% tame, 5% peaceful, 5% vanishes, 5% hostile; Uncursed: 20% each; Cursed: 5% each except 80% hostile.",
-      "If cursed, has a 1-in-2 chance to fail to light (1-in-3 of those spills oil for 2d10 turns of slippery hands/gloves)."
+      "If cursed, has a 50% chance to fail to light (33.33% of those spills oil for 2d10 turns of slippery hands/gloves)."
     ],
     "merge": false,
     "magicItem": true,
@@ -7494,7 +7513,7 @@
     "summary": "Rechargeable camera that fires a blinding flash at monsters.",
     "effects": [
       "Generates with 30-99 charges; cannot be used underwater.",
-      "Apply in a direction to fire a blinding flash (aiming at yourself or firing while cursed with 1-in-2 odds flashes you instead).",
+      "Apply in a direction to fire a blinding flash (aiming at yourself or firing while cursed with 50% odds flashes you instead).",
       "Recharging via scroll of charging: cursed zeroes charges; uncursed adds 10-20 (min 50); blessed adds 15-30 (min 50/75), capped at 127.",
       "Fragile: can break if thrown or kicked."
     ],
@@ -7530,7 +7549,7 @@
     "effects": [
       "Apply at a monster: petrifies Medusa, paralyzes floating eyes, confuses umber hulks, is stolen by nymphs/incubi/succubi, and frightens non-humanoid animals (80% chance).",
       "Apply at yourself: paralyzes you if polymorphed into a floating eye (unless Free Action) or confuses you as an umber hulk.",
-      "If cursed, has a 1-in-2 chance to fog up and fail; fragile (can break when thrown, kicked, or used in melee)."
+      "If cursed, has a 50% chance to fog up and fail; fragile (can break when thrown, kicked, or used in melee)."
     ],
     "merge": false,
     "magicItem": false,
@@ -7601,7 +7620,7 @@
     "summary": "Protective eyewear that speeds up spellbook reading and improves searching without blinding you.",
     "effects": [
       "Worn in the eyewear/blindfold slot (Put on with P or Apply).",
-      "Speeds up spellbook reading by 50% (1-in-2 chance per turn to skip delay) and grants +2 to spellbook comprehension.",
+      "Speeds up spellbook reading by 50% (50% chance per turn to skip delay) and grants +2 to spellbook comprehension.",
       "Grants +2 to searching bonus when not Blind.",
       "Protects your eyes from thrown cream pies and raven blinding attacks; fragile glass (can break if thrown)."
     ],
@@ -7635,9 +7654,11 @@
     "description": null,
     "summary": "Cloth eyewear that induces voluntary blindness while worn.",
     "effects": [
-      "Worn in the eyewear/blindfold slot (Put on with P or Apply).",
+      "Can be randomly generated as a tool (5% among all tools). Rogues, Samurai, and Wizards each have a 20% chance to start with an uncursed blindfold.",
+      "Worn in the eyewear slot (put on with P or a); cannot be worn with a towel or lenses, or in a headless polymorph form.",
       "Grants voluntary Blindness while worn, enabling level-wide Telepathy and protecting against Medusa's petrifying gaze and floating eye paralysis.",
-      "Protects your eyes from thrown cream pies and raven blinding attacks."
+      "Protects your eyes from thrown cream pies and raven blinding attacks.",
+      "If cursed, it cannot be removed normally, but counts as a major trouble that praying (#pray) can fix."
     ],
     "merge": false,
     "magicItem": false,
@@ -7670,7 +7691,7 @@
     "summary": "Versatile cloth for wiping off grease or pie, or wearing as a blindfold (blocks potion vapors when wet).",
     "effects": [
       "Apply (when unworn) to wipe slippery oil/grease off hands/gloves or cream pie gunk off your face, or to erase engravings.",
-      "If cursed when applied: 1-in-3 chance to make hands slimy (3-12 turns), 1-in-3 to put gunk on your face (3-12 turns) or knock off eyewear, 1-in-3 works normally.",
+      "If cursed when applied: 33.33% chance to make hands slimy (3-12 turns), 33.33% to put gunk on your face (3-12 turns) or knock off eyewear, 33.33% works normally.",
       "Put on (P) to wear as a blindfold (voluntary Blindness; protects eyes from cream pies/ravens); if wet, blocks harmful potion vapors."
     ],
     "merge": false,
@@ -7772,7 +7793,7 @@
     "effects": [
       "Apply in a direction to inspect a monster's HP, max HP, AC, and status (revealing hidden or mimicking monsters), or at yourself/steed/corpses.",
       "First use each turn is a free action (0 turns); repeated use on the same turn costs 1 turn.",
-      "Requires hands, a free hand, and hearing (cannot use if Deaf); if cursed, 1-in-2 chance to only hear your own heartbeat."
+      "Requires hands, a free hand, and hearing (cannot use if Deaf); if cursed, 50% chance to only hear your own heartbeat."
     ],
     "merge": false,
     "magicItem": false,
@@ -7873,10 +7894,16 @@
     "description": null,
     "summary": "Container of grease used to waterproof items and help slip free from grabs.",
     "effects": [
-      "Generates with 5-25 charges.",
-      "Apply to grease an item (except coins) or coat your hands/gloves (5-15 turns of slippery fingers); greased items resist water/rust and aid escaping grabs when applied to specific armor.",
-      "If already slippery, or 1-in-2 when cursed/Fumbling, applying drops the can; applying it to an item while cursed also coats hands/gloves for 10-15 turns.",
-      "Recharging via scroll of charging: cursed zeroes charges; uncursed adds 2-6; blessed adds 6-15 (<= 10) or 6-10 (> 10), capped at 50."
+      "Can be randomly generated as a tool (1.5% among all tools) with 5-25 charges (5% blessed, 90% uncursed, 5% cursed).",
+      "Apply to grease an item (except coins) or coat your hands/gloves (5-15 turns of slippery fingers). Greased items have a 14.29% chance to slip or misfire when thrown.",
+      "Waterproofing and erosion: protects a greased item from water damage (blanking scrolls/spellbooks, diluting potions, destroying potions of acid), rust, and corrosion. Each protected splash or attack has a 50% chance to wash off or dissolve the grease (if it washes off a potion of acid in water, the potion is immediately destroyed).",
+      "Holding attacks: greasing your outermost torso armor (cloak, else body armor, else shirt) makes hug, wrap, and grab attacks slip off (does not block engulfing attacks). Greasing your helmet blocks mind flayer brain-sucking grabs. Protection has a 33.33% chance to fail if the armor is cursed, and each blocked attack has a 50% chance to wear off the grease.",
+      "If already slippery, or 50% when cursed or Fumbling, applying drops the can; applying it to an item while cursed also coats hands/gloves for 10-15 turns.",
+      "Can be used to disarm (#untrap) a squeaky board trap, consuming 1 charge and awarding 1 XP.",
+      "Tipping (#tip) it spills grease on the floor and wastes 1 charge (dissipates in water, burns away in lava). While charged, the can itself is immune to water damage.",
+      "Reading it prints \"This can of grease has no label.\" and takes no time.",
+      "Using an unpaid can of grease in a shop charges 10% of its price per use.",
+      "Recharging via scroll of charging: cursed zeroes charges; uncursed adds 2-6; blessed adds 6-15 (10 or fewer charges) or 6-10 (more than 10), capped at 50."
     ],
     "merge": false,
     "magicItem": false,
@@ -7980,7 +8007,7 @@
     "effects": [
       "Apply on a clear floor square to arm it (2-5 turns based on Dex, doubled if Blind; unskilled riders risk setting it off immediately).",
       "When triggered: deals up to 16 physical damage (quartered, rounded up, if wearing iron shoes), wounds both legs for 41-75 turns, and blasts open a pit.",
-      "Levitating or Flying creatures can still accidentally trigger it via air currents (1-in-3 if unseen, 1-in-3 if seen)."
+      "Levitating or Flying creatures can still accidentally trigger it via air currents (33.33% if unseen, 33.33% if seen)."
     ],
     "merge": false,
     "magicItem": false,
@@ -8016,7 +8043,7 @@
       "Apply on a clear floor square to arm it (2-5 turns by Dex, +1/2/4 turns if Str < 18, doubled if Blind). Unskilled riders risk dropping it unarmed (40% luck-adjusted if cursed or Fumbling, 20% otherwise), and finishing arming while cursed or Fumbling has a 40% luck-adjusted chance to trigger it on yourself.",
       "Disarming (#untrap) a bear trap holding a monster damages the monster for 1d4 on failure (and abuses a pet). Rangers always succeed when the failure factor is 3 or less.",
       "When triggered by you: deals 2d4 physical damage, wounds a random leg for 10-19 turns, and holds you in place for 4-7 turns. Iron shoes block the damage and leg wound; small, amorphous, whirly, or unsolid forms escape harmlessly.",
-      "When triggered by a steed: hits the steed for 2d4 damage and holds you unless the steed dies. Monsters larger than small (not amorphous, whirly, unsolid, or airborne) are trapped and take 2d4 damage unless wearing iron shoes, with a 1-in-40 chance per turn to pull free.",
+      "When triggered by a steed: hits the steed for 2d4 damage and holds you unless the steed dies. Monsters larger than small (not amorphous, whirly, unsolid, or airborne) are trapped and take 2d4 damage unless wearing iron shoes, with a 2.5% chance per turn to pull free.",
       "Levitating, Flying, floating, or ceiling-clinging creatures pass safely over it.",
       "Eating while polymorphed into a metallivore: you can eat a seen bear trap on your square (even while it is holding you) to free yourself. Trapped metallivorous monsters also eat bear traps to escape (taking 5 turns)."
     ],
@@ -8087,7 +8114,7 @@
     "effects": [
       "Requires ability to blow (works underwater at a higher pitch; blocked by level stasis).",
       "Apply to teleport all tame pets on the level (except your steed) to adjacent squares, freeing them from pits, webs, and bear traps and revealing hidden/mimicking pets (auto-identifies).",
-      "If cursed, 1-in-2 chance to fail and instead emit a hum that wakes nearby monsters/calls pets within a radius that grows with XP level, with a 1-in-2 chance of teleporting you to a random pet (if teleport is allowed)."
+      "If cursed, 50% chance to fail and instead emit a hum that wakes nearby monsters/calls pets within a radius that grows with XP level, with a 50% chance of teleporting you to a random pet (if teleport is allowed)."
     ],
     "merge": false,
     "magicItem": true,
@@ -8296,7 +8323,7 @@
     "summary": "Magical cornucopia that produces food or non-magical potions when applied, appearing as a horn when unidentified.",
     "effects": [
       "Generates with 3-20 charges; not a musical instrument (cannot play tunes).",
-      "Apply (or tip (#tip) into a container) to consume 1 charge and produce food (12-in-13 chance; food rations have a 1-in-7 chance to become royal jelly) or a non-magical potion (1-in-13 chance, never sickness).",
+      "Apply (or tip (#tip) into a container) to consume 1 charge and produce food (92.31% chance; food rations have a 14.29% chance to become royal jelly) or a non-magical potion (7.69% chance, never sickness).",
       "Created items inherit the horn's BUC status and auto-identify the horn (unpaid shop horns bill you for generated items).",
       "Recharging via scroll of charging: cursed zeroes charges; uncursed adds 2-6; blessed adds 6-15 (<= 10) or 6-10 (> 10), capped at 50."
     ],
@@ -8400,9 +8427,9 @@
     "description": null,
     "summary": "Copper handbell that wakes nearby monsters (and can summon a nymph if cursed).",
     "effects": [
-      "Can be randomly generated as a tool (0.2% among all tools). Elven Clerics and Wizards have a 1-in-6 chance to start with one as their musical instrument. Graves have a 1-in-10 chance to spawn one on top with the epitaph \"Saved by the bell!\".",
+      "Can be randomly generated as a tool (0.2% among all tools). Elven Clerics and Wizards have a 16.67% chance to start with one as their musical instrument. Graves have a 10% chance to spawn one on top with the epitaph \"Saved by the bell!\".",
       "Apply to ring and wake nearby sleeping monsters (muffled underwater or when swallowed).",
-      "If cursed: 1-in-4 chance to summon a random nymph (stops once any of wood, water, or mountain nymph is genocided or extinct). When summoned, the bell has a 7% chance to shatter (93% chance to resist); otherwise, with equal 1-in-3 chance each, nothing extra happens, the nymph is sped up (+2), or you are frozen in place for 1-2 turns.",
+      "If cursed: 25% chance to summon a random nymph (stops once any of wood, water, or mountain nymph is genocided or extinct). When summoned, the bell has a 7% chance to shatter (93% chance to resist); otherwise, with equal 33.33% chance each, nothing extra happens, the nymph is sped up (+2), or you are frozen in place for 1-2 turns.",
       "In bones files, the Bell of Opening turns into a cursed ordinary bell. Non-Wizard covetous monsters seeking the Bell of Opening may steal an ordinary bell instead."
     ],
     "merge": false,
@@ -8435,10 +8462,12 @@
     "description": null,
     "summary": "Brass military horn that wakes all soldiers on the level and wakes or scares nearby monsters.",
     "effects": [
+      "Can be randomly generated as a tool (0.4% among all tools). Sergeants, lieutenants, and captains have a 33.33% chance to carry one on spawn. Elven Clerics and Wizards have a 16.67% chance to start with one as their musical instrument.",
       "Requires ability to blow; cannot be played underwater.",
-      "Apply to improvise (2 turns): if not Stunned or Confused, wakes all mercenaries/soldiers on the level (except town guards; non-tame mercs turn hostile and ready for battle).",
+      "Apply to improvise (2 turns): if not Stunned or Confused, wakes all mercenaries/soldiers on the level (except town guards; non-tame mercs turn hostile and ready for battle). Abuses Wisdom.",
       "Wakes other monsters within a wide radius (freeing frozen/paralyzed ones and rousing non-unique waiting monsters) and scares non-mindless, non-resistant monsters within a closer radius (making them flee; both grow with XP level).",
-      "When Stunned or Confused, fails to trigger the military/waking effect; can play a 5-note tune (A-G) to open the Castle drawbridge."
+      "When Stunned or Confused, fails to trigger the military/waking effect; can play a 5-note tune (A-G) to open the Castle drawbridge.",
+      "Mercenary monsters carrying a bugle will blow it themselves if they see a sleeping soldier."
     ],
     "merge": false,
     "magicItem": false,
@@ -8579,8 +8608,8 @@
     "summary": "Iron flail weapon that can snag distant items, strike or pull monsters, and yank you toward solid ground.",
     "effects": [
       "Apply (must be wielded; cannot use while swallowed) to cast at a visible tile within squared distance <= 4 (<= 5 at Skilled, <= 8 at Expert).",
-      "Can snag objects, strike monsters (or pull in very small ones, 1-in-4), or yank you 1 tile toward solid ground (scuffing floor engravings at your feet).",
-      "At < Skilled skill, targets randomly and has a 1-in-5 chance to hook yourself for 10-19 physical damage; Skilled+ lets you choose target (50% accurate at Skilled, 95% at Expert+).",
+      "Can snag objects, strike monsters (or pull in very small ones, 25%), or yank you 1 tile toward solid ground (scuffing floor engravings at your feet).",
+      "At < Skilled skill, targets randomly and has a 20% chance to hook yourself for 10-19 physical damage; Skilled+ lets you choose target (50% accurate at Skilled, 95% at Expert+).",
       "Counts as a weapon-tool, using the Flail skill."
     ],
     "merge": false,
@@ -8694,7 +8723,7 @@
       "Invocation ritual: must be charged and uncursed or blessed, then rung (consuming 1 charge) on the vibrating square (not on stairs) within 5 turns before reading the Book of the Dead.",
       "Ringing while charged elsewhere triggers different effects by beatitude (consuming 1 charge).",
       "Underwater, ringing is muffled and spends no charge. While swallowed, ringing an uncursed or blessed charged bell opens your engulfer (cursed wastes the charge).",
-      "When empty (0 charges), acts as a mundane bell: wakes nearby monsters (on the vibrating square, makes no sound and identifies itself). If cursed while empty, 1-in-4 chance to summon a nymph without shattering.",
+      "When empty (0 charges), acts as a mundane bell: wakes nearby monsters (on the vibrating square, makes no sound and identifies itself). If cursed while empty, 25% chance to summon a nymph without shattering.",
       "Cannot be placed in containers or destroyed/canceled; turns into a cursed mundane bell in bones files. Covetous silver-hating monsters can still pick up and steal it.",
       "Rechargeable with a scroll of charging: cursed zeroes charges; uncursed adds 1; blessed adds 1 to 3, capped at 5."
     ],
@@ -8937,7 +8966,7 @@
       "Dropped instead of a corpse when a gray ooze dies; nutrition equals current weight (20 per fresh glob, +20 per merged glob, shrinks by 1 every ~25 turns until gone; 1/3 rate on ice, paused in an ice box).",
       "Same-type globs merge into a heavier glob; eating time scales with weight (3 + weight / 64 turns).",
       "Does not rot with age; vegetarian-safe, but breaks vegan conduct.",
-      "Eating it confers the same resistances as a gray ooze: ~6.7% (1-in-15) chance each for permanent Fire Resistance, Cold Resistance, or Poison Resistance.",
+      "Eating it confers the same resistances as a gray ooze: ~6.67% chance each for permanent Fire Resistance, Cold Resistance, or Poison Resistance.",
       "Instantly digested if dropped while swallowed by an animal engulfer."
     ],
     "merge": true,
@@ -8973,7 +9002,7 @@
       "Dropped instead of a corpse when a brown pudding dies; nutrition equals current weight (20 per fresh glob, +20 per merged glob, shrinks by 1 every ~25 turns until gone; 1/3 rate on ice, paused in an ice box).",
       "Same-type globs merge into a heavier glob; eating time scales with weight (3 + weight / 64 turns).",
       "Does not rot with age; vegetarian-safe, but breaks vegan conduct.",
-      "Eating it confers the same resistances as a brown pudding: ~11.1% (1-in-9) chance each for permanent Cold Resistance, Shock Resistance, or Poison Resistance.",
+      "Eating it confers the same resistances as a brown pudding: ~11.11% chance each for permanent Cold Resistance, Shock Resistance, or Poison Resistance.",
       "Instantly digested if dropped while swallowed by an animal engulfer."
     ],
     "merge": true,
@@ -9046,7 +9075,7 @@
       "Dropped instead of a corpse when a black pudding dies; nutrition equals current weight (20 per fresh glob, +20 per merged glob, shrinks by 1 every ~25 turns until gone; 1/3 rate on ice, paused in an ice box).",
       "Same-type globs merge into a heavier glob; eating time scales with weight (3 + weight / 64 turns).",
       "Does not rot with age; breaks vegetarian and vegan conduct.",
-      "Eating it confers the same resistances as a black pudding: ~22.2% (2-in-9) chance each for permanent Cold Resistance, Shock Resistance, or Poison Resistance.",
+      "Eating it confers the same resistances as a black pudding: ~22.22% chance each for permanent Cold Resistance, Shock Resistance, or Poison Resistance.",
       "Instantly digested if dropped while swallowed by an animal engulfer."
     ],
     "merge": true,
@@ -9116,7 +9145,7 @@
     "effects": [
       "Vegan- and vegetarian-safe.",
       "Eating an uncursed or blessed leaf cures fatal food poisoning (Sickness) and Vomiting.",
-      "Applying an uncursed or cursed leaf acts as a tin whistle; applying a blessed leaf acts as a magic whistle (with a 1-in-49 chance per use to lose its blessing).",
+      "Applying an uncursed or cursed leaf acts as a tin whistle; applying a blessed leaf acts as a magic whistle (with a 2.04% chance per use to lose its blessing).",
       "Can drop when kicking trees.",
       "Deals no damage when thrown (harmless missile).",
       "Accepted by herbivorous pets if hungry, or by any pet if starving."
@@ -9326,8 +9355,9 @@
     "description": null,
     "summary": "Vegan-safe vegetable that cures physical blindness in you and monsters.",
     "effects": [
+      "Can be randomly generated as food (1.62% among all food). Knights start with 10 uncursed carrots.",
       "Vegan- and vegetarian-safe.",
-      "Eating cures non-magical blindness (such as cream pies or blinding venom), unless you are swallowed by a blinding engulfer.",
+      "Eating cures blindness (such as blinding venom or raven attacks), except blindness from cream pies or being swallowed by a blinding engulfer.",
       "Cures blindness in monsters and pets that eat it.",
       "Preferred treat for herbivorous pets and any blind pet: restores nutrition, increases tameness, and boosts apport."
     ],
@@ -9470,7 +9500,7 @@
       "Vegetarian-safe, but breaks vegan conduct.",
       "Can be found in beehives or produced by a horn of plenty.",
       "Eating while polymorphed into a killer bee (without Unchanging) polymorphs you into a queen bee.",
-      "Eating otherwise exercises and raises Strength and heals 1d20 HP (with a 1-in-17 chance to gain +1 max HP if healed past max). Uncursed or blessed also heals wounded legs; cursed deals 1d20 damage instead.",
+      "Eating otherwise exercises and raises Strength and heals 1d20 HP (with a 5.88% chance to gain +1 max HP if healed past max). Uncursed or blessed also heals wounded legs; cursed deals 1d20 damage instead.",
       "Applying or rubbing (#rub) onto an egg starts a hatch timer and turns killer bee eggs into queen bee eggs; if blessed, the hatched creature will be tame (unless you laid the egg). Cursed royal jelly kills the egg.",
       "Killer bees that eat it turn into queen bees unless a queen bee is already on the level (refused by tame killer bees if a queen bee is present).",
       "Accepted by carnivorous pets if hungry, or by any pet if starving."
@@ -9542,8 +9572,9 @@
     "description": null,
     "summary": "Sweet snack with a readable wrapper.",
     "effects": [
+      "Can be randomly generated as food (1.41% among all food), with a random wrapper label.",
       "Vegetarian-safe, but breaks vegan conduct (contains milk).",
-      "Generates with a random wrapper text that can be read; reading a non-blank wrapper while not blind breaks illiterate conduct.",
+      "Reading the wrapper while not Blind prints its text and breaks illiterate conduct if non-blank (wished candy bars have blank wrappers).",
       "Accepted by carnivorous pets if hungry, or by any pet if starving."
     ],
     "merge": true,
@@ -9751,7 +9782,7 @@
     "description": null,
     "summary": "Vegan-safe military ration carried by soldiers and officers.",
     "effects": [
-      "Does not generate randomly, but soldiers, sergeants, lieutenants, and captains have a 1-in-3 chance to carry one on spawn, and it can appear in orc gang booty.",
+      "Does not generate randomly, but soldiers, sergeants, lieutenants, and captains have a 33.33% chance to carry one on spawn, and it can appear in orc gang booty.",
       "Vegan- and vegetarian-safe.",
       "Tastes \"bland.\" when uncursed or blessed (even while hallucinating), or \"terrible!\" (\"grody!\" when hallucinating) if cursed.",
       "Accepted by carnivorous pets if hungry, or by any pet if starving."
@@ -9786,7 +9817,7 @@
     "description": null,
     "summary": "Vegan-safe military ration carried by soldiers and officers.",
     "effects": [
-      "Does not generate randomly, but soldiers, sergeants, lieutenants, and captains have a 1-in-2 chance to carry one on spawn, and it can appear in orc gang booty.",
+      "Does not generate randomly, but soldiers, sergeants, lieutenants, and captains have a 50% chance to carry one on spawn, and it can appear in orc gang booty.",
       "Vegan- and vegetarian-safe.",
       "Tastes \"bland.\" when uncursed or blessed (even while hallucinating), or \"terrible!\" (\"grody!\" when hallucinating) if cursed.",
       "Accepted by carnivorous pets if hungry, or by any pet if starving."
@@ -10038,7 +10069,7 @@
       "Quaffing an uncursed potion grants levitation for 10 to 149 turns; quaffing a blessed potion grants 250 to 299 turns and lets you end levitation at will with '>' (unless another source keeps you floating).",
       "Quaffing a cursed potion removes voluntary descent and rockets you upward: if standing on an up-staircase or ladder you ascend a level; otherwise you hit the ceiling for 1d10 damage (1d6 with a soft helmet, 1d3 with a hard helmet), then float back down next turn.",
       "Pouring it down a sink causes the drain to back up and eject a random ring (once per sink).",
-      "Mixing with a potion of enlightenment has a 2-in-3 chance to produce a potion of gain level."
+      "Mixing with a potion of enlightenment has a 66.67% chance to produce a potion of gain level."
     ],
     "merge": true,
     "magicItem": true,
@@ -10071,7 +10102,7 @@
     "summary": "Psychedelic potion that induces prolonged hallucinations and occasional self-enlightenment (randomized potion appearance when unidentified).",
     "effects": [
       "Quaffing induces hallucination for 300 to 499 turns if blessed, 600 to 799 turns if uncursed, or 900 to 1099 turns if cursed (blocked by hallucination resistance).",
-      "When quaffed without hallucination resistance, a blessed potion has a 1-in-3 chance (1-in-6 if uncursed) to also grant brief magical enlightenment and exercise Wisdom.",
+      "When quaffed without hallucination resistance, a blessed potion has a 33.33% chance (16.67% if uncursed) to also grant brief magical enlightenment and exercise Wisdom.",
       "Inhaling its vapors (or pouring it down a sink) only gives a harmless momentary vision.",
       "Dipping (#dip) a unicorn horn into it turns it into a potion of water. Created by mixing a potion of booze with a potion of gain level or gain energy."
     ],
@@ -10105,7 +10136,7 @@
     "description": "brilliant blue",
     "summary": "Concealing potion that turns the drinker or target monster invisible (randomized potion appearance when unidentified).",
     "effects": [
-      "Quaffing an uncursed potion grants temporary invisibility for 6d100 + 100 turns. A blessed potion has a 1-in-30 chance (1-in-15 if already timed/intrinsically invisible) to grant permanent intrinsic invisibility, or otherwise grants 3d100 + 100 turns.",
+      "Quaffing an uncursed potion grants temporary invisibility for 6d100 + 100 turns. A blessed potion has a 3.33% chance (6.67% if already timed/intrinsically invisible) to grant permanent intrinsic invisibility, or otherwise grants 3d100 + 100 turns.",
       "Quaffing a cursed potion grants 9d100 + 100 turns of temporary invisibility, aggravates all monsters on the level, and strips any permanent intrinsic invisibility you had.",
       "Inhaling its vapors (or pouring it down a sink) makes you briefly invisible for an instant if you aren't blind or already invisible, identifying the potion.",
       "Throwing it at a monster turns the monster permanently invisible (or angers an already-invisible monster if cursed).",
@@ -10142,7 +10173,7 @@
     "summary": "Fruit-flavored potion that lets you see invisible creatures and cures blindness (randomized potion appearance when unidentified).",
     "effects": [
       "Quaffing grants timed see invisible for 750 to 849 turns (stacking), and if uncursed or blessed, immediately cures all blindness.",
-      "Quaffing a blessed potion has a 1-in-10 chance to grant permanent intrinsic see invisible instead (1-in-7 if invisible, 1-in-4 if you already have see invisible, or guaranteed if you have both).",
+      "Quaffing a blessed potion has a 10% chance to grant permanent intrinsic see invisible instead (14.29% if invisible, 25% if you already have see invisible, or guaranteed if you have both).",
       "Tastes like fruit juice when drunk (or rotten if cursed).",
       "Cancellation turns it into a potion of fruit juice rather than water.",
       "Created by mixing a potion of fruit juice with a potion of gain level or potion of gain energy."
@@ -10290,7 +10321,7 @@
     "effects": [
       "Quaffing an uncursed potion displays your current intrinsics, resistances, conducts, and attributes; a blessed potion also increases Intelligence and Wisdom by 1 each.",
       "Quaffing a cursed potion only gives an uneasy feeling and abuses Wisdom.",
-      "Mixing with potions of levitation has a 2-in-3 chance to produce potions of gain level; mixing with fruit juice produces booze; mixing with booze produces confusion. Created (1/3) by mixing confusion with gain level or gain energy."
+      "Mixing with potions of levitation has a 66.67% chance to produce potions of gain level; mixing with fruit juice produces booze; mixing with booze produces confusion. Created (1/3) by mixing confusion with gain level or gain energy."
     ],
     "merge": true,
     "magicItem": true,
@@ -10499,7 +10530,7 @@
     "effects": [
       "Quaffing polymorphs you into a random monster (blocked by Unchanging); if blessed and you are in your natural form, it lets you choose your new form for 10 to 24 turns.",
       "Inhaling its vapors abuses Constitution; pouring it down a sink polymorphs the sink into a fountain, throne, altar, grave, or bare floor.",
-      "Throwing it at a monster polymorphs it (1-in-25 chance to kill non-shapechangers via system shock, leaving no corpse) unless it resists. Splashing yourself polymorphs you unless blocked by Unchanging or Magic Resistance.",
+      "Throwing it at a monster polymorphs it (4% chance to kill non-shapechangers via system shock, leaving no corpse) unless it resists. Splashing yourself polymorphs you unless blocked by Unchanging or Magic Resistance.",
       "Dipping (#dip) an eligible item into it (or dipping it into another potion) polymorphs the item into another item of the same class, breaking polypile conduct.",
       "Non-shapechanger monsters below difficulty 6 may drink it to transform."
     ],
@@ -10928,7 +10959,7 @@
     "summary": "Magical scroll that enchants your wielded weapon or turns worm teeth into a crysknife (randomized scroll label when unidentified).",
     "effects": [
       "Reading an uncursed scroll enchants your primary wielded weapon by +1 and uncurses it; a blessed scroll enchants by +1 to +(3 - enchantment/3) (1-in-enchantment chance for +1 at +9 or higher) and uncurses it. A cursed scroll disenchants by -1 (blocked on named artifacts).",
-      "Safe up to +5 (or -5 when cursed); enchanting above +5 or disenchanting below -5 has a 2-in-3 chance to evaporate the entire wielded stack.",
+      "Safe up to +5 (or -5 when cursed); enchanting above +5 or disenchanting below -5 has a 66.67% chance to evaporate the entire wielded stack.",
       "Non-cursed reading fuses wielded worm teeth into a crysknife (cursed turns a crysknife back into a worm tooth); wielding a cursed non-weapon that welds (like a tin opener) uncurses it instead.",
       "Reading while confused with an erodeable weapon makes it erodeproof and repairs all erosion if uncursed or blessed, or strips erodeproofing if cursed.",
       "Writing with a magic marker has a base ink cost of 16 (consumes 8 to 15 charges)."
@@ -10963,7 +10994,7 @@
     "description": "LEP GEX VEN ZEA",
     "summary": "Summoning scroll that spawns one or more monsters nearby (randomized scroll label when unidentified).",
     "effects": [
-      "Reading a blessed scroll summons 1 random monster nearby; an uncursed scroll summons 1 monster (with a 1-in-73 chance to summon 2 to 5 instead); a cursed scroll summons 13 monsters (with a 1-in-73 chance for 14 to 17).",
+      "Reading a blessed scroll summons 1 random monster nearby; an uncursed scroll summons 1 monster (with a 1.37% chance to summon 2 to 5 instead); a cursed scroll summons 13 monsters (with a 1.37% chance for 14 to 17).",
       "Reading while confused summons acid blobs instead of random monsters (in the same counts).",
       "Monsters may read it defensively to summon monsters around themselves.",
       "Writing with a magic marker has a base ink cost of 10 (consumes 5 to 9 charges)."
@@ -11211,8 +11242,8 @@
     "description": "KERNOD WEL",
     "summary": "Essential scroll that reveals the true type, beatitude, and charges of items in your inventory (randomized scroll label when unidentified).",
     "effects": [
-      "Reading an uncursed scroll identifies 1 item of your choice (4-in-5 chance), or 2, 3, 4 items or your entire inventory (1-in-20 chance each).",
-      "Reading a blessed scroll has a 1-in-5 chance to identify your entire inventory, and otherwise identifies 1 to 4 items (at least 2 if it rolls 1 and your Luck is positive).",
+      "Reading an uncursed scroll identifies 1 item of your choice (80% chance), or 2, 3, 4 items or your entire inventory (5% chance each).",
+      "Reading a blessed scroll has a 20% chance to identify your entire inventory, and otherwise identifies 1 to 4 items (at least 2 if it rolls 1 and your Luck is positive).",
       "Reading a cursed scroll only identifies the scroll itself if you haven't discovered it yet; once discovered, a cursed scroll identifies 1 item.",
       "Reading while confused only identifies the scroll itself without identifying any other items.",
       "Writing with a magic marker has a base ink cost of 14 (consumes 7 to 13 charges)."
@@ -12107,7 +12138,7 @@
     "summary": "Cleric spellbook that teaches a monster-summoning spell similar to a scroll of create monster (randomized spellbook cover when unidentified).",
     "effects": [
       "Takes 5 turns to read; writing with a magic marker has a base ink cost of 20, consuming 10 to 19 charges.",
-      "Casting functions like an uncursed scroll of create monster, summoning 1 random monster nearby (with a 1-in-73 chance of summoning 2 to 5 monsters instead)."
+      "Casting functions like an uncursed scroll of create monster, summoning 1 random monster nearby (with a 1.37% chance of summoning 2 to 5 monsters instead)."
     ],
     "merge": false,
     "magicItem": true,
@@ -12609,8 +12640,8 @@
     "summary": "Divination spellbook that teaches an item-identification spell similar to a scroll of identify (randomized spellbook cover when unidentified).",
     "effects": [
       "Takes 14 turns to read; writing with a magic marker has a base ink cost of 30, consuming 15 to 29 charges.",
-      "Below Skilled in Divination spells, casting acts like an uncursed scroll of identify, usually identifying 1 inventory item with a 1-in-5 chance of identifying 2 to 4 items or your entire inventory.",
-      "At Skilled or Expert, casting acts like a blessed scroll of identify, (1-in-5 chance each for 1 item, 2, 3, 4, or your entire inventory; 1 is bumped to 2 if Luck is positive)."
+      "Below Skilled in Divination spells, casting acts like an uncursed scroll of identify, usually identifying 1 inventory item with a 20% chance of identifying 2 to 4 items or your entire inventory.",
+      "At Skilled or Expert, casting acts like a blessed scroll of identify, (20% chance each for 1 item, 2, 3, 4, or your entire inventory; 1 is bumped to 2 if Luck is positive)."
     ],
     "merge": false,
     "magicItem": true,
@@ -12677,7 +12708,7 @@
     "summary": "Matter spellbook that teaches a transformation beam identical to a wand of polymorph (randomized spellbook cover when unidentified).",
     "effects": [
       "Takes 50 turns to read; writing with a magic marker has a base ink cost of 60, consuming 30 to 59 charges.",
-      "Casting functions identically to a wand of polymorph: fires a beam that polymorphs hit monsters (with a 1-in-25 chance of killing non-shapechangers by system shock), blocked by magic resistance or a magic saving throw.",
+      "Casting functions identically to a wand of polymorph: fires a beam that polymorphs hit monsters (with a 4% chance of killing non-shapechangers by system shock), blocked by magic resistance or a magic saving throw.",
       "Polymorphs objects on the floor along the beam and replaces non-headstone engravings with random ones; aiming at yourself polymorphs you (unless Unchanging), and aiming down polymorphs your steed."
     ],
     "merge": false,
@@ -12745,7 +12776,7 @@
     "summary": "Cleric spellbook that teaches a spell to summon a tame pet (randomized spellbook cover when unidentified).",
     "effects": [
       "Takes 44 turns to read; writing with a magic marker has a base ink cost of 60, consuming 30 to 59 charges.",
-      "Casting summons a tame monster nearby with no starting inventory: a 1-in-3 chance of your role's starting pet type, otherwise a random monster scaled by your Cleric spell skill (up to +3 difficulty at Unskilled, +6 at Basic, +9 at Skilled, or +12 at Expert)."
+      "Casting summons a tame monster nearby with no starting inventory: a 33.33% chance of your role's starting pet type, otherwise a random monster scaled by your Cleric spell skill (up to +3 difficulty at Unskilled, +6 at Basic, +9 at Skilled, or +12 at Expert)."
     ],
     "merge": false,
     "magicItem": true,
@@ -12984,7 +13015,7 @@
     "summary": "Non-magical paperback novel with a Terry Pratchett tribute title.",
     "effects": [
       "Reading takes 1 turn, displays a tribute quote, breaks illiterate conduct, and grants a one-time bonus of 20 XP.",
-      "Cannot be written with a magic marker (attempting to do so fails and has a 1-in-3 chance to tear up the blank paper).",
+      "Cannot be written with a magic marker (attempting to do so fails and has a 33.33% chance to tear up the blank paper).",
       "Turns into a spellbook of blank paper if wetted or canceled."
     ],
     "merge": false,
@@ -13161,7 +13192,7 @@
     "summary": "Non-directional wand that summons one or more random monsters nearby when zapped (randomized wand appearance when unidentified).",
     "effects": [
       "Starts with 11 to 15 charges and has a recharge limit of 15; monsters can use this wand defensively to summon a random monster beside themselves (identifying it if you see both the wand and the monster).",
-      "Zapping creates 1 random monster nearby (or a 1-in-23 chance to create 2 to 8 monsters), identifying the wand if you see a new monster appear.",
+      "Zapping creates 1 random monster nearby (or a 4.35% chance to create 2 to 8 monsters), identifying the wand if you see a new monster appear.",
       "Engraving with it spends a charge to trigger the normal monster-creation effect (identifying the wand if you see a monster appear) with no special engraving message, then writes in the dust.",
       "Breaking it (requires Strength 5 if balsa or glass, or 10 otherwise) triggers a magical explosion for 1 to 4*charges damage and summons up to 9 random monsters around you."
     ],
@@ -13476,7 +13507,7 @@
     "summary": "Immediate-direction wand that polymorphs monsters, objects, or yourself into random forms (randomized wand appearance when unidentified).",
     "effects": [
       "Starts with 4 to 8 charges and has a recharge limit of 8; monsters can zap this wand on themselves to transform into a stronger form if their difficulty is 6 or less.",
-      "Zapping polymorphs a hit monster unless magic-resistant (with a 1-in-25 chance of system shock death for non-shapechangers), polymorphs objects in its path, and randomizes non-headstone engravings; aiming at yourself polymorphs you (blocked by magic resistance or an amulet of unchanging), and aiming down polymorphs your steed if ridden or floor objects below.",
+      "Zapping polymorphs a hit monster unless magic-resistant (with a 4% chance of system shock death for non-shapechangers), polymorphs objects in its path, and randomizes non-headstone engravings; aiming at yourself polymorphs you (blocked by magic resistance or an amulet of unchanging), and aiming down polymorphs your steed if ridden or floor objects below.",
       "Engraving with it spends a charge without auto-identifying the wand and replaces any existing floor engraving with a random engraving (preserving the engraving type if blind) rather than your chosen text.",
       "Breaking it (requires Strength 5 if balsa or glass, or 10 otherwise) triggers a magical explosion for 1 to 4*charges damage and applies polymorph to surrounding monsters, objects, and yourself."
     ],
@@ -14093,8 +14124,10 @@
     "name": "black opal",
     "description": "black",
     "effects": [
-      "Does not generate randomly on shallow levels; only becomes eligible to spawn at dungeon level 12 or deeper, with its relative probability adjusted by depth.",
-      "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces."
+      "Can be randomly generated as a gem (0.3% among all gems), but only becomes eligible at dungeon level 12 or deeper, with its relative probability adjusted by depth.",
+      "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces.",
+      "Valuable black gemstone (worth 2500 zm); throwing it to a unicorn pacifies it and accepts it as a gem (+5 Luck if identified, +2 if named/type-named, or +1 if unknown for co-aligned unicorns; -3 to +3 if identified or -1 to +1 otherwise for cross-aligned unicorns). Rubbing (#rub) it on a blessed touchstone (or uncursed for Archeologists/Gnomes) identifies both.",
+      "Can be fired as sling ammunition (1d3/1d3 damage), and rubbing it on a cursed touchstone has a 20% chance to shatter it."
     ],
     "merge": true,
     "magicItem": false,
@@ -14190,8 +14223,11 @@
     "name": "citrine",
     "description": "yellow",
     "effects": [
-      "Does not generate randomly on shallow levels; only becomes eligible to spawn at dungeon level 3 or deeper, with its relative probability adjusted by depth.",
-      "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces."
+      "Can be randomly generated as a gem (base 0.4% among all gems), but is suppressed on dungeon levels 1–2 and only becomes eligible at dungeon level 3 or deeper, with its relative probability adjusted by depth.",
+      "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces.",
+      "Valuable yellow gemstone (worth 1500 zm); throwing it to a unicorn pacifies it and accepts it as a gem (+5 Luck if identified, +2 if named/type-named, or +1 if unknown for co-aligned unicorns; -3 to +3 if identified or -1 to +1 otherwise for cross-aligned unicorns). Rubbing (#rub) it on a blessed touchstone (or uncursed for Archeologists/Gnomes) identifies both.",
+      "Shopkeepers price unidentified yellow glass gems based on either citrine (1500 zm) or chrysoberyl (700 zm), chosen per game.",
+      "Can be fired as sling ammunition (1d3/1d3 damage), and rubbing it on a cursed touchstone has a 20% chance to shatter it."
     ],
     "merge": true,
     "magicItem": false,
@@ -14225,8 +14261,8 @@
       "Can be randomly generated as a gem (0.6% among all gems).",
       "Color is randomized each game between green (50%) and blue (50%).",
       "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces.",
-      "Valuable gemstone (worth 1500 zm); throwing it to a unicorn accepts it as a gem (boosting Luck for co-aligned unicorns), and rubbing (#rub) it on a blessed touchstone (or uncursed for Archeologists/Gnomes) identifies it.",
-      "Can be fired as sling ammunition (1d3/1d3 damage) and may be destroyed by a cursed touchstone."
+      "Valuable gemstone (worth 1500 zm); throwing it to a unicorn pacifies it and accepts it as a gem (+5 Luck if identified, +2 if named/type-named, or +1 if unknown for co-aligned unicorns; -3 to +3 if identified or -1 to +1 otherwise for cross-aligned unicorns). Rubbing (#rub) it on a blessed touchstone (or uncursed for Archeologists/Gnomes) identifies both.",
+      "Can be fired as sling ammunition (1d3/1d3 damage), and rubbing it on a cursed touchstone has a 20% chance to shatter it."
     ],
     "merge": true,
     "magicItem": false,
@@ -14259,8 +14295,8 @@
     "effects": [
       "Can be randomly generated as a gem (0.8% among all gems).",
       "Too soft to engrave permanently; using it to engrave writes in the dust.",
-      "Valuable yellowish brown gemstone (worth 1000 zm); throwing it to a unicorn accepts it as a gem (boosting Luck for co-aligned unicorns), and rubbing (#rub) it on a blessed touchstone (or uncursed for Archeologists/Gnomes) identifies it.",
-      "Can be fired as sling ammunition (1d3/1d3 damage) and may be destroyed by a cursed touchstone."
+      "Valuable yellowish brown gemstone (worth 1000 zm); throwing it to a unicorn pacifies it and accepts it as a gem (+5 Luck if identified, +2 if named/type-named, or +1 if unknown for co-aligned unicorns; -3 to +3 if identified or -1 to +1 otherwise for cross-aligned unicorns). Rubbing (#rub) it on a blessed touchstone (or uncursed for Archeologists/Gnomes) identifies both.",
+      "Can be fired as sling ammunition (1d3/1d3 damage), and rubbing it on a cursed touchstone has a 20% chance to shatter it."
     ],
     "merge": true,
     "magicItem": false,
@@ -14384,7 +14420,10 @@
     "name": "chrysoberyl",
     "description": "yellow",
     "effects": [
-      "Too soft to engrave permanently; using it to engrave writes in the dust."
+      "Can be randomly generated as a gem (0.8% among all gems).",
+      "Too soft to engrave permanently; using it to engrave writes in the dust.",
+      "Valuable yellow gemstone (worth 700 zm); throwing it to a unicorn pacifies it and accepts it as a gem (+5 Luck if identified, +2 if named/type-named, or +1 if unknown for co-aligned unicorns; -3 to +3 if identified or -1 to +1 otherwise for cross-aligned unicorns). Rubbing (#rub) it on a blessed touchstone (or uncursed for Archeologists/Gnomes) identifies both.",
+      "Can be fired as sling ammunition (1d3/1d3 damage), and rubbing it on a cursed touchstone has a 20% chance to shatter it."
     ],
     "merge": true,
     "magicItem": false,
@@ -14449,8 +14488,8 @@
       "Can be randomly generated as a gem (1.4% among all gems).",
       "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces.",
       "Dipping (#dip) it into a potion of booze neutralizes the potion into a potion of fruit juice (splitting off one if dipped into a stack), resetting its blessed status to uncursed and matching the amethyst's cursed status while leaving dilution unchanged.",
-      "Valuable violet gemstone (worth 600 zm); throwing it to a unicorn accepts it as a gem (boosting Luck for co-aligned unicorns), and rubbing (#rub) it on a blessed touchstone (or uncursed for Archeologists/Gnomes) identifies it.",
-      "Can be fired as sling ammunition (1d3/1d3 damage) and may be destroyed by a cursed touchstone."
+      "Valuable violet gemstone (worth 600 zm); throwing it to a unicorn pacifies it and accepts it as a gem (+5 Luck if identified, +2 if named/type-named, or +1 if unknown for co-aligned unicorns; -3 to +3 if identified or -1 to +1 otherwise for cross-aligned unicorns). Rubbing (#rub) it on a blessed touchstone (or uncursed for Archeologists/Gnomes) identifies both.",
+      "Can be fired as sling ammunition (1d3/1d3 damage), and rubbing it on a cursed touchstone has a 20% chance to shatter it."
     ],
     "merge": true,
     "magicItem": false,
@@ -14577,8 +14616,8 @@
     "effects": [
       "Can be randomly generated as a gem (1.2% among all gems).",
       "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces.",
-      "Valuable orange gemstone (worth 200 zm); throwing it to a unicorn accepts it as a gem (boosting Luck for co-aligned unicorns), and rubbing (#rub) it on a blessed touchstone (or uncursed for Archeologists/Gnomes) identifies it.",
-      "Can be fired as sling ammunition (1d3/1d3 damage) and may be destroyed by a cursed touchstone."
+      "Valuable orange gemstone (worth 200 zm); throwing it to a unicorn pacifies it and accepts it as a gem (+5 Luck if identified, +2 if named/type-named, or +1 if unknown for co-aligned unicorns; -3 to +3 if identified or -1 to +1 otherwise for cross-aligned unicorns). Rubbing (#rub) it on a blessed touchstone (or uncursed for Archeologists/Gnomes) identifies both.",
+      "Can be fired as sling ammunition (1d3/1d3 damage), and rubbing it on a cursed touchstone has a 20% chance to shatter it."
     ],
     "merge": true,
     "magicItem": false,
@@ -15094,11 +15133,12 @@
     "description": null,
     "summary": "Massive pushable rock obstacle that blocks movement, interacts with traps and pools, and is central to Sokoban.",
     "effects": [
+      "Only item in the boulder class (100% of random boulder-class spawns); also placed in Sokoban and created by rolling boulder traps. Giants (except ettins) have a 50% chance to spawn carrying a boulder.",
       "Too large to engrave with and cannot be wielded normally as a weapon. It blocks normal movement unless you push it, or bypass it while phasing or non-solid outside Sokoban.",
-      "When not riding, you can squeeze onto a boulder's space (without pushing it) if you are in a very small form or carrying extremely little weight, and rock-throwing forms such as giants can step over it instead (provided they are not squeezing diagonally between two obstructions). You can do this intentionally by moving onto it without picking up, or automatically when pushing fails and a small opening allows you to slip through. Doing this inside Sokoban is allowed, but it counts as cheating the puzzle and inflicts a Luck penalty each time.",
+      "When not riding, you can squeeze onto a boulder's space (without pushing it) if you are in a very small form or have at least 850 spare carrying capacity (carrying capacity minus carried weight is 850 or more; since max carrying capacity is 1000, this is at most 150 weight). Rock-throwing forms such as giants can step over it instead (provided they are not squeezing diagonally between two obstructions). You can do this intentionally by moving onto it without picking up, or automatically when pushing fails and a small opening allows you to slip through. Doing this inside Sokoban is allowed, but it counts as cheating the puzzle and inflicts a Luck penalty each time.",
       "Outside Sokoban, rock-throwing forms such as giants can pick boulders up regardless of normal weight limits as long as they have an open inventory slot. Normal-sized forms cannot pick them up at all, and nobody can pick them up inside Sokoban.",
       "Pushing a boulder into a trap triggers the trap's interaction with it: landmines explode and a surviving boulder fills the resulting pit, pits and spiked pits are filled, and holes and trapdoors are plugged, which destroys the boulder, removes the trap, and buries any items there. Teleport traps relocate the boulder on the same level, while level teleporters usually send it to another level unless the trap happens to pick the current level (which always happens in single-level branches and the endgame). Pushing it onto a rolling boulder trap sends it rolling away in the push direction until it hits a launch spot, wall, or the edge of the level.",
-      "Pushing a boulder into water or lava lets it interact with the pool, such as sinking or filling it in. Smashing a boulder with a pick-axe or wand of digging breaks it into rocks, whereas hitting it with an axe only sends sparks flying and can vibrate the handle.",
+      "Pushing a boulder into water or lava lets it interact with the pool, such as sinking or filling it in. Smashing a boulder with a pick-axe or wand of digging breaks it into 7-66 rocks (inflicting a Sokoban Luck penalty if you break it there), whereas hitting it with an axe only sends sparks flying and can vibrate the handle.",
       "Rolling boulder traps hurl boulders as hazards, and any boulder thrown or rolled into a creature deals 1d20 damage. Throwing one exercises Strength, and landing a hit also exercises Dexterity."
     ],
     "merge": false,

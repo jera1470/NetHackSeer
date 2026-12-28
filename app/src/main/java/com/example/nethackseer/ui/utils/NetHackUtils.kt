@@ -278,7 +278,7 @@ fun formatItemProperty(id: String): String {
         "INVIS", "MR2_INVIS" -> "Invisibility"
         "DISPLACED", "MR2_DISPLACED" -> "Displacement"
         "STEALTH", "MR2_STEALTH" -> "Stealth"
-        "FAST", "MR2_FAST" -> "Speed / Fast"
+        "FAST", "MR2_FAST" -> "Speed"
         "LEVITATION", "MR2_LEVITATE" -> "Levitation"
         "WWALKING", "MR2_WATERWALK" -> "Water walking"
         "JUMPING", "MR2_JUMPING" -> "Jumping"
