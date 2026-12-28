@@ -41,10 +41,12 @@
     "description": "runed arrow",
     "summary": "Lightweight wooden arrow crafted by elves, appearing as a runed arrow when unidentified.",
     "effects": [
+      "Can be randomly generated as a weapon in stacks of 6 to 11 (2% among all weapons; 1% chance to spawn poisoned). Elven Rangers start with 50-59 (+2) and 30-39 (+0) elven arrows, and elves have a 33.33% chance to spawn with them (and an elven bow). Pre-known to Elves at game start.",
       "Fired from a bow using Bow skill (benefits from multishot).",
-      "Grants +1 multishot for Rangers.",
-      "Grants +1 multishot, +1 to-hit, and +1 bonus damage for Elves when fired from an elven bow.",
-      "Monsters firing uncursed elven arrows gain +1 multishot; elven monsters gain +1 damage and +1 multishot with an elven bow."
+      "Grants +1 multishot for Rangers, and +1 multishot, +1 to-hit, and +1 bonus damage for Elves when fired from an elven bow.",
+      "Monsters firing uncursed elven arrows gain +1 multishot; elven monsters gain +1 damage and +1 multishot with an elven bow.",
+      "Not effective in melee: only deals 1-2 damage (0 to shades) and does not use or train Bow skill.",
+      "Non-metallic (wood): can burn or rot."
     ],
     "merge": true,
     "magicItem": false,
@@ -445,9 +447,11 @@
     "description": "stout spear",
     "summary": "Heavy iron spear forged by dwarves, appearing as a stout spear when unidentified.",
     "effects": [
-      "Usable in melee or thrown (counts as a throwing weapon) using Spear skill (benefits from multishot when thrown).",
+      "Can be randomly generated as a weapon (1.2% among all weapons). Dwarves who would start with a spear (such as Valkyries) get a dwarvish spear instead, and dwarves have a 6.25% chance to spawn carrying one. Pre-known to Dwarves at game start.",
+      "One-handed weapon usable in melee or thrown (counts as a throwing weapon) using Spear skill (benefits from multishot when thrown).",
       "Grants +1 multishot for Cave-dwellers and Rangers.",
-      "Grants +2 to-hit against xorns, dragons, jabberwocks, nagas, and giants."
+      "Grants +2 to-hit against xorns, dragons, jabberwocks, nagas, and giants.",
+      "Metallic (iron): can rust or corrode."
     ],
     "merge": true,
     "magicItem": false,
@@ -628,9 +632,12 @@
     "description": "runed dagger",
     "summary": "Graceful wooden-hilted dagger crafted by elves, appearing as a runed dagger when unidentified.",
     "effects": [
-      "Usable in melee or thrown (counts as a throwing weapon) using Dagger skill (benefits from multishot when thrown).",
+      "Can be randomly generated as a weapon (1% among all weapons). Elves who would start with a dagger get an elven dagger instead; elves have a 50% chance and hobbits a 33.33% chance to spawn carrying one. Pre-known to Elves at game start.",
+      "One-handed weapon usable in melee or thrown (counts as a throwing weapon) using Dagger skill (benefits from multishot when thrown).",
       "Grants +1 multishot for Rogues.",
-      "Can be used to open tins (3 turns)."
+      "Can be used to open tins (3 turns).",
+      "Base item for the artifact Sting.",
+      "Non-metallic (wood): can burn or rot."
     ],
     "merge": true,
     "magicItem": false,
@@ -1072,7 +1079,9 @@
     "description": "runed short sword",
     "summary": "Graceful wooden-hilted short sword crafted by elves, appearing as a runed short sword when unidentified.",
     "effects": [
-      "Usable in melee using Short Sword skill."
+      "Can be randomly generated as a weapon (0.2% among all weapons). Elves who would start with a short sword get an elven short sword instead, and elves have a 22.22% chance to spawn carrying one. Pre-known to Elves at game start.",
+      "One-handed weapon; uses Short Sword skill.",
+      "Non-metallic (wood): can burn or rot."
     ],
     "merge": false,
     "magicItem": false,
@@ -1140,7 +1149,9 @@
     "description": "broad short sword",
     "summary": "Stout iron short sword forged by dwarves, appearing as a broad short sword when unidentified.",
     "effects": [
-      "Usable in melee using Short Sword skill."
+      "Can be randomly generated as a weapon (0.2% among all weapons). Dwarves who would start with a short sword get a dwarvish short sword instead, and dwarves have a 25% chance to spawn carrying one. Pre-known to Dwarves at game start.",
+      "One-handed weapon; uses Short Sword skill.",
+      "Metallic (iron): can rust or corrode."
     ],
     "merge": false,
     "magicItem": false,
@@ -1281,7 +1292,10 @@
     "description": "runed broadsword",
     "summary": "Graceful broadsword crafted by elves, appearing as a runed broadsword when unidentified.",
     "effects": [
-      "Usable in melee using Broadsword skill."
+      "Can be randomly generated as a weapon (0.4% among all weapons). Elves have a 33.33% chance to spawn with one. Pre-known to Elves at game start.",
+      "One-handed weapon; uses Broadsword skill.",
+      "Base item for the artifact Orcrist.",
+      "Non-metallic (wood): can burn or rot."
     ],
     "merge": false,
     "magicItem": false,
@@ -1946,11 +1960,13 @@
     "description": "broad pick",
     "summary": "Heavy two-handed iron digging tool and weapon forged by dwarves, appearing as a broad pick when unidentified.",
     "effects": [
+      "Can be randomly generated as a weapon (1.3% among all weapons). Dwarves have a 12.5% chance to spawn carrying one. Pre-known to Dwarves at game start.",
       "Two-handed weapon (cannot be wielded while wearing a shield); uses Pick-Axe skill.",
       "Grants +2 to-hit against xorns and earth elementals.",
       "Can be applied to dig through walls, floors, and boulders.",
-      "Shopkeepers treat it as a digging tool and may warn or block you while carrying it.",
-      "At Skilled or higher skill, has a 2.5% chance (reduced if more eroded than the target's weapon) to shatter an enemy's weapon on a critical hit."
+      "Shopkeepers treat it as a digging tool and may warn or block you while carrying it (which auto-identifies it).",
+      "At Skilled or higher skill, has a 2.5% chance per hit when equally eroded (±0.75% per erosion level difference, ranging from 0.25% to 4.75%) to shatter an enemy's wielded non-flimsy weapon on a critical hit, with a 75% chance to make the monster flee for 2d3 turns.",
+      "Metallic (iron): can rust or corrode."
     ],
     "merge": false,
     "magicItem": false,
@@ -2412,9 +2428,12 @@
     "description": "runed bow",
     "summary": "Graceful wooden bow crafted by elves, appearing as a runed bow when unidentified.",
     "effects": [
-      "Fires arrows using Bow skill.",
+      "Can be randomly generated as a weapon (1.2% among all weapons). Elven Rangers start with a +1 elven bow, and elves have a 33.33% chance to spawn with one (and elven arrows). Pre-known to Elves at game start.",
+      "Fires arrows (and elven, orcish, silver arrows, or ya) using Bow skill.",
       "Grants +1 multishot, +1 to-hit, and +1 bonus damage for Elves firing elven arrows.",
-      "Monsters firing arrows with an uncursed elven bow gain +1 multishot; elven monsters gain +1 to-hit and +1 multishot with elven arrows."
+      "Monsters firing arrows with an uncursed elven bow gain +1 multishot; elven monsters gain +1 to-hit and +1 multishot with elven arrows.",
+      "Not effective in melee: only deals 1-2 damage (0 to shades) and does not use or train Bow skill.",
+      "Non-metallic (wood): can burn or rot."
     ],
     "merge": false,
     "magicItem": false,
@@ -2583,7 +2602,8 @@
     "description": "leather hat",
     "summary": "Lightweight leather helm crafted by elves, always appearing as a leather hat when unidentified.",
     "effects": [
-      "Worn on the head (helmet slot).",
+      "Can be randomly generated as armor (0.6% among all armor). Elves who would start with a helmet get an elven leather helm instead, and elves have a 50% chance to spawn wearing one.",
+      "Worn on the head (helmet slot). Pre-known to Elves at game start.",
       "Elven armor: can be safely enchanted up to +7 (vibrates warningly past +5).",
       "Flimsy leather: can be worn over horns without falling off when polymorphing into a horned form; does not penalize spellcasting, but can burn or rot."
     ],
@@ -2650,8 +2670,9 @@
     "description": "hard hat",
     "summary": "Sturdy iron helm forged by dwarves, always appearing as a hard hat when unidentified.",
     "effects": [
-      "Worn on the head (helmet slot).",
-      "Metallic (iron): increases spellcasting failure rate while worn and can rust."
+      "Can be randomly generated as armor (0.6% among all armor). Dwarves who would start with a helmet get a dwarvish iron helm instead, and dwarves have a 25% chance to spawn wearing one.",
+      "Worn on the head (helmet slot); protects against falling rock traps as a hard helmet and is pre-known to Dwarves at game start.",
+      "Metallic (iron): increases spellcasting failure rate while worn; can rust or corrode."
     ],
     "merge": false,
     "magicItem": false,
@@ -2754,12 +2775,13 @@
     "description": "conical hat",
     "summary": "Cursed cloth cap that severely lowers Intelligence and Wisdom, always appearing as a conical hat when unidentified.",
     "effects": [
+      "Can be randomly generated as armor (0.5% among all armor). Shares the \"conical hat\" unidentified appearance with the cornuthaum.",
       "Worn on the head (helmet slot).",
-      "Auto-curses when put on and reduces Intelligence and Wisdom while worn to 6 each.",
-      "Protects against mind flayer brain-eating attacks while worn.",
-      "Causes shopkeepers to charge 33% more (4/3 price) while worn.",
-      "Tourists have a 1/3 chance to read \"DUNCE\" stitched on it, distinguishing it from a cornuthaum.",
-      "Flimsy cloth: can be worn over horns without falling off when polymorphing into a horned form, and does not penalize spellcasting."
+      "Auto-curses when put on and sets Intelligence and Wisdom to 6 each while worn (printing \"You feel like sitting in a corner.\" or \"giddy\" if Intelligence rises; \"My brain hurts!\" if hallucinating).",
+      "Protects against death from mind flayer brain-eating / Intelligence drain below 3 while worn.",
+      "Causes shopkeepers to charge 33.33% more when buying and offer only 33.33% (instead of 50%) when selling while worn.",
+      "Tourists have a 33.33% chance per hat to read \"DUNCE\" stitched on it (even while blind, by feeling the lettering), breaking illiterate conduct and letting them tell it apart from a cornuthaum without formally identifying it.",
+      "Non-metallic (flimsy cloth): can be worn over horns without falling off when polymorphing into a horned form, does not penalize spellcasting, and can burn or rot."
     ],
     "merge": false,
     "magicItem": true,
@@ -3888,8 +3910,9 @@
     "description": null,
     "summary": "Fine, lightweight shirt of dwarvish mithril mail.",
     "effects": [
-      "Worn on the torso (body armor slot).",
-      "Metallic (mithril): increases spellcasting failure rate while worn, but is immune to rust, fire, and corrosion."
+      "Can be randomly generated as armor (1% among all armor). Dwarves have an 8.33% chance to spawn wearing one.",
+      "Worn on the torso (body armor slot); takes 1 turn to put on or take off. Pre-known to Dwarves at game start.",
+      "Metallic (mithril): increases spellcasting failure rate while worn, and is inherently fixed."
     ],
     "merge": false,
     "magicItem": false,
@@ -3921,9 +3944,10 @@
     "description": null,
     "summary": "Fine, lightweight shirt of elven mithril mail.",
     "effects": [
-      "Worn on the torso (body armor slot).",
+      "Can be randomly generated as armor (1.5% among all armor). Elves have a 25% chance and hobbits a 10% chance to spawn wearing one.",
+      "Worn on the torso (body armor slot); takes 1 turn to put on or take off. Pre-known to Elves at game start.",
       "Elven armor: can be safely enchanted up to +7 (vibrates warningly past +5).",
-      "Metallic (mithril): increases spellcasting failure rate while worn, but is immune to rust, fire, and corrosion."
+      "Metallic (mithril): increases spellcasting failure rate while worn, and is inherently fixed."
     ],
     "merge": false,
     "magicItem": false,
@@ -4328,8 +4352,9 @@
     "description": "faded pall",
     "summary": "Lightweight, silent cloak crafted by elves, always appearing as a faded pall when unidentified.",
     "effects": [
-      "Worn in the cloak slot.",
-      "Grants Stealth while worn.",
+      "Can be randomly generated as armor (0.8% among all armor). Elven Rangers start with a +2 elven cloak, and elves have a 25% chance to spawn wearing one.",
+      "Worn in the cloak slot; auto-identifies its enchantment when put on. Pre-known to Elves at game start.",
+      "Grants Stealth while worn; auto-identifies when put on or removed if your Stealth state changes (printing \"You move very quietly.\").",
       "Elven armor: can be safely enchanted up to +7 (vibrates warningly past +5).",
       "Non-metallic (cloth): does not penalize spellcasting, but can burn or rot."
     ],
@@ -4396,7 +4421,8 @@
     "description": "hooded cloak",
     "summary": "Thick, insulated cloak forged by dwarves, always appearing as a hooded cloak when unidentified.",
     "effects": [
-      "Worn in the cloak slot.",
+      "Can be randomly generated as armor (0.8% among all armor). Dwarves have an 85.71% chance to spawn wearing one, and hobbits have a 10% chance.",
+      "Worn in the cloak slot; pre-known to Dwarves at game start.",
       "Provides 90% protection against fire and cold damage to carried inventory items while worn.",
       "Non-metallic (cloth): does not penalize spellcasting, but can burn or rot."
     ],
@@ -4815,10 +4841,11 @@
     "description": "blue and green shield",
     "summary": "Ornate wooden shield crafted by elves, always appearing as a blue and green shield when unidentified.",
     "effects": [
-      "Worn in the shield slot (cannot be wielded with a two-handed weapon).",
+      "Can be randomly generated as armor (0.2% among all armor). Elves have a 41.67% chance to carry one on spawn.",
+      "Worn in the shield slot (cannot be wielded with a two-handed weapon); pre-known to Elves at game start.",
       "Elven armor: can be safely enchanted up to +7 (vibrates warningly past +5).",
-      "Heavy shield: cuts spellcasting success chance to 1/4 (1/2 for your role's specialty spell).",
-      "Non-metallic (wood): cannot rust, but can burn."
+      "Heavy shield: cuts spellcasting success chance to 25% (50% for your role's specialty spell).",
+      "Non-metallic (wood): can burn or rot."
     ],
     "merge": false,
     "magicItem": false,
@@ -4954,9 +4981,10 @@
     "description": "large round shield",
     "summary": "Heavy circular iron shield forged by dwarves, always appearing as a large round shield when unidentified.",
     "effects": [
-      "Worn in the shield slot (cannot be wielded with a two-handed weapon).",
-      "Heavy shield: cuts spellcasting success chance to 1/4 (1/2 for your role's specialty spell).",
-      "Metallic (iron): can rust."
+      "Can be randomly generated as armor (0.3% among all armor). Dwarves have a 12.5% chance to carry one on spawn.",
+      "Worn in the shield slot (cannot be wielded with a two-handed weapon); pre-known to Dwarves at game start.",
+      "Heavy shield: cuts spellcasting success chance to 25% (50% for your role's specialty spell).",
+      "Metallic (iron): can rust or corrode."
     ],
     "merge": false,
     "magicItem": false,
@@ -5376,8 +5404,9 @@
     "description": "mud boots",
     "summary": "Quiet, supple boots crafted by elves (randomized boot appearance when unidentified).",
     "effects": [
-      "Worn in the boots slot.",
-      "Grants Stealth while worn.",
+      "Can be randomly generated as armor (1.2% among all armor). Elves have a 12.5% chance to spawn wearing them. Their appearance is randomized each game among magical boots.",
+      "Worn in the boots slot; takes 2 turns to put on or take off. Pre-known to Elves at game start.",
+      "Grants Stealth while worn; auto-identifies when put on or removed if your Stealth state changes (printing \"You walk very quietly.\" or \"You float imperceptibly.\" when levitating/flying).",
       "Elven armor: can be safely enchanted up to +7 (vibrates warningly past +5).",
       "Tall boots: fully covers the lower leg (foot-prick attacks have only a 20% chance to penetrate).",
       "Non-metallic (leather): does not penalize spellcasting, but can burn or rot."
@@ -8561,10 +8590,11 @@
     "description": "drum",
     "summary": "Magical drum that triggers an earthquake, opens pits, wakes unique waiting monsters, and scares monsters, appearing as a drum when unidentified.",
     "effects": [
-      "Generates with 4-8 charges; cannot be played underwater.",
-      "Apply to beat (2 turns): if charged and not Stunned/Confused, consumes 1 charge, triggers an earthquake in a radius that grows with XP level, wakes all monsters on the level (scaring non-mindless, non-resistant ones across a wide area), and auto-identifies without deafening you.",
-      "Earthquake effects: wakes and angers monsters in the quake zone (including unique monsters waiting for you), shakes loose ceiling/hidden monsters, reveals mimics and secret corridors, and can collapse fountains, sinks, graves, thrones, and non-high altars into pits.",
+      "Can be randomly generated as a tool (0.2% among all tools) with 4-8 charges; shares the \"drum\" unidentified appearance with the leather drum.",
+      "Cannot be played underwater. Apply to beat (2 turns): if charged and not Stunned/Confused, consumes 1 charge, triggers an earthquake with radius ((XP level - 1) / 3 + 1), wakes ALL monsters on the level (scaring non-mindless, non-resistant ones across a wide area), and auto-identifies without deafening you.",
+      "Earthquake effects: wakes and angers monsters in the quake zone (including unique monsters waiting for you!), shakes loose ceiling/hidden monsters, reveals mimics and secret corridors, and can collapse fountains, sinks, graves, thrones, and non-high altars into pits.",
       "When empty (0 charges) or Stunned/Confused, acts like a leather drum without causing deafness.",
+      "Using an unpaid drum of earthquake in a shop charges 25% of its value if it has more than 1 charge, or full price otherwise.",
       "Recharging via scroll of charging: cursed zeroes charges; uncursed adds 1d4; blessed adds 2d4, capped at 20."
     ],
     "merge": false,
@@ -8818,10 +8848,12 @@
     "description": null,
     "summary": "Fragile egg that may hatch into a monster or petrify/explode depending on species.",
     "effects": [
+      "Can be randomly generated as food (9.19% among all food). Randomly generated eggs have a 33.33% chance to be typed (able to hatch into a non-extinct egg-laying monster) and a 66.67% chance to be generic.",
       "Vegetarian-safe, but breaks vegan conduct.",
       "Laid by sitting (#sit) when polymorphed into a female egg-laying monster (costs 80 nutrition); eggs you lay can hatch into tame pets, and breaking one reduces Luck by 1 (up to 5 per turn).",
-      "Cockatrice/chickatrice eggs petrify you in 5 turns if eaten (without Stone Resistance) and instantly petrify monsters when thrown or wielded in melee.",
-      "Pyrolisk eggs explode for 3d6 fire damage if eaten, thrown, or broken; stale eggs cause 10d4 turns of vomiting."
+      "Cockatrice/chickatrice eggs petrify you in 5 turns if eaten (without Stone Resistance), and instantly petrify monsters when thrown or wielded in melee without petrifying you (melee bashing consumes the entire wielded stack). Hitting a petrifying monster with a fresh ordinary egg turns the egg into a rock.",
+      "Pyrolisk eggs explode for 3d6 fire damage if eaten, thrown, or broken; stale eggs cause 10d4 turns of vomiting.",
+      "Carnivorous pets eat eggs as cadavers (except pyrolisk eggs, which are treated as poison unless the pet likes fire); other pets only eat eggs if starving."
     ],
     "merge": true,
     "magicItem": false,
