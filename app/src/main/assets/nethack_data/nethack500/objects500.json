@@ -375,9 +375,11 @@
     "description": "runed spear",
     "summary": "Slender wooden spear crafted by elves, appearing as a runed spear when unidentified.",
     "effects": [
-      "Usable in melee or thrown (counts as a throwing weapon) using Spear skill (benefits from multishot when thrown).",
+      "Can be randomly generated as a weapon (1% among all weapons). Elves who would start with a spear get an elven spear instead, and elves have a 16.67% chance to spawn carrying one. Pre-known to Elves at game start.",
+      "One-handed weapon usable in melee or thrown (counts as a throwing weapon) using Spear skill (benefits from multishot when thrown).",
       "Grants +1 multishot for Cave-dwellers and Rangers.",
-      "Grants +2 to-hit against xorns, dragons, jabberwocks, nagas, and giants."
+      "Grants +2 to-hit against xorns, dragons, jabberwocks, nagas, and giants.",
+      "Non-metallic (wood): can burn or rot."
     ],
     "merge": true,
     "magicItem": false,
@@ -1615,10 +1617,12 @@
     "description": "single-edged polearm",
     "summary": "Single-edged slashing blade mounted on a long pole, appearing as a single-edged polearm when unidentified.",
     "effects": [
+      "Can be randomly generated as a weapon (0.8% among all weapons). Trolls have a 12.5% chance to spawn with one, and watchmen and soldiers have a 2.78% chance to spawn with one. Called \"naginata\" for Samurai.",
       "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
       "Can be applied while wielded to attack monsters 2 squares away (orthogonal at Unskilled/Basic, knight's-move at Skilled, diagonal at Expert).",
       "Not effective in adjacent melee when unmounted: it only deals 1-2 damage (regardless of enchantment), does not use or train Polearms skill, and cannot shatter weapons. Apply it at range or fight while mounted to deal its full damage.",
-      "At Skilled or higher skill, has a 2.5% chance (reduced if more eroded than the target's weapon) to shatter an enemy's weapon on a critical hit."
+      "At Skilled or higher skill, has a 2.5% chance per hit when equally eroded (±0.75% per erosion level difference, ranging from 0.25% to 4.75%) to shatter an enemy's wielded non-flimsy weapon on a critical hit, with a 75% chance to make the monster flee for 2d3 turns.",
+      "Metallic (iron): can rust."
     ],
     "merge": false,
     "magicItem": false,
@@ -1652,10 +1656,12 @@
     "description": "angled poleaxe",
     "summary": "Axe-bladed polearm topped with a spear point, appearing as an angled poleaxe when unidentified.",
     "effects": [
+      "Can be randomly generated as a weapon (0.8% among all weapons). Watchmen and soldiers have a 2.78% chance to spawn with one.",
       "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
       "Can be applied while wielded to attack monsters 2 squares away (orthogonal at Unskilled/Basic, knight's-move at Skilled, diagonal at Expert).",
       "Not effective in adjacent melee when unmounted: it only deals 1-2 damage (regardless of enchantment), does not use or train Polearms skill, and cannot shatter weapons. Apply it at range or fight while mounted to deal its full damage.",
-      "At Skilled or higher skill, has a 2.5% chance (reduced if more eroded than the target's weapon) to shatter an enemy's weapon on a critical hit."
+      "At Skilled or higher skill, has a 2.5% chance per hit when equally eroded (±0.75% per erosion level difference, ranging from 0.25% to 4.75%) to shatter an enemy's wielded non-flimsy weapon on a critical hit, with a 75% chance to make the monster flee for 2d3 turns.",
+      "Metallic (iron): can rust."
     ],
     "merge": false,
     "magicItem": false,
@@ -1766,10 +1772,12 @@
     "description": "pole sickle",
     "summary": "Curved, scythe-like slashing polearm, appearing as a pole sickle when unidentified.",
     "effects": [
+      "Can be randomly generated as a weapon (0.6% among all weapons). Watchmen and soldiers have a 2.78% chance to spawn with one (1/3 chance for a random polearm among 12).",
       "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
       "Can be applied while wielded to attack monsters 2 squares away (orthogonal at Unskilled/Basic, knight's-move at Skilled, diagonal at Expert).",
       "Not effective in adjacent melee when unmounted: it only deals 1-2 damage (regardless of enchantment), does not use or train Polearms skill, and cannot shatter weapons. Apply it at range or fight while mounted to deal its full damage.",
-      "At Skilled or higher skill, has a 2.5% chance (reduced if more eroded than the target's weapon) to shatter an enemy's weapon on a critical hit."
+      "At Skilled or higher skill, has a 2.5% chance per hit when equally eroded (±0.75% per erosion level difference, ranging from 0.25% to 4.75%) to shatter an enemy's wielded non-flimsy weapon on a critical hit, with a 75% chance to make the monster flee for 2d3 turns.",
+      "Metallic (iron): can rust."
     ],
     "merge": false,
     "magicItem": false,
@@ -1804,10 +1812,12 @@
     "description": "pruning hook",
     "summary": "Hooked pruning-bill polearm, appearing as a pruning hook when unidentified.",
     "effects": [
+      "Can be randomly generated as a weapon (0.6% among all weapons). Watchmen and soldiers have a 2.78% chance to spawn with one.",
       "Two-handed weapon (cannot be wielded while wearing a shield); uses Polearms skill.",
       "Can be applied while wielded to attack monsters 2 squares away (orthogonal at Unskilled/Basic, knight's-move at Skilled, diagonal at Expert).",
       "Not effective in adjacent melee when unmounted: it only deals 1-2 damage (regardless of enchantment), does not use or train Polearms skill, and cannot shatter weapons. Apply it at range or fight while mounted to deal its full damage.",
-      "At Skilled or higher skill, has a 2.5% chance (reduced if more eroded than the target's weapon) to shatter an enemy's weapon on a critical hit."
+      "At Skilled or higher skill, has a 2.5% chance per hit when equally eroded (±0.75% per erosion level difference, ranging from 0.25% to 4.75%) to shatter an enemy's wielded non-flimsy weapon on a critical hit, with a 75% chance to make the monster flee for 2d3 turns.",
+      "Metallic (iron): can rust."
     ],
     "merge": false,
     "magicItem": false,
@@ -2321,7 +2331,10 @@
     "description": null,
     "summary": "Hinged iron striking weapon.",
     "effects": [
-      "Usable in melee using Flail skill."
+      "Can be randomly generated as a weapon (3.99% among all weapons). Sergeants have a 50% chance to spawn carrying one, and Yeenoghu always spawns with one.",
+      "One-handed weapon; uses Flail skill. Known as \"nunchaku\" to Samurai.",
+      "Cannot be used to #force locked containers.",
+      "Metallic (iron): can rust or corrode."
     ],
     "merge": false,
     "magicItem": false,
@@ -2704,9 +2717,10 @@
     "description": null,
     "summary": "Soft felt hat favored by Archeologists.",
     "effects": [
+      "Does not generate randomly. Archeologists start with 1 fedora, and a fixed +5 fedora spawns on the Archeologist Quest start level.",
       "Worn on the head (helmet slot).",
-      "Grants +1 Luck and +1 base Luck while worn by an Archeologist.",
-      "Flimsy cloth: can be worn over horns without falling off when polymorphing into a horned form, and does not penalize spellcasting."
+      "Grants +1 Luck and +1 base Luck while worn by an Archeologist (lost when removed).",
+      "Flimsy cloth: can be worn over horns without falling off when polymorphing into a horned form; does not penalize spellcasting, but can burn or rot."
     ],
     "merge": false,
     "magicItem": false,
@@ -2847,9 +2861,11 @@
     "description": "crystal helmet",
     "summary": "Magical crystal helmet that boosts mental attributes, always appearing as a crystal helmet when unidentified.",
     "effects": [
-      "Worn on the head (helmet slot).",
-      "Modifies Intelligence and Wisdom by its enchantment (e.g. +2 grants +2 INT and +2 WIS).",
-      "Non-metallic (glass): does not penalize spellcasting and cannot rust, but loses its enchantment if cancelled."
+      "Can be randomly generated as armor (0.6% among all armor; overall 86% uncursed, 9.5% blessed, 4.5% cursed). Always appears as \"crystal helmet\" when unidentified (not randomized with the other helmets). Base item for The Mitre of Holiness.",
+      "Worn on the head (helmet slot; 1 turn to put on or take off; +1 base AC, MC 0). Putting it on reveals its enchantment on your status line (its unique crystal helmet appearance already distinguishes it from other helms).",
+      "Modifies Intelligence and Wisdom by its enchantment while worn (e.g., +2 grants +2 INT and +2 WIS), reversing on removal. If cancelled or destroyed while worn, the bonus is removed.",
+      "Player monsters on the Astral Plane can wear one (never Barbarians or Cave-dwellers; elevated odds for Wizards, Healers, and Clerics).",
+      "Non-metallic (glass): does not penalize spellcasting and cannot rust or corrode. Has a 90% chance to resist shattering per hit when thrown or dropped (must be cracked 4 times to break; artifacts do not shatter)."
     ],
     "merge": false,
     "magicItem": true,
@@ -2881,8 +2897,11 @@
     "description": "plumed helmet",
     "summary": "Standard iron combat helmet (randomized helmet appearance when unidentified).",
     "effects": [
-      "Worn on the head (helmet slot).",
-      "Metallic (iron): increases spellcasting failure rate while worn and can rust."
+      "Can be randomly generated as armor (1% among all armor; overall 86% uncursed, 9.5% blessed, 4.5% cursed). Shares its randomized unidentified appearance with helm of caution, helm of opposite alignment, and helm of telepathy.",
+      "Knights start with 1 (+0). Also commonly generated on soldiers and watchmen/watch captains (66.67% chance when their starting armor leaves AC below 10).",
+      "Worn on the head (helmet slot; 1 turn to put on or take off; +1 base AC, MC 0). Putting it on reveals its enchantment on your status line, but does not auto-identify its type.",
+      "Non-magical (has no special effect when worn; called a kabuto by Samurai).",
+      "Metallic (iron): increases spellcasting failure rate while worn and can rust or corrode."
     ],
     "merge": false,
     "magicItem": false,
@@ -2914,9 +2933,10 @@
     "description": "etched helmet",
     "summary": "Magical iron helmet that warns of nearby monsters (randomized helmet appearance when unidentified).",
     "effects": [
-      "Worn on the head (helmet slot).",
+      "Can be randomly generated as armor (0.6% among all armor; overall 86% uncursed, 9.5% blessed, 4.5% cursed). Shares its randomized unidentified appearance with helmet, helm of opposite alignment, and helm of telepathy.",
+      "Worn on the head (helmet slot; 1 turn to put on or take off; +1 base AC, MC 0). Putting it on reveals its enchantment on your status line, but does not auto-identify its type.",
       "Grants Warning while worn, revealing nearby hostile monsters.",
-      "Metallic (iron): increases spellcasting failure rate while worn and can rust."
+      "Metallic (iron): increases spellcasting failure rate while worn and can rust or corrode."
     ],
     "merge": false,
     "magicItem": true,
@@ -2946,13 +2966,20 @@
   {
     "name": "helm of opposite alignment",
     "description": "crested helmet",
-    "summary": "Cursed iron helmet that reverses the wearer's alignment (randomized helmet appearance when unidentified).",
+    "summary": "Iron helmet that reverses and locks the wearer's alignment (randomized helmet appearance when unidentified).",
     "effects": [
-      "Worn on the head (helmet slot).",
-      "Auto-curses and auto-identifies when put on.",
-      "Reverses alignment while worn (Lawful <-> Chaotic; Neutral becomes Lawful or Chaotic and stays persistent to that).",
-      "Restores original alignment when removed (must be uncursed first).",
-      "Metallic (iron): increases spellcasting failure rate while worn and can rust."
+      "Can be randomly generated as armor (1% among all armor; overall 90.45% cursed, 8.6% uncursed, 0.95% blessed). Shares its randomized unidentified appearance with helmet, helm of caution, and helm of telepathy.",
+      "Worn on the head (helmet slot; 1 turn to put on or take off; +1 base AC, MC 0).",
+      "Auto-curses and auto-identifies both type and enchantment when put on.",
+      "Reverses alignment while worn (Lawful <-> Chaotic; Neutral becomes Lawful or Chaotic at 50/50 per specific helm and stays persistent to it), and blocks other alignment changes while worn.",
+      "Putting it on permanently adds 7 alignment abuse, wipes alignment record to 0, clears all divine protection, confuses you for 2-4 turns, and re-checks worn/wielded equipment (which can disable active artifact properties, including levitation).",
+      "Putting it on outside the Astral Plane can summon 1 erinys nearby if not extinct (chance is 2% per point of total alignment abuse after the +7 is added: 14% from 0 abuse, 100% at 50+ abuse). On the Astral Plane, putting it on always summons all remaining erinyes until extinct.",
+      "Taking it off restores your base alignment and wipes alignment record to 0 and divine protection (must be uncursed first). Does not add abuse, confuse you, or summon erinyes.",
+      "Quest branch: cannot be put on there; the attempt takes 1 turn, still clears all divine protection, and auto-identifies the helm without cursing it or changing alignment.",
+      "Prayer while worn will not uncurse it (neither single-item nor full-inventory uncursing prayer effects).",
+      "Altar conversion while worn updates your underlying base alignment, but your active alignment stays locked to the helm until removed.",
+      "Monsters: priests and minions refuse to wear it.",
+      "Metallic (iron): increases spellcasting failure rate while worn and can rust or corrode."
     ],
     "merge": false,
     "magicItem": true,
@@ -2984,9 +3011,11 @@
     "description": "visored helmet",
     "summary": "Magical iron helmet that grants telepathy (randomized helmet appearance when unidentified).",
     "effects": [
-      "Worn on the head (helmet slot).",
+      "Can be randomly generated as armor (0.4% among all armor; overall 86% uncursed, 9.5% blessed, 4.5% cursed). Shares its randomized unidentified appearance with helmet, helm of caution, and helm of opposite alignment.",
+      "Can also be generated on Astral Plane Healer and Cleric player monsters (37.5% chance each).",
+      "Worn on the head (helmet slot; 1 turn to put on or take off; +1 base AC, MC 0). Putting it on reveals its enchantment on your status line, but does not auto-identify its type.",
       "Grants Telepathy while worn.",
-      "Metallic (iron): increases spellcasting failure rate while worn and can rust."
+      "Metallic (iron): increases spellcasting failure rate while worn and can rust or corrode."
     ],
     "merge": false,
     "magicItem": true,
@@ -3018,9 +3047,10 @@
     "description": null,
     "summary": "Lightweight, enchanted suit of armor forged from gray dragon scales.",
     "effects": [
-      "Worn on the torso (body armor slot).",
+      "Does not generate randomly; created by reading a scroll of enchant armor while wearing gray dragon scales. Always recognized by name (no randomized appearance); classified as magical.",
+      "Worn on the torso (body armor slot; 5 turns to put on or take off; +9 base AC, MC 0).",
       "Non-metallic (dragon hide): does not penalize spellcasting and is immune to rust, fire, and corrosion.",
-      "Polymorphing while wearing this armor transforms you into the corresponding dragon (normally does not happen in practice since it grants Magic Resistance).",
+      "Polymorphing while wearing this armor transforms you into a gray dragon (normally does not happen in practice since it grants Magic Resistance).",
       "Grants Magic Resistance while worn."
     ],
     "merge": false,
@@ -3053,9 +3083,10 @@
     "description": null,
     "summary": "Radiant suit of armor forged from gold dragon scales.",
     "effects": [
-      "Worn on the torso (body armor slot).",
+      "Does not generate randomly; created by reading a scroll of enchant armor while wearing gold dragon scales. Always recognized by name (no randomized appearance); classified as magical.",
+      "Worn on the torso (body armor slot; 5 turns to put on or take off; +9 base AC, MC 0).",
       "Non-metallic (dragon hide): does not penalize spellcasting and is immune to rust, fire, and corrosion.",
-      "Polymorphing while wearing this armor transforms you into the corresponding dragon.",
+      "Polymorphing while wearing this armor transforms you into a gold dragon.",
       "Emits light without burning fuel while worn: radius 2 (cursed, brightly), 3 (uncursed, brilliantly), or 4 (blessed, radiantly).",
       "Grants Hallucination resistance (cures and prevents hallucination) while worn."
     ],
@@ -3301,9 +3332,10 @@
     "description": null,
     "summary": "Emerald-green suit of armor forged from green dragon scales.",
     "effects": [
-      "Worn on the torso (body armor slot).",
+      "Does not generate randomly; created by reading a scroll of enchant armor while wearing green dragon scales. Always recognized by name (no randomized appearance); classified as magical.",
+      "Worn on the torso (body armor slot; 5 turns to put on or take off; +9 base AC, MC 0).",
       "Non-metallic (dragon hide): does not penalize spellcasting and is immune to rust, fire, and corrosion.",
-      "Polymorphing while wearing this armor transforms you into the corresponding dragon.",
+      "Polymorphing while wearing this armor transforms you into a green dragon.",
       "Grants Poison Resistance and Sickness Resistance while worn."
     ],
     "merge": false,
@@ -3369,14 +3401,14 @@
   {
     "name": "gray dragon scales",
     "description": null,
-    "summary": "Lightweight, enchanted scales shed by a gray dragon.",
+    "summary": "Lightweight scales shed by a gray dragon.",
     "effects": [
-      "Worn on the torso (body armor slot).",
+      "Does not generate randomly; dropped by adult gray dragons on death (33.33% chance, or 5% if revived), always +0 and uncursed. Always recognized by name (no randomized appearance); classified as non-magical.",
+      "Worn on the torso (body armor slot; 5 turns to put on or take off; +3 base AC, MC 0).",
       "Non-metallic (dragon hide): does not penalize spellcasting and is immune to rust, fire, and corrosion.",
-      "Enchanting dragon scales with a scroll of enchant armor upgrades them into the corresponding dragon scale mail.",
-      "Polymorphing while wearing these scales transforms you into the corresponding dragon (normally does not happen in practice since they grant Magic Resistance).",
-      "Grants Magic Resistance while worn.",
-      "Dropped by adult gray dragons on death (1/3 chance, or 1/20 if revived), always +0 and uncursed."
+      "Reading a scroll of enchant armor while wearing them upgrades them into gray dragon scale mail.",
+      "Polymorphing while wearing these scales transforms you into a gray dragon (normally does not happen in practice since they grant Magic Resistance).",
+      "Grants Magic Resistance while worn."
     ],
     "merge": false,
     "magicItem": false,
@@ -3408,13 +3440,13 @@
     "description": null,
     "summary": "Radiant scales shed by a gold dragon.",
     "effects": [
-      "Worn on the torso (body armor slot).",
+      "Does not generate randomly; dropped by adult gold dragons on death (33.33% chance, or 5% if revived), always +0 and uncursed. Always recognized by name (no randomized appearance); classified as non-magical.",
+      "Worn on the torso (body armor slot; 5 turns to put on or take off; +3 base AC, MC 0).",
       "Non-metallic (dragon hide): does not penalize spellcasting and is immune to rust, fire, and corrosion.",
-      "Enchanting dragon scales with a scroll of enchant armor upgrades them into the corresponding dragon scale mail.",
-      "Polymorphing while wearing these scales transforms you into the corresponding dragon.",
+      "Reading a scroll of enchant armor while wearing them upgrades them into gold dragon scale mail.",
+      "Polymorphing while wearing these scales transforms you into a gold dragon.",
       "Emits light without burning fuel while worn: radius 1 (cursed, dimly), 2 (uncursed, brightly), or 3 (blessed, brilliantly); embedded skin scales use radius 1.",
-      "Grants Hallucination resistance (cures and prevents hallucination) while worn.",
-      "Dropped by adult gold dragons on death (1/3 chance, or 1/20 if revived), always +0 and uncursed."
+      "Grants Hallucination resistance (cures and prevents hallucination) while worn."
     ],
     "merge": false,
     "magicItem": false,
@@ -3668,12 +3700,12 @@
     "description": null,
     "summary": "Emerald-green scales shed by a green dragon.",
     "effects": [
-      "Worn on the torso (body armor slot).",
+      "Does not generate randomly; dropped by adult green dragons on death (33.33% chance, or 5% if revived), always +0 and uncursed. Always recognized by name (no randomized appearance); classified as non-magical.",
+      "Worn on the torso (body armor slot; 5 turns to put on or take off; +3 base AC, MC 0).",
       "Non-metallic (dragon hide): does not penalize spellcasting and is immune to rust, fire, and corrosion.",
-      "Enchanting dragon scales with a scroll of enchant armor upgrades them into the corresponding dragon scale mail.",
-      "Polymorphing while wearing these scales transforms you into the corresponding dragon.",
-      "Grants Poison Resistance and Sickness Resistance while worn.",
-      "Dropped by adult green dragons on death (1/3 chance, or 1/20 if revived), always +0 and uncursed."
+      "Reading a scroll of enchant armor while wearing them upgrades them into green dragon scale mail.",
+      "Polymorphing while wearing these scales transforms you into a green dragon.",
+      "Grants Poison Resistance and Sickness Resistance while worn."
     ],
     "merge": false,
     "magicItem": false,
@@ -5083,10 +5115,11 @@
   {
     "name": "gauntlets of fumbling",
     "description": "padded gloves",
-    "summary": "Cursed leather gloves that make the wearer clumsy (randomized glove appearance when unidentified).",
+    "summary": "Leather gloves that make the wearer clumsy, appearing as a randomized glove type when unidentified.",
     "effects": [
-      "Worn in the gloves slot.",
-      "Grants Fumbling while worn and inflicts 1d20 turns of temporary fumbling when put on.",
+      "Can be randomly generated as armor (0.8% among all armor; overall 90.45% cursed, 8.6% uncursed, 0.95% blessed). Shares its randomized unidentified appearance with leather gloves, gauntlets of power, and gauntlets of dexterity. Also has a 25% chance to appear in ransacked Mine Town booty and a 21.88% chance to be worn by non-Valkyrie player monsters on the Astral Plane.",
+      "Worn in the gloves slot (1 turn to put on or take off; +1 base AC, MC 0). Putting them on reveals their enchantment on your status line, but does not auto-identify their type.",
+      "Grants Fumbling while worn and inflicts 1d20 turns of temporary fumbling when put on (if not already fumbling), with periodic trips/slips re-triggering every 1-20 turns. Removing them clears the fumbling if no other source remains. Wearing cursed gauntlets of fumbling counts as fumbling trouble for prayer (uncurses them, taking priority over cursed fumble boots).",
       "Imposes a -3 to-hit penalty when firing bows.",
       "Protects your hands when wielding or touching petrifying corpses (such as cockatrices).",
       "Non-metallic (leather): does not penalize spellcasting, but can burn or rot."
@@ -5121,11 +5154,11 @@
     "description": "riding gloves",
     "summary": "Heavy iron gauntlets that grant tremendous physical strength (randomized glove appearance when unidentified).",
     "effects": [
-      "Worn in the gloves slot.",
-      "Sets Strength to 25 while worn and auto-identifies when put on.",
-      "Imposes a -2 to-hit penalty when firing bows.",
+      "Can be randomly generated as armor (0.8% among all armor; overall 86% uncursed, 9.5% blessed, 4.5% cursed). Shares its randomized unidentified appearance with leather gloves, gauntlets of fumbling, and gauntlets of dexterity. Also has a 25% chance to appear in ransacked Mine Town booty; Valkyrie player monsters on the Astral Plane always wear them, and other player monsters have a 21.88% chance.",
+      "Worn in the gloves slot (1 turn to put on or take off; +1 base AC, MC 0). Sets Strength to 25 while worn (reverting on removal) and auto-identifies both type and enchantment immediately when put on.",
+      "Imposes a -2 to-hit penalty when firing bows. Monsters wearing them deal +3-6 extra melee weapon damage.",
       "Protects your hands when wielding or touching petrifying corpses (such as cockatrices).",
-      "Metallic (iron): increases spellcasting failure rate while worn and can rust."
+      "Metallic (iron): increases spellcasting failure rate while worn and can rust or corrode. Also recognized by the aliases \"gauntlets of ogre power\" and \"gauntlets of giant strength\"."
     ],
     "merge": false,
     "magicItem": true,
@@ -5157,8 +5190,9 @@
     "description": "fencing gloves",
     "summary": "Enchanted leather gloves that enhance agility (randomized glove appearance when unidentified).",
     "effects": [
-      "Worn in the gloves slot.",
-      "Modifies Dexterity by their enchantment.",
+      "Can be randomly generated as armor (0.8% among all armor; overall 86% uncursed, 9.5% blessed, 4.5% cursed). Shares its randomized unidentified appearance with leather gloves, gauntlets of fumbling, and gauntlets of power. Also has a 25% chance to appear in ransacked Mine Town booty and a 21.88% chance to be worn by non-Valkyrie player monsters on the Astral Plane.",
+      "Worn in the gloves slot (1 turn to put on or take off; +1 base AC, MC 0).",
+      "Modifies Dexterity by their enchantment while worn (reversing on removal). Putting them on reveals their enchantment on your status line, but does not auto-identify them (so +0 pairs are indistinguishable from leather gloves by wearing alone); if cancelled or destroyed while worn, the bonus is removed.",
       "Protects your hands when wielding or touching petrifying corpses (such as cockatrices).",
       "Non-metallic (leather): does not penalize spellcasting or bow accuracy, but can burn or rot."
     ],
@@ -5478,10 +5512,11 @@
   {
     "name": "fumble boots",
     "description": "riding boots",
-    "summary": "Cursed leather boots that cause the wearer to trip and slip (randomized boot appearance when unidentified).",
+    "summary": "Leather boots that cause the wearer to trip and slip, appearing as a randomized boot type when unidentified.",
     "effects": [
-      "Worn in the boots slot.",
-      "Grants Fumbling while worn and inflicts 1d20 turns of temporary fumbling when put on.",
+      "Can be randomly generated as armor (1.2% among all armor). Most generate cursed with negative enchantment (90% cursed at -rne(3); overall 90.45% cursed, 8.6% uncursed, 0.95% blessed). Shares its randomized unidentified boot appearance with other magical boots.",
+      "Worn in the boots slot (2 turns to put on or take off; +1 base AC, MC 0). No starting gear, monster-specific gear, or fixed spawns.",
+      "Grants Fumbling while worn and inflicts 1d20 turns of temporary fumbling when put on (if not already fumbling), with periodic trips/slips re-triggering every 1-20 turns. Removing them clears the fumbling if no other source remains. Wearing cursed fumble boots counts as fumbling trouble for prayer (uncurses them unless cursed gauntlets of fumbling take priority).",
       "Tall boots: fully covers the lower leg (foot-prick attacks have only a 20% chance to penetrate).",
       "Non-metallic (leather): does not penalize spellcasting, but can burn or rot."
     ],
@@ -7566,10 +7601,12 @@
     "description": null,
     "summary": "Rechargeable camera that fires a blinding flash at monsters.",
     "effects": [
+      "Can be randomly generated as a tool (1.5% among all tools). Tourists start with 1 uncursed expensive camera.",
       "Generates with 30-99 charges; cannot be used underwater.",
-      "Apply in a direction to fire a blinding flash (aiming at yourself or firing while cursed with 50% odds flashes you instead).",
+      "Apply in a direction to fire a blinding flash that reveals mimics/disguised monsters and wakes sleeping monsters with eyes. Non-blind-resistant monsters (including the Riders) are angered and blinded (indefinitely if adjacent, or for 1 to 1+50/dist² turns otherwise); non-shopkeepers within squared distance < 9 (up to 2 squares or a knight's move away) also have a 75% chance to flee (for 1-100 turns 75% of the time, or indefinitely 25% of the time).",
+      "Deals 1-4 light damage (capped at current HP) to gremlins. Aiming at yourself or firing while cursed (50% chance) flashes you instead, blinding you and dealing 5 + 1d25 damage.",
       "Recharging via scroll of charging: cursed zeroes charges; uncursed adds 10-20 (min 50); blessed adds 15-30 (min 50/75), capped at 127.",
-      "Fragile: can break if thrown or kicked."
+      "Fragile: destroyed if used to hit a monster in melee, and can break if thrown or kicked. Destroying it has a 33.33% chance to release a picture-painting demon (66.67% homunculus, 33.33% imp), peaceful unless the camera was cursed."
     ],
     "merge": false,
     "magicItem": false,
@@ -7991,7 +8028,8 @@
     "description": null,
     "summary": "Magical mineral figurine that transforms into a living monster when applied.",
     "effects": [
-      "Apply in an adjacent direction (cannot use while swallowed) to summon that monster (shatters if genocided or spot is occupied).",
+      "Can be randomly generated as a tool (2.5% among all tools).",
+      "Apply in an adjacent direction (cannot use while swallowed) to summon that monster (shatters if genocided or spot is occupied). If the figurine is named, the summoned monster keeps that name.",
       "Disposition by BUC \u2014 Blessed: 80% tame, 10% peaceful, 10% hostile; Uncursed: 10% tame, 80% peaceful, 10% hostile; Cursed: 10% tame, 10% peaceful, 80% hostile.",
       "A cursed figurine can spontaneously transform while carried (uncurse/bless to stop the timer)."
     ],
@@ -8306,9 +8344,9 @@
     "description": "horn",
     "summary": "Magical horn that blasts a ray of cold when improvised, appearing as a horn when unidentified.",
     "effects": [
-      "Generates with 4-8 charges; requires ability to blow and cannot be played underwater.",
-      "Apply to improvise (2 turns): if charged and not Stunned/Confused, consumes 1 charge, fires a cold ray (6d6 base, range 6-11) in the chosen direction, and auto-identifies (aiming at yourself deals 12d6 cold damage unless Cold Resistant).",
-      "When empty (0 charges) or Stunned/Confused, acts as a mundane tooled horn.",
+      "Can be randomly generated as a tool (0.2% among all tools) with 4-8 charges; shares the \"horn\" unidentified appearance with the tooled horn, fire horn, and horn of plenty. Made of bone (non-metallic).",
+      "Requires ability to blow and cannot be played underwater. Apply to improvise (2 turns): if charged and not Stunned/Confused, consumes 1 charge (even if you cancel the direction prompt), fires a cold ray (6d6 base, range 6-11) in the chosen direction, and auto-identifies (aiming at yourself deals 12d6 cold damage unless Cold Resistant and can shatter cold-vulnerable items such as potions).",
+      "When empty (0 charges) or Stunned/Confused, acts as a mundane tooled horn. Monsters that can blow can also use charged frost horns against you.",
       "Can play a 5-note tune (A-G) to open the Castle drawbridge.",
       "Recharging via scroll of charging: cursed zeroes charges; uncursed adds 1d4; blessed adds 2d4, capped at 20."
     ],
@@ -8342,8 +8380,8 @@
     "description": "horn",
     "summary": "Magical horn that blasts a ray of fire when improvised, appearing as a horn when unidentified.",
     "effects": [
-      "Generates with 4-8 charges; requires ability to blow and cannot be played underwater.",
-      "Apply to improvise (2 turns): if charged and not Stunned/Confused, consumes 1 charge, fires a fire ray (6d6 base, range 6-11) in the chosen direction, and auto-identifies (aiming at yourself deals 12d6 fire damage unless Fire Resistant and can burn items).",
+      "Can be randomly generated as a tool (0.2% among all tools) with 4-8 charges; shares the \"horn\" unidentified appearance with the tooled horn, frost horn, and horn of plenty.",
+      "Requires ability to blow and cannot be played underwater. Apply to improvise (2 turns): if charged and not Stunned/Confused, consumes 1 charge (even if you cancel the direction prompt), fires a fire ray (6d6 base, range 6-11) in the chosen direction, and auto-identifies (aiming at yourself deals 12d6 fire damage unless Fire Resistant and can burn items).",
       "When empty (0 charges) or Stunned/Confused, acts as a mundane tooled horn.",
       "Can play a 5-note tune (A-G) to open the Castle drawbridge.",
       "Recharging via scroll of charging: cursed zeroes charges; uncursed adds 1d4; blessed adds 2d4, capped at 20."
@@ -8664,10 +8702,11 @@
     "description": null,
     "summary": "Iron flail weapon that can snag distant items, strike or pull monsters, and yank you toward solid ground.",
     "effects": [
-      "Apply (must be wielded; cannot use while swallowed) to cast at a visible tile within squared distance <= 4 (<= 5 at Skilled, <= 8 at Expert).",
-      "Can snag objects, strike monsters (or pull in very small ones, 25%), or yank you 1 tile toward solid ground (scuffing floor engravings at your feet).",
-      "At < Skilled skill, targets randomly and has a 20% chance to hook yourself for 10-19 physical damage; Skilled+ lets you choose target (50% accurate at Skilled, 95% at Expert+).",
-      "Counts as a weapon-tool, using the Flail skill."
+      "Can be randomly generated as a tool (0.5% among all tools). Slain rope golems drop 0-2 items, each with a 16.67% chance to be a grappling hook (15.74% chance for at least one).",
+      "Apply (must be wielded; cannot use while swallowed) to cast at a visible tile nearby: up to 2 tiles straight or 1 tile diagonally at Unskilled/Basic (12 tiles), adding knight's-move tiles at Skilled (20 tiles), and adding the 2-tile diagonal corners at Expert (all 24 tiles in the 5x5 area around you).",
+      "Can snag objects (snagging items from outside a shop counts as robbery), strike monsters (25% chance to pull in very small ones; 25% chance big or strong monsters instead yank you toward them), or yank you 1 tile toward solid ground (scuffing floor engravings at your feet).",
+      "At Unskilled or Basic skill, targets randomly and has a 20% chance to hook yourself for 10-19 physical damage (reduced by Half Physical Damage); Skilled+ lets you choose target (50% accurate at Skilled, 95% at Expert+).",
+      "Counts as a weapon-tool using the Flail skill (1d2/1d6 bludgeoning damage). Metallic (iron): can rust or corrode. Also recognized by the aliases \"hook\", \"grappling iron\", \"grapnel\", and \"grapple\"."
     ],
     "merge": false,
     "magicItem": false,
@@ -8848,7 +8887,7 @@
     "description": null,
     "summary": "Fragile egg that may hatch into a monster or petrify/explode depending on species.",
     "effects": [
-      "Can be randomly generated as food (9.19% among all food). Randomly generated eggs have a 33.33% chance to be typed (able to hatch into a non-extinct egg-laying monster) and a 66.67% chance to be generic.",
+      "Can be randomly generated as food (8.5% among all food); each generated egg has a 16.67% chance to spawn as a stack of 2 instead of 1. Randomly generated eggs have a 33.33% chance to be typed (able to hatch into a non-extinct egg-laying monster) and a 66.67% chance to be generic.",
       "Vegetarian-safe, but breaks vegan conduct.",
       "Laid by sitting (#sit) when polymorphed into a female egg-laying monster (costs 80 nutrition); eggs you lay can hatch into tame pets, and breaking one reduces Luck by 1 (up to 5 per turn).",
       "Cockatrice/chickatrice eggs petrify you in 5 turns if eaten (without Stone Resistance), and instantly petrify monsters when thrown or wielded in melee without petrifying you (melee bashing consumes the entire wielded stack). Hitting a petrifying monster with a fresh ordinary egg turns the egg into a rock.",
@@ -8885,8 +8924,8 @@
     "description": null,
     "summary": "Small morsel of meat created by casting stone to flesh on stones, gems, or vegetarian statues.",
     "effects": [
+      "Does not generate randomly; created only by casting or zapping stone to flesh at rocks, gems, or vegetarian statues/figurines.",
       "Breaks vegetarian and vegan conduct.",
-      "Created by zapping stone to flesh at rocks, gems, or vegetarian statues/figurines.",
       "Preferred treat for carnivorous pets (restores nutrition, increases tameness, and boosts apport; refused by ghouls), and instantly digested if dropped while swallowed by an animal engulfer."
     ],
     "merge": true,
@@ -8953,8 +8992,8 @@
     "description": null,
     "summary": "Massive chunk of meat created by casting stone to flesh on a boulder.",
     "effects": [
-      "Breaks vegetarian and vegan conduct (high choking risk if eaten while Satiated).",
-      "Created by zapping stone to flesh at a boulder.",
+      "Does not generate randomly; created only by casting or zapping stone to flesh at a boulder.",
+      "Breaks vegetarian and vegan conduct. Takes 20 turns to eat and provides 2000 nutrition (high choking risk if eaten while Satiated).",
       "Preferred treat for carnivorous pets (restores nutrition, increases tameness, and boosts apport; refused by ghouls), and instantly digested if dropped while swallowed by an animal engulfer."
     ],
     "merge": true,
@@ -9022,10 +9061,10 @@
     "description": null,
     "summary": "Dissolving protoplasmic glob dropped instead of a corpse by slain gray oozes that merges and shrinks over time.",
     "effects": [
-      "Dropped instead of a corpse when a gray ooze dies; nutrition equals current weight (20 per fresh glob, +20 per merged glob, shrinks by 1 every ~25 turns until gone; 1/3 rate on ice, paused in an ice box).",
-      "Same-type globs merge into a heavier glob; eating time scales with weight (3 + weight / 64 turns).",
+      "Does not generate randomly; always dropped instead of a corpse when a gray ooze dies (always quantity 1, unaffected by the 16.67% stack-of-2 food quirk). Nutrition equals current weight (20 per fresh glob, +20 per merged glob; shrinks by 1 every 23-27 turns, avg 25, lasting about 500 turns fresh; 1/3 rate on ice, paused when buried under ice or in an ice box).",
+      "Same-type globs merge into a heavier glob; eating time scales with weight (3 + weight / 64 turns). Shrinking pauses while you are actively eating it.",
       "Does not rot with age; vegetarian-safe, but breaks vegan conduct.",
-      "Eating it confers the same resistances as a gray ooze: ~6.67% chance each for permanent Fire Resistance, Cold Resistance, or Poison Resistance.",
+      "Eating it confers the same resistances as a gray ooze: 6.67% chance each for permanent Fire Resistance, Cold Resistance, or Poison Resistance.",
       "Instantly digested if dropped while swallowed by an animal engulfer."
     ],
     "merge": true,
@@ -9058,10 +9097,10 @@
     "description": null,
     "summary": "Dissolving protoplasmic glob dropped instead of a corpse by slain brown puddings that merges and shrinks over time.",
     "effects": [
-      "Dropped instead of a corpse when a brown pudding dies; nutrition equals current weight (20 per fresh glob, +20 per merged glob, shrinks by 1 every ~25 turns until gone; 1/3 rate on ice, paused in an ice box).",
-      "Same-type globs merge into a heavier glob; eating time scales with weight (3 + weight / 64 turns).",
+      "Does not generate randomly; always dropped instead of a corpse when a brown pudding dies (always quantity 1, unaffected by the 16.67% stack-of-2 food quirk). Nutrition equals current weight (20 per fresh glob, +20 per merged glob; shrinks by 1 every 23-27 turns, avg 25, lasting about 500 turns fresh; 1/3 rate on ice, paused when buried under ice or in an ice box).",
+      "Same-type globs merge into a heavier glob; eating time scales with weight (3 + weight / 64 turns). Shrinking pauses while you are actively eating it.",
       "Does not rot with age; vegetarian-safe, but breaks vegan conduct.",
-      "Eating it confers the same resistances as a brown pudding: ~11.11% chance each for permanent Cold Resistance, Shock Resistance, or Poison Resistance.",
+      "Eating it confers the same resistances as a brown pudding: 11.11% chance each for permanent Cold Resistance, Shock Resistance, or Poison Resistance.",
       "Instantly digested if dropped while swallowed by an animal engulfer."
     ],
     "merge": true,
@@ -9094,11 +9133,11 @@
     "description": null,
     "summary": "Hazardous dissolving glob dropped instead of a corpse by slain green slimes that turns you into a green slime if eaten.",
     "effects": [
-      "Dropped instead of a corpse when a green slime dies; nutrition equals current weight (20 per fresh glob, +20 per merged glob, shrinks by 1 every ~25 turns until gone; 1/3 rate on ice, paused in an ice box).",
-      "Same-type globs merge into a heavier glob; eating time scales with weight (3 + weight / 64 turns).",
-      "Eating it turns you into a green slime after 10 turns unless Unchanging or slimeproof (e.g., being a fiery monster); also confers the same resistances as a green slime: 50% chance for temporary Acid Resistance (3d6 turns) or 50% chance for temporary Stone Resistance (3d6 turns).",
+      "Does not generate randomly; always dropped instead of a corpse when a green slime dies (always quantity 1, unaffected by the 16.67% stack-of-2 food quirk). Nutrition equals current weight (20 per fresh glob, +20 per merged glob; shrinks by 1 every 23-27 turns, avg 25, lasting about 500 turns fresh; 1/3 rate on ice, paused when buried under ice or in an ice box).",
+      "Same-type globs merge into a heavier glob; eating time scales with weight (3 + weight / 64 turns). Shrinking pauses while you are actively eating it.",
+      "Eating it turns you into a green slime after 10 turns unless Unchanging or slimeproof (e.g., being a fiery monster); also confers the same resistances as a green slime: 50% chance for temporary Acid Resistance (3d6 turns) or 50% chance for temporary Stone Resistance (3d6 turns). If polymorphed and eaten in a form that instantly digests the glob, it instead takes 5 turns to turn into a green slime unless Unchanging or slimeproof.",
       "Does not rot with age; vegetarian-safe, but breaks vegan conduct.",
-      "Boils and explodes for (weight + 19) / 20 damage when hit by fire; turns an animal engulfer into a green slime if dropped while swallowed.",
+      "Boils and explodes for (weight + 19) / 20 damage when hit by fire; dropping it while swallowed by an animal engulfer instantly digests it and turns the engulfer into a green slime immediately (no 10-turn delay).",
       "Pets refuse it unless starving or slimeproof."
     ],
     "merge": true,
@@ -9131,10 +9170,10 @@
     "description": null,
     "summary": "Dissolving protoplasmic glob dropped instead of a corpse by slain black puddings that merges and shrinks over time.",
     "effects": [
-      "Dropped instead of a corpse when a black pudding dies; nutrition equals current weight (20 per fresh glob, +20 per merged glob, shrinks by 1 every ~25 turns until gone; 1/3 rate on ice, paused in an ice box).",
-      "Same-type globs merge into a heavier glob; eating time scales with weight (3 + weight / 64 turns).",
+      "Does not generate randomly; always dropped instead of a corpse when a black pudding dies (always quantity 1, unaffected by the 16.67% stack-of-2 food quirk). Nutrition equals current weight (20 per fresh glob, +20 per merged glob; shrinks by 1 every 23-27 turns, avg 25, lasting about 500 turns fresh; 1/3 rate on ice, paused when buried under ice or in an ice box).",
+      "Same-type globs merge into a heavier glob; eating time scales with weight (3 + weight / 64 turns). Shrinking pauses while you are actively eating it.",
       "Does not rot with age; breaks vegetarian and vegan conduct.",
-      "Eating it confers the same resistances as a black pudding: ~22.22% chance each for permanent Cold Resistance, Shock Resistance, or Poison Resistance.",
+      "Eating it confers the same resistances as a black pudding: 22.22% chance each for permanent Cold Resistance, Shock Resistance, or Poison Resistance.",
       "Instantly digested if dropped while swallowed by an animal engulfer."
     ],
     "merge": true,
@@ -9202,10 +9241,10 @@
     "description": null,
     "summary": "Medicinal leaf that cures sickness when eaten and whistles when applied.",
     "effects": [
+      "Can be randomly generated as food (0.3% among all food); each generated leaf has a 16.67% chance to spawn as a stack of 2 instead of 1. Also has a 20% chance to be the fruit dropped when kicking a tree.",
       "Vegan- and vegetarian-safe.",
       "Eating an uncursed or blessed leaf cures fatal food poisoning (Sickness) and Vomiting.",
       "Applying an uncursed or cursed leaf acts as a tin whistle; applying a blessed leaf acts as a magic whistle (with a 2.04% chance per use to lose its blessing).",
-      "Can drop when kicking trees.",
       "Deals no damage when thrown (harmless missile).",
       "Accepted by herbivorous pets if hungry, or by any pet if starving."
     ],
@@ -9239,7 +9278,7 @@
     "description": null,
     "summary": "Vegan-safe fruit and preferred treat for herbivorous pets that induces sleep if cursed.",
     "effects": [
-      "Can be randomly generated as food (1.5% among all food) or dropped by kicking trees. Healers start with 5 uncursed, Knights with 10 uncursed, and Monks with 5 (random beatitude).",
+      "Can be randomly generated as food (1.5% among all food) or dropped by kicking trees; each generated apple has a 16.67% chance to spawn as a stack of 2 instead of 1 (including in starting inventory). Healers start with 5-10 uncursed (avg 5.83; 96.45% get 5-7), Knights with 10-20 uncursed (avg 11.67; 98.45% get 10-14), and Monks with 5-10 (random beatitude, avg 5.83; 96.45% get 5-7).",
       "Vegan- and vegetarian-safe.",
       "Eating a cursed apple puts you to sleep for 20 to 30 turns unless you have Sleep Resistance (food-detection sense warns it \"might have been poisoned\").",
       "On Unix builds, eating an uncursed or blessed apple prints \"Core dumped.\" (or \"Delicious! Must be a Macintosh!\" on macOS).",
@@ -9377,7 +9416,7 @@
     "description": null,
     "summary": "Vegan-safe fruit that tames wild monkeys and apes and serves as a treat for herbivorous apelike pets.",
     "effects": [
-      "Can be randomly generated as food (1.1% among all food) or dropped by kicking trees.",
+      "Can be randomly generated as food (1% among all food) or dropped by kicking trees; each generated banana has a 16.67% chance to spawn as a stack of 2 instead of 1.",
       "Vegan- and vegetarian-safe.",
       "Throwing a banana at a wild monkey or ape tames it as a pet.",
       "Preferred treat (increases tameness, restores nutrition, and boosts apport) for tame monkeys, apes, and sasquatches. Yetis are carnivorous and only eat bananas when starving.",
@@ -9414,7 +9453,7 @@
     "description": null,
     "summary": "Vegan-safe vegetable that cures physical blindness in you and monsters.",
     "effects": [
-      "Can be randomly generated as food (1.62% among all food). Knights start with 10 uncursed carrots.",
+      "Can be randomly generated as food (1.5% among all food); each generated carrot has a 16.67% chance to spawn as a stack of 2 instead of 1 (including in starting inventory). Knights start with 10-20 uncursed carrots (avg 11.67; 98.45% get 10-14).",
       "Vegan- and vegetarian-safe.",
       "Eating cures blindness (such as blinding venom or raven attacks), except blindness from cream pies or being swallowed by a blinding engulfer.",
       "Cures blindness in monsters and pets that eat it.",
@@ -9485,7 +9524,7 @@
     "description": null,
     "summary": "Pungent vegan-safe bulb that repels undead, shades, and monsters with a sense of smell.",
     "effects": [
-      "Can be randomly generated as food (0.76% among all food). Clerics start with 1 uncursed clove of garlic.",
+      "Can be randomly generated as food (0.7% among all food); each generated clove has a 16.67% chance to spawn as a stack of 2 instead of 1 (including in starting inventory). Clerics start with 1-2 uncursed cloves of garlic.",
       "Vegan- and vegetarian-safe.",
       "Eating while polymorphed into an undead monster causes vomiting (and does not scare nearby monsters).",
       "Eating otherwise causes nearby monsters that are non-breathless (squared distance < 7, i.e., within 2 squares orthogonally or a knight's move away) to flee.",
@@ -9595,7 +9634,7 @@
     "description": null,
     "summary": "Messy pastry that blinds targets when thrown or applied.",
     "effects": [
-      "Can be randomly generated as food (2.7% among all food). Keystone Kops have a 25% chance to spawn carrying 2 cream pies to throw.",
+      "Can be randomly generated as food (2.5% among all food); each generated cream pie has a 16.67% chance to spawn as a stack of 2 instead of 1. Keystone Kops have a 25% chance to spawn carrying 2 cream pies to throw.",
       "Vegetarian-safe, but breaks vegan conduct (contains milk).",
       "Throwing or hitting a monster with it deals 0 damage, splatters and blinds sighted targets for 21 to 45 turns (capped at 127 total), angers them, and consumes the pie.",
       "Applying it (or throwing it straight up onto yourself) consumes it and blinds you for 1d25 turns with sticky goop (not curable by carrots).",
@@ -9632,7 +9671,7 @@
     "description": null,
     "summary": "Sweet snack with a readable wrapper.",
     "effects": [
-      "Can be randomly generated as food (1.41% among all food), with a random wrapper label.",
+      "Can be randomly generated as food (1.3% among all food); each generated candy bar has a 16.67% chance to spawn as a stack of 2 instead of 1. Spawns with a random wrapper label.",
       "Vegetarian-safe, but breaks vegan conduct (contains milk).",
       "Reading the wrapper while not Blind prints its text and breaks illiterate conduct if non-blank (wished candy bars have blank wrappers).",
       "Accepted by carnivorous pets if hungry, or by any pet if starving."
@@ -9667,6 +9706,7 @@
     "description": null,
     "summary": "Crisp cookie containing a rumor whose accuracy depends on its beatitude.",
     "effects": [
+      "Can be randomly generated as food (5.5% among all food); each generated cookie has a 16.67% chance to spawn as a stack of 2 instead of 1 (including in starting inventory). Monks start with 3-6 fortune cookies (avg 3.5; 99.54% get 3-5).",
       "Vegetarian-safe, but breaks vegan conduct (contains eggs).",
       "Eating or reading reveals a rumor (true if blessed, random if uncursed, false if cursed); reading destroys the cookie.",
       "Reading or eating while not blind breaks illiterate conduct.",
@@ -9773,7 +9813,7 @@
     "description": null,
     "summary": "Dense, non-spoiling dwarven travel ration with bonus nutrition for dwarves.",
     "effects": [
-      "Can be randomly generated as food (2.16% among all food). Non-Elven, non-Orcish Rangers start with 4 cram rations (Elves get lembas wafers and Orcs get tripe rations instead), and Dwarves who would start with lembas wafers get cram rations instead. The Gnomish Mines entrance level also spawns a bonus ration with a 20% chance of being a cram ration.",
+      "Can be randomly generated as food (2% among all food); each generated cram ration has a 16.67% chance to spawn as a stack of 2 instead of 1 (including in starting inventory). Non-Elven, non-Orcish Rangers start with 4-8 cram rations (avg 4.67; 98.38% get 4-6; Elves get lembas wafers and Orcs get tripe rations instead). Dwarves who would start with lembas wafers get cram rations instead, and Orcs also substitute randomly rolled starting cram rations into tripe rations (0% effective chance). The Gnomish Mines entrance level also spawns a bonus ration with a 20% chance of being a cram ration.",
       "Vegan- and vegetarian-safe.",
       "Never spoils with age, though a cursed ration still acts as rotten food when eaten.",
       "Provides 700 nutrition if you are a dwarf (or polymorphed into one), instead of the base 600.",
@@ -9809,8 +9849,12 @@
     "description": null,
     "summary": "Standard, vegan-safe dungeon meal.",
     "effects": [
-      "Vegan- and vegetarian-safe.",
-      "Can spoil with age or if cursed when eaten.",
+      "Can be randomly generated as food (38% among all food); each generated food ration has a 16.67% chance to spawn as a stack of 2 instead of 1 (including in starting inventory). Starting gear (uncursed): Archeologists (3-6, avg 3.5; 99.54% get 3-5), Barbarians (1-2), Monks (3-6, avg 3.5; 99.54% get 3-5), and Valkyries (1-2). Tourists start with 10 random food calls (99.16% get at least 1, avg 4.43; 97.59% get 0-8) and non-Wizard Orcs receive 2 bonus random food calls (61.56% get at least 1, avg 0.89), where each call has a 38% chance of being a food ration (which can itself be 1 or 2).",
+      "Special/fixed spawns: the Gnomish Mines entrance level spawns a bonus ration with a 60% chance of being a food ration, the Rogue level ghost has a 75% chance to start with 1-7 food rations, and 4 fixed food rations spawn on the Monk Quest start level.",
+      "Vegan- and vegetarian-safe. Known as \"gunyoki\" to Samurai (pre-known at game start).",
+      "Takes 5 turns to eat and provides 800 nutrition (40 nutrition per unit of weight). Prints \"This food really hits the spot!\" when nutrition is 200 or lower, or \"This satiates your stomach!\" at 201-699.",
+      "Spoilage: unlike cram rations and lembas wafers, food rations can spoil with age (>30 turns uncursed, >50 turns blessed; 14.29% chance when eaten). A cursed ration always acts as rotten when eaten.",
+      "Using #tip on a food ration spills crumbs onto the floor (dissipating in water or burning away in lava); this triggers a shop usage charge if unpaid.",
       "Accepted by carnivorous pets if hungry, or by any pet if starving."
     ],
     "merge": true,
@@ -14224,8 +14268,11 @@
     "name": "emerald",
     "description": "green",
     "effects": [
-      "Does not generate randomly on shallow levels; only becomes eligible to spawn at dungeon level 9 or deeper, with its relative probability adjusted by depth.",
-      "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces."
+      "Can be randomly generated as a gem (base 0.5% among all gems), but is suppressed on dungeon levels 1–8 and only becomes eligible at dungeon level 9 or deeper, with its relative probability adjusted by depth. Also spawns in fixed locations (3 at Mine's End and 3 in Fort Ludios).",
+      "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces.",
+      "Valuable green gemstone (worth 2500 zm); throwing it to a unicorn pacifies it and accepts it as a gem (+5 Luck if identified, +2 if named/type-named, or +1 if unknown for co-aligned unicorns; -3 to +3 if identified or -1 to +1 otherwise for cross-aligned unicorns). Rubbing (#rub) it on a blessed touchstone (or uncursed for Archeologists/Gnomes) identifies both.",
+      "Shopkeepers price unidentified green glass gems based on either emerald (2500 zm) or jade (300 zm), chosen per game.",
+      "Can be fired as sling ammunition (1d3/1d3 damage), and rubbing it on a cursed touchstone has a 20% chance to shatter it."
     ],
     "merge": true,
     "magicItem": false,
@@ -14520,7 +14567,11 @@
     "name": "garnet",
     "description": "red",
     "effects": [
-      "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces."
+      "Can be randomly generated as a gem (base 1.2% among all gems, with its relative probability adjusted by depth); each generated garnet has a 16.67% chance to spawn as a stack of 2 instead of 1.",
+      "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces.",
+      "Valuable red gemstone (worth 700 zm); throwing it to a unicorn pacifies it and accepts it as a gem (+5 Luck if identified, +2 if named/type-named, or +1 if unknown for co-aligned unicorns; -3 to +3 if identified or -1 to +1 otherwise for cross-aligned unicorns). Rubbing (#rub) it on a blessed touchstone (or uncursed for Archeologists/Gnomes) identifies both.",
+      "Shopkeepers price unidentified red glass gems based on either ruby (3500 zm) or jasper (500 zm), chosen per game.",
+      "Can be fired as sling ammunition (1d3/1d3 damage), and rubbing it on a cursed touchstone has a 20% chance to shatter it."
     ],
     "merge": true,
     "magicItem": false,
@@ -14617,8 +14668,12 @@
     "name": "fluorite",
     "description": "violet",
     "effects": [
+      "Can be randomly generated as a gem (1.5% among all gems).",
       "Color is randomized each game between violet (25%), blue (25%), white (25%), and green (25%).",
-      "Too soft to engrave permanently; using it to engrave writes in the dust."
+      "Too soft to engrave permanently; using it to engrave writes in the dust.",
+      "Valuable gemstone (worth 400 zm); throwing it to a unicorn pacifies it and accepts it as a gem (+5 Luck if identified, +2 if named/type-named, or +1 if unknown for co-aligned unicorns; -3 to +3 if identified or -1 to +1 otherwise for cross-aligned unicorns). Rubbing (#rub) it on a blessed touchstone (or uncursed for Archeologists/Gnomes) identifies both.",
+      "Shopkeepers price unidentified violet glass gems based on either amethyst (600 zm) or fluorite (400 zm), chosen per game.",
+      "Can be fired as sling ammunition (1d3/1d3 damage), and rubbing it on a cursed touchstone has a 20% chance to shatter it."
     ],
     "merge": true,
     "magicItem": false,
@@ -15130,10 +15185,11 @@
     "description": "gray",
     "summary": "Hard gray stone suited for use as sling ammunition.",
     "effects": [
+      "Can be randomly generated as a gem (1% among all gems); each generated flint stone has a 16.67% chance to spawn as a stack of 2 instead of 1 (including in starting inventory). Cave-dwellers start with 10-40 flint stones (10-20 rolls; avg 17.5, 96.93% get 10-24), and hobbits have an 8.33% chance to spawn carrying 6 flint stones as sling ammo. One fixed flint spawns in one Mine's End variant.",
+      "Pre-known to Cave-dwellers at game start.",
       "Hard enough to engrave permanently into the floor, headstones, or other hard surfaces.",
-      "When known, it can be auto-selected as sling ammo and is half as likely to break when thrown.",
-      "Pre-known to Archeologists at game start.",
-      "Eating an uncursed flint stone (for example, while polymorphed into a lithovore) prints \"Yabba-dabba delicious!\" and exercises Constitution."
+      "Deals 1d6/1d6 damage when fired as sling ammunition (double a rock's 1d3). When known, it can be auto-selected as sling ammo and is half as likely to break when thrown.",
+      "Eating an uncursed or blessed flint stone (for example, while polymorphed into a lithivore) prints \"Yabba-dabba delicious!\" and exercises Constitution (no lithivore does exist in the game...)"
     ],
     "merge": true,
     "magicItem": false,
@@ -15237,9 +15293,9 @@
     "description": null,
     "summary": "Heavy iron ball typically chained to you as punishment, capable of dealing heavy damage and breaking iron bars.",
     "effects": [
-      "Too large to engrave with and cannot be wielded normally as a weapon.",
+      "Does not generate randomly (base weight 480); too large to engrave with and cannot be wielded normally as a weapon. Metallic (iron): can rust or corrode. Also recognized by the alias \"iron ball\".",
       "Most commonly created by punishment, such as reading a scroll of punishment or angering a god, which chains the ball to you until you unlock, break, or otherwise remove it. If you are punished while in an amorphous, whirly, or unsolid form, the ball and chain appear and immediately fall away instead of attaching.",
-      "Getting punished again with a scroll of punishment while already punished makes the ball even heavier, increasing the penalty more if the scroll is cursed. A heavier ball also hits harder, though its total damage cannot exceed 25.",
+      "Getting punished again with a scroll of punishment while already punished adds +160 weight (+320 if the scroll is cursed), turning it into a \"very heavy iron ball\". Each +160 increment adds 1d(4 × increments) bonus damage, though total damage cannot exceed 25.",
       "Bashing or throwing the ball at a creature deals 1d25 damage and exercises Strength, while landing a hit also exercises Dexterity. Higher Strength lets you throw it farther, though its weight shortens the range, an attached ball can never be thrown very far, and being engulfed or grabbed limits you to throwing it to an adjacent square.",
       "Swinging or throwing a heavy iron ball at iron bars can break them apart. Swinging it in melee gives a better chance than throwing it, and both greater Strength and a heavier ball improve the odds.",
       "Throwing an attached ball pulls you along with it or stops short if it strikes a boulder. Dropping it down a hole or pit drags you down too, and having it buried nearby can trap you in its immediate vicinity until you dig yourself free."
